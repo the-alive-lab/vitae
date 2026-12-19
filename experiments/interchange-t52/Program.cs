@@ -10,7 +10,7 @@ var sizes = new[] { 256, 1024, 4096, 16384, 65536, 262144, 1048576 };
 var categories = new[] { "small-event", "multi-effect", "events", "snapshot", "text", "repeated", "unicode", "relations", "incompressible" };
 var formats = new[] { "json-pretty", "json", "json-short", "json-positional" };
 var compressors = new[] { "none", "deflate", "zlib", "gzip", "brotli" };
-var transports = new[] { "binary", "base64url" };
+var transports = new[] { "binary", "base64url", "base45" };
 int repeat = args.Length > 0 ? int.Parse(args[0]) : 9;
 string directory = args.Length > 1 ? args[1] : "results";
 Directory.CreateDirectory(directory);
@@ -195,13 +195,51 @@ static byte[] Expand(byte[] payload,string name,int maxBytes)
 }
 static byte[] Encode(byte[] payload,string name) => name switch {
     "binary" => payload,
+    "base45" => Encoding.ASCII.GetBytes(Base45.Encode(payload)),
     "base64url" => Encoding.ASCII.GetBytes(Convert.ToBase64String(payload).TrimEnd('=').Replace('+','-').Replace('/','_')),
     _ => throw new NotSupportedException(name)
 };
 static byte[] Decode(byte[] payload,string name)
 {
     if(name=="binary")return payload;
+    if(name=="base45")return Base45.Decode(Encoding.ASCII.GetString(payload));
     if(name!="base64url")throw new NotSupportedException(name);
     string s=Encoding.ASCII.GetString(payload).Replace('-','+').Replace('_','/');
     return Convert.FromBase64String(s.PadRight((s.Length+3)/4*4,'='));
+}
+
+static class Base45
+{
+    const string Alphabet="0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:";
+    public static string Encode(ReadOnlySpan<byte> input)
+    {
+        var text=new StringBuilder((input.Length*3+1)/2);
+        int i=0;
+        for(;i+1<input.Length;i+=2)
+        {
+            int v=(input[i]<<8)|input[i+1];
+            text.Append(Alphabet[v%45]);text.Append(Alphabet[(v/45)%45]);text.Append(Alphabet[v/2025]);
+        }
+        if(i<input.Length) {int v=input[i];text.Append(Alphabet[v%45]);text.Append(Alphabet[v/45]);}
+        return text.ToString();
+    }
+    public static byte[] Decode(string input)
+    {
+        if(input.Length%3==1)throw new FormatException("Invalid Base45 length");
+        using var output=new MemoryStream();
+        int i=0;
+        for(;i+2<input.Length;i+=3)
+        {
+            int v=Digit(input[i])+45*Digit(input[i+1])+2025*Digit(input[i+2]);
+            if(v>65535)throw new FormatException("Invalid Base45 value");
+            output.WriteByte((byte)(v>>8));output.WriteByte((byte)v);
+        }
+        if(i<input.Length) {
+            int v=Digit(input[i])+45*Digit(input[i+1]);
+            if(v>255)throw new FormatException("Invalid Base45 tail");
+            output.WriteByte((byte)v);
+        }
+        return output.ToArray();
+    }
+    static int Digit(char c) {int i=Alphabet.IndexOf(c);return i<0?throw new FormatException("Invalid Base45 digit"):i;}
 }
