@@ -1,0 +1,22 @@
+# Vitae — Domain Context
+
+Estado: recorrido inicial en revisión. Fuente: Semantic Pressure de Vitae, revisión 21 (exploración cerrada).
+
+## Continuidad buscada
+
+Preservar el significado del dominio de Vitae para orientar su definición y realización posterior. Las dificultades económicas, expresivas y de continuidad motivan un espacio gratuito que facilite a las personas mantener y comunicar conocimiento sobre sí mismas sin sustituir su autoridad.
+
+## domain-context — ¿Qué lenguaje, conceptos, reglas y comportamientos pertenecen a este contexto?
+
+- **domain-language — ¿Qué lenguaje pertenece a este contexto?** Se expresa mediante el [vocabulario](vocabulary.md).
+- **domain-concepts — ¿Qué conceptos abarca?** Contiene conocimiento personal, intenciones, trayectorias y sus transformaciones; primera definición en el vocabulario.
+- **domain-behaviors — ¿Qué comportamientos expresa?** Pendiente de documentación: derivación, reconciliación, conservación y asistencia.
+- **domain-capabilities — ¿Qué capacidades nacen desde este dominio?** Pendiente de documentación: expresión, evolución, representación y materialización.
+- **domain-consumers — ¿Qué productos o servicios usan este significado?** Vitae es el producto identificado; otros consumidores no están determinados.
+- **context-boundaries — ¿Qué decisiones delimitan este contexto?** Pendiente de documentación: autonomía, privacidad, gratuidad y límites de comunicación propia.
+
+## Procedencia y realización
+
+Respuestas A1, A2, A17, A20, A41 y A52–A56 de la revisión 21. La fuente exploratoria no se publica en este repositorio en esta iteración. Markdown y front-matter son una realización provisional; las preguntas se recuperaron de la instantánea de Docs Standard del 2 de diciembre de 2026.
+
+No se ha definido aquí arquitectura, esquema de datos ni infraestructura.
