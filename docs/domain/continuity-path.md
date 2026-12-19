@@ -11,7 +11,7 @@ Preservar el significado del dominio de Vitae para orientar su definición y rea
 - **domain-language — ¿Qué lenguaje pertenece a este contexto?** Se expresa mediante el [vocabulario](vocabulary.md).
 - **domain-concepts — ¿Qué conceptos abarca?** Contiene conocimiento personal, intenciones, trayectorias y sus transformaciones; definición en el vocabulario y [reglas de coherencia de trayectorias](trajectory-consistency.md), complementadas por [integridad histórica](knowledge-conservation.md).
 - **domain-behaviors — ¿Qué comportamientos expresa?** [Formación y evolución de trayectorias](trajectory-behavior.md): especialización, generalización y reconciliación. [Conservación e integridad histórica](knowledge-conservation.md): historial, intervención, eliminación y recuperación. [Asistencia e interoperabilidad](assistance-behavior.md): modos de asistencia, propuestas revisables y autoridad humana.
-- **domain-capabilities — ¿Qué capacidades nacen desde este dominio?** Pendiente de documentación: expresión, evolución, representación y materialización.
+- **domain-capabilities — ¿Qué capacidades nacen desde este dominio?** [Representación y materialización](representation-behavior.md): expresión comunicativa, idiomas y medios. La formación y evolución se describen en [comportamiento de trayectorias](trajectory-behavior.md); queda pendiente revisar la cobertura de capacidades.
 - **domain-consumers — ¿Qué productos o servicios usan este significado?** Vitae es el producto identificado; otros consumidores no están determinados.
 - **context-boundaries — ¿Qué decisiones delimitan este contexto?** Pendiente de documentación: autonomía, privacidad, gratuidad y límites de comunicación propia.
 
