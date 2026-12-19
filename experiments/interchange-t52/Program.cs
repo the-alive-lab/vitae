@@ -8,7 +8,7 @@ using System.Text.Json.Nodes;
 // First milestone: JSON formats x built-in compressors x binary/Base64Url.
 var sizes = args.Length > 2 ? args[2].Split(',').Select(int.Parse).ToArray() : new[] { 256, 1024, 4096, 16384, 65536, 262144, 1048576 };
 var categories = args.Length > 3 ? args[3].Split(',') : new[] { "small-event", "multi-effect", "events", "snapshot", "text", "repeated", "unicode", "relations", "incompressible" };
-var formats = new[] { "json-pretty", "json", "json-short", "json-positional" };
+var formats = new[] { "json-pretty", "json", "json-short", "json-positional", "messagepack", "cbor" };
 var compressors = new[] { "none", "deflate", "zlib", "gzip", "brotli" };
 var transports = new[] { "binary", "base64url", "base45" };
 int repeat = args.Length > 0 ? int.Parse(args[0]) : 9;
@@ -122,10 +122,14 @@ byte[] Serialize(JsonNode node,string format) => format switch {
     "json" => JsonSerializer.SerializeToUtf8Bytes(node),
     "json-short" => JsonSerializer.SerializeToUtf8Bytes(Rename(node,shortKeys)),
     "json-positional" => JsonSerializer.SerializeToUtf8Bytes(Positional(node)),
+    "messagepack" => BinaryCodecs.MessagePackEncode(node),
+    "cbor" => BinaryCodecs.CborEncode(node),
     _ => throw new NotSupportedException(format)
 };
 JsonNode Deserialize(byte[] bytes,string format)
 {
+    if(format=="messagepack")return BinaryCodecs.MessagePackDecode(bytes);
+    if(format=="cbor")return BinaryCodecs.CborDecode(bytes);
     var parsed=JsonNode.Parse(bytes)??throw new InvalidDataException("Empty document");
     return format switch {
         "json-pretty" or "json" => parsed,
