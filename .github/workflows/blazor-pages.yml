@@ -1,0 +1,41 @@
+name: Publish Blazor PWA
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - run: python3 src/Vitae.BrowserLab/generate-icons.py
+      - run: dotnet publish src/Vitae.BrowserLab/Vitae.BrowserLab.csproj -c Release -o publish
+      - run: |
+          cp CNAME publish/wwwroot/CNAME
+          touch publish/wwwroot/.nojekyll
+          test -f publish/wwwroot/app.mjs
+          test -f publish/wwwroot/runtimes/wllama.mjs
+          test -f publish/wwwroot/runtimes/webllm.mjs
+          test -f publish/wwwroot/service-worker-assets.js
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: publish/wwwroot
+  deploy:
+    needs: publish
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
