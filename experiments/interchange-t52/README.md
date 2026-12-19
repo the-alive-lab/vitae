@@ -1,0 +1,66 @@
+# Vitae — T5.2: intercambio experimental (primera iteración)
+
+**Estado:** implementado y persistido en rama experimental; compilación y ejecución C# **no verificadas** en este entorno (SDK .NET ausente). **No utilizar resultados simulados como mediciones.**
+
+## Objetivo
+
+Comparar tamaños y costes de ida y vuelta para corpus sintéticos, preservando el contenido equivalente. Este experimento **no** fija el contrato de eventos, el almacenamiento ni la tecnología de intercambio de Vitae. La fuente del dominio permanece en [docs/domain](../../docs/domain).
+
+## Ejecutar
+
+Requiere SDK .NET 11:
+
+```bash
+dotnet run --project experiments/interchange-t52/Vitae.Interchange.Bench.csproj -c Release -- 9 results
+```
+
+Prueba reducida inicial (1 repetición medida, tamaños 256 B y 1024 B, dos categorías):
+
+```bash
+dotnet run --project experiments/interchange-t52/Vitae.Interchange.Bench.csproj -c Release -- 1 quick-results 256,1024 small-event,multi-effect
+```
+
+Parámetros posicionales: (1) repeticiones medidas, por defecto 9; (2) carpeta de resultados, por defecto `results`; (3) tamaños separados por comas; (4) categorías separadas por comas. Cada combinación recibe 3 ejecuciones de calentamiento. El corpus usa semilla fija 42. Registrar carga de CPU, temperatura, alimentación, navegador, OS, versión de .NET y SHA de Git en cada corrida controlada.
+
+## Estado de cobertura
+
+| Dimensión | Presente | Pendiente |
+|---|---|---|
+| Serialización | JSON identado, minificado, abreviado y posicional etiquetado | MessagePack, CBOR |
+| Compresión | Ninguna, DEFLATE, ZLib, GZip, Brotli, nivel Optimal | niveles alternativos y Zstandard |
+| Transporte | bytes, Base64Url, Base45 RFC 9285 | capacidades/lecturas QR y URLs reales |
+| Corpus | nueve familias, siete tamaños, semilla fija | corpus más semántico y control explícito de compresibilidad |
+| Validación | ida/vuelta semántica y límite de descompresión | mutaciones, evolución de contrato, interoperabilidad |
+| Métricas | bytes por etapa, tiempo total mediana/p95, asignación | medición aislada por fase, energía, WASM/MAUI |
+| Entornos | código fuente portable | ejecución desktop, Blazor WASM y MAUI |
+
+Los tamaños de referencia son **umbrales aproximados**, pues cada muestra se compone de elementos completos y puede superar el umbral. JSON posicional utiliza una etiqueta explícita `@map` para no confundir un objeto con un array del dominio; esa sobrecarga también se mide. La variante `json-short` utiliza diccionario estático **solo del experimento**, no un esquema publicado.
+
+## Protocolo de validación
+
+1. `dotnet build ... -c Release` y prueba reducida; solucionar problemas reales de compilación antes de atribuir verificaciones.
+2. Inspeccionar `quick-results/results.json`: todos los registros deben declarar `verified: true`. Cualquier error invalida esa combinación.
+3. Ejecutar corpus completo tres veces con configuración idéntica y en orden reordenado, registrando condiciones y revisiones.
+4. Comparar resultados y producir tablas por tamaño/categoría/serializador/compresor/transporte. Interpretar `median_ms` y `p95_ms` como **ciclo completo con comprobación de igualdad**, no como suma de mediciones independientes. El benchmark registra asignaciones por hilo; no equivale al pico total de memoria.
+5. Ejecutar después en navegador y MAUI; no dar por supuesta la compatibilidad de bibliotecas o la equivalencia de mediciones entre runtimes.
+
+`results.json` y `results.csv` se generan localmente. No almacenar información personal real ni subir resultados que la contengan.
+
+## Descubrimientos documentales
+
+- [Conservación e integridad histórica](../../docs/domain/knowledge-conservation.md) contempla historial transversal, intervención explícita y eliminación definitiva: un log perpetuo e inmutable **no es un requisito**.
+- [Coherencia de trayectorias](../../docs/domain/trajectory-consistency.md) exige ascendencia semántica estricta y consolidación de cambios dependientes; el corpus simula relaciones, no impone esquema.
+- [Responsabilidades y límites](../../docs/domain/scope.md) prohíbe que Alive Lab almacene conocimiento personal de usuarios. Fragmentos de URL y códigos QR contienen material que puede ser expuesto sin cifrado.
+- [Mermaid Live Editor serde.ts](https://github.com/mermaid-js/mermaid-live-editor/blob/develop/src/lib/util/serde.ts) usa JSON.stringify → TextEncoder → pako.deflate nivel 9 → Base64 URL-safe, prefijo `pako:`; admite `base64:` sin compresión como alternativa. Es antecedente, no óptimo establecido.
+- [MessagePack para C#](https://www.nuget.org/packages/MessagePack/) y [System.Formats.Cbor](https://www.nuget.org/packages/System.Formats.Cbor/) son candidatos para pruebas; su carga, trimming y compatibilidad efectiva en Blazor/MAUI no están verificadas. Consultar versiones y avisos de seguridad antes de incorporarlos.
+- [RFC 9285](https://www.rfc-editor.org/rfc/rfc9285) define Base45 para codificación QR alfanumérica; el menor número de bits por carácter QR no permite inferir desempeño de escaneo sin medirlo.
+
+## Restricciones técnicas y de seguridad
+
+Los importadores reales deben incorporar límites de tamaño comprimido/descomprimido, profundidad estructural, recuento de eventos, tiempos, identificadores, hashes, versión de formato y reglas de importación idempotente. El límite de expansión del benchmark es una defensa experimental simple, **no una implementación de importador seguro**.
+
+Comprimir **antes** de cifrar. Base64Url y Base45 no son cifrado. Para enlaces, no asumir que todo contenido en `#fragment` permanece invisible a historial local, extensiones, capturas, analíticas del lado cliente, portapapeles o al compartir la URL.
+
+## Continuidad T5.2
+
+Conservar como pendientes: ejecutar la compilación, añadir binarios y niveles de compresión, medición por etapa, QR real, enlaces entre navegadores, versiones y cifrado autenticado. La selección de formato pertenece a una decisión posterior informada por evidencia.
