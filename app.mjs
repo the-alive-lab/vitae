@@ -1,0 +1,17 @@
+import {defaults,instruction} from './config.mjs';
+const $=id=>document.getElementById(id), log=s=>{$('log').textContent+=s+'\n';$('log').scrollTop=$('log').scrollHeight};
+if(!crossOriginIsolated&&isSecureContext&&navigator.serviceWorker){try{await navigator.serviceWorker.register('./coi.js');await navigator.serviceWorker.ready;if(!sessionStorage.getItem('coi-reload')){sessionStorage.setItem('coi-reload','1');location.reload();await new Promise(()=>{});}}catch(e){log('Isolation: '+e)}}
+const cases=await fetch('./cases.json').then(r=>r.json());
+const caps={secure:isSecureContext,isolated:crossOriginIsolated,threads:navigator.hardwareConcurrency,webgpu:!!navigator.gpu,userAgent:navigator.userAgent,deviceMemory:navigator.deviceMemory??null};$('caps').textContent=JSON.stringify(caps,null,2);
+for(const k of ['gguf','mlc'])$(k).value=defaults[k];
+const evidence={caps,instruction,cases,runs:[]};let busy=false,stop=false;
+$('stop').onclick=()=>{stop=true;log('Stop requested')};
+$('run').onclick=async()=>{if(busy)return;busy=true;stop=false;$('run').disabled=true;let engine;const runtime=$('runtime').value,mode=$('mode').value;const c={...defaults,runtime,mode,backend:runtime,threads:Number($('threads').value),gguf:$('gguf').value,mlc:$('mlc').value};const run={config:c,started:new Date().toISOString(),results:[]};evidence.runs.push(run);try{
+if(runtime==='webllm'&&(!navigator.gpu||!await navigator.gpu.requestAdapter()))throw Error('WebGPU adapter unavailable');
+if(runtime==='wllama'&&c.threads>1&&!crossOriginIsolated)throw Error('Use one thread or trusted HTTPS with isolation');
+const t=performance.now();engine=await (await import('./runtimes/'+runtime+'.mjs')).load(c,log);run.load_ms=performance.now()-t;log('Loaded in '+Math.round(run.load_ms)+' ms');
+for(const item of mode==='test'?cases.slice(0,1):cases){if(stop)break;const t=performance.now();let first=null;try{const r=await engine.infer(instruction+'\n\n'+item.source,()=>{first??=performance.now()});const end=performance.now();const row={id:item.id,...r,wall_ms:end-t,ttft_ms:first===null?null:first-t,tokens_per_second:r.output_tokens>1&&first!==null&&end>first?(r.output_tokens-1)*1000/(end-first):null};run.results.push(row);log(JSON.stringify(row,null,2));}catch(e){run.results.push({id:item.id,error:String(e),stack:e.stack});log(e.stack||String(e));break}}
+}catch(e){run.error=String(e);run.stack=e.stack;log(e.stack||String(e))}finally{try{await engine?.close()}catch(e){run.cleanup_error=String(e)}run.ended=new Date().toISOString();busy=false;$('run').disabled=false;log('Finished; export results.')}};
+function download(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+$('save').onclick=()=>download(new Blob([JSON.stringify(evidence,null,2)],{type:'application/json'}),'vitae-browser-results.json');
+$('zip').onclick=async()=>{try{const {zipSync,strToU8}=await import('https://cdn.jsdelivr.net/npm/fflate@0.8.2/esm/browser.js');download(new Blob([zipSync({'results.json':strToU8(JSON.stringify(evidence,null,2))})],{type:'application/zip'}),'vitae-browser-results.zip')}catch(e){log('ZIP unavailable; use JSON: '+e)}};
