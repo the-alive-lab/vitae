@@ -23,11 +23,15 @@ Vitae facilita representar y materializar cualquier trayectoria, incluida la per
 
 El currículum es una expresión particular, no un nivel obligatorio entre trayectoria y representación. Vitae puede ofrecer experiencias especializadas para crear currículums u otras presentaciones sobre una base semántica común.
 
+### Una representación por intención
+
+Cada intención admite una única representación semántica, que puede evolucionar y no necesita estar terminada al crear la intención. Si se necesitan expresiones comunicativamente distintas de manera coexistente, se explicitan intenciones distintas, derivadas o hermanas según corresponda. Variantes lingüísticas equivalentes y materializaciones compatibles no constituyen nuevas representaciones.
+
 ### Distinguir transformación de comunicación
 
 Una representación puede resumir, priorizar u omitir detalles comunicativos mientras conserve la intención de la trayectoria. Si cambia el conocimiento que se desea mostrar para una intención distinta, corresponde modificar o especializar la trayectoria.
 
-Ejemplo ilustrativo: una trayectoria científica contiene veinte publicaciones. Una representación breve puede mencionar el total y destacar tres publicaciones; una extensa puede enumerarlas. Si la persona desea presentarse específicamente como investigadora en neurociencia, seleccionar y transformar el conocimiento para esa nueva intención corresponde a una especialización, no meramente a un cambio de formato.
+Ejemplo ilustrativo: una trayectoria científica contiene veinte publicaciones. Si se necesitan simultáneamente una presentación breve que mencione el total y destaque tres publicaciones y otra extensa que las enumere, se explicitan las intenciones correspondientes. Una modificación de la expresión vigente puede evolucionar su representación sin crear otra coexistente. Si la persona desea presentarse específicamente como investigadora en neurociencia, seleccionar y transformar el conocimiento para esa nueva intención corresponde a una especialización, no meramente a un cambio de formato.
 
 La selección comunicativa no elimina conocimiento de la trayectoria ni modifica por sí misma su historial.
 
@@ -51,8 +55,8 @@ No se presume que cada cambio del conocimiento deba modificar todas las represen
 
 ## Cuestiones abiertas
 
-No se han determinado idiomas iniciales, formatos de exportación comprometidos, plantillas, mecanismos de traducción, cardinalidades técnicas ni reglas de compatibilidad entre representaciones y medios. Las distinciones anteriores no seleccionan una arquitectura de renderizado.
+No se han determinado idiomas iniciales, formatos de exportación comprometidos, plantillas, mecanismos de traducción, cardinalidades de implementación ni reglas de compatibilidad entre representaciones y medios. Las distinciones anteriores no seleccionan una arquitectura de renderizado.
 
 ## Procedencia
 
-Semantic Pressure de Vitae, revisión 21: A19, A21–A25 y A40 (aceptación parcial); consolidaciones aprobadas C9 y C10. C10 generaliza el conocimiento previamente expresado en términos curriculares y distingue transformación intencional, selección comunicativa, idioma y formato. Los ejemplos son ilustrativos. La fuente exploratoria permanece fuera del repositorio público.
+Semantic Pressure de Vitae, revisión 21: A19, A21–A25 y A40 (aceptación parcial); consolidaciones aprobadas C9 y C10. C10 generaliza el conocimiento previamente expresado en términos curriculares y distingue transformación intencional, selección comunicativa, idioma y formato. La revisión documental del 19 de diciembre de 2026, posterior a la exploración, adopta conjuntamente una representación semántica por intención y múltiples materializaciones compatibles, con variantes lingüísticas equivalentes. Corrige la multiplicidad de representaciones introducida en la primera versión documental. Los ejemplos son ilustrativos. La fuente exploratoria permanece fuera del repositorio público.
