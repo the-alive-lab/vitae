@@ -1,0 +1,35 @@
+name: Vitae T5.2 interchange experimental check
+on:
+  push:
+    branches: [experiment/t5-2-interchange-benchmark]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 11.0.x
+      - name: Build experimental benchmark
+        run: dotnet build experiments/interchange-t52/Vitae.Interchange.Bench.csproj -c Release
+      - name: Synthetic smoke run
+        run: dotnet run --no-build -c Release --project experiments/interchange-t52/Vitae.Interchange.Bench.csproj -- 1 quick-results 256,1024 small-event,multi-effect
+      - name: Verify all combinations
+        shell: python
+        run: |
+          import json
+          p = 'quick-results/results.json'
+          with open(p, encoding='utf-8') as f: data = json.load(f)
+          failed = [r for r in data['results'] if not r['verified']]
+          print('total', len(data['results']), 'failed', len(failed))
+          for row in failed[:10]: print(row)
+          assert data['results'] and not failed
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vitae-t52-smoke-results
+          path: quick-results/
+          if-no-files-found: ignore
