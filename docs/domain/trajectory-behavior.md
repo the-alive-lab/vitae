@@ -48,8 +48,8 @@ Ejemplo ilustrativo: si una persona incorpora experiencia docente a una trayecto
 
 ## Límites y cuestiones abiertas
 
-No se fija una secuencia de pantallas, un algoritmo de reconciliación ni una implementación de atomicidad. La identificación automática de dependencias semánticas y la calidad de las propuestas asistidas requieren realización y evaluación posteriores. El historial y la recuperación de modificaciones se documentarán desde su propia perspectiva.
+No se fija una secuencia de pantallas, un algoritmo de reconciliación ni una implementación de atomicidad. La identificación automática de dependencias semánticas y la calidad de las propuestas asistidas requieren realización y evaluación posteriores. El historial y la recuperación de modificaciones se describen en [Conservación e integridad histórica](knowledge-conservation.md).
 
 ## Procedencia
 
-Semantic Pressure de Vitae, revisión 21: P14, P42–P51; consolidaciones C7, C9 y C11. P13 conserva la posición histórica de no exigir una trayectoria previamente elaborada; C9 precisa que la creación de un currículum constituye también una trayectoria personal. La fuente exploratoria no se publica en esta rama.
+Semantic Pressure de Vitae, revisión 21: P14, P42–P51; consolidaciones C7, C9 y C11. P13 conserva la posición histórica de no exigir una trayectoria previamente elaborada; C9 precisa que comenzar creando un currículum genera también la trayectoria personal si aún no existe. La fuente exploratoria no se publica en esta rama.
