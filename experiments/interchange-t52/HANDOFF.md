@@ -1,0 +1,66 @@
+# Handoff — Vitae / Semantic Pressure T5.2
+
+**Fecha:** 2026-12-19
+**Responsable:** Limen — Development
+**Origen:** Bootstrap de evaluación experimental de formatos de intercambio.
+**Destino:** Continuación de experimento y posterior reincorporación de evidencia a Semantic Pressure T5.2.
+**Rama:** `experiment/t5-2-interchange-benchmark`, iniciada desde `main`.
+**Último commit persistido en esta etapa:** `301f866c4ce4673cf00325f21fa353f514ddfeab`.
+**Main:** no modificado por esta ejecución; ninguna integración autorizada.
+
+## Propósito y límites
+
+Investigar formatos de transferencia para bases consolidadas y eventos incrementales de Vitae, sin fijar contratos, bibliotecas ni decisiones definitivas. Los mecanismos candidatos son archivo, QR y enlace autocontenido. No se requieren conexión directa entre dispositivos ni servidores de Alive Lab que almacenen datos personales. El corpus debe permanecer sintético.
+
+## Fuentes consultadas
+
+- `docs/domain/knowledge-conservation.md`: el historial transversal se reconstruye con eventos; permite intervención explícita y eliminación definitiva dentro del alcance autorizado.
+- `docs/domain/trajectory-consistency.md`: una trayectoria derivada tiene un único antecedente semántico y las modificaciones dependientes se consolidan juntas.
+- `docs/domain/representation-behavior.md`: separar trayectoria, representación semántica y materialización.
+- `docs/domain/scope.md`: autonomía local y prohibición de almacenar conocimiento personal en Alive Lab.
+- `docs/domain/vocabulary.md` y `docs/domain/continuity-path.md`: corpus no debe reducir dominio a un CV o suponer un esquema de almacenamiento.
+- Mermaid Live Editor `src/lib/util/serde.ts`: `JSON.stringify`, UTF-8, `pako.deflate(level:9)`, Base64URL y prefijo `pako:`; alternativa `base64:`. Referente técnico, no decisión de Vitae.
+- RFC 9285 para Base45, candidato para modo QR alfanumérico.
+- NuGet MessagePack y System.Formats.Cbor identificados como candidatos de investigación; compatibilidad WASM/MAUI y seguridad quedan pendientes de validar.
+
+## Realizado y persistido
+
+- Creada rama independiente y carpeta `experiments/interchange-t52`.
+- `Program.cs`: corpus determinista con 9 categorías y 7 umbrales; JSON indentado, minificado, nombres abreviados y posicional etiquetado; compresión none/DEFLATE/ZLib/GZip/Brotli; transporte bytes/Base64Url/Base45; ida/vuelta semántica obligatoria por combinación; límite experimental de expansión; mediana y p95 del ciclo completo, bytes por etapa y asignaciones por hilo; exporta JSON/CSV.
+- `Vitae.Interchange.Bench.csproj`: consola net11.0 con solo bibliotecas integradas.
+- `README.md`: procedimiento, alcance exacto, limitaciones, seguridad y pendientes.
+- `.github/workflows/interchange-t52.yml`: compila en SDK 11, ejecuta matriz reducida, falla ante errores de roundtrip y sube artefactos de resultados.
+
+## Verificación y evidencia
+
+- Confirmada por conector GitHub la persistencia de archivos y la creación de la rama.
+- Verificado documentalmente el funcionamiento de Mermaid `serde.ts` y las fuentes del dominio en `main`.
+- **Compilación C#: no ejecutada localmente**: entorno de trabajo sin comando `dotnet`, y sin acceso de red para instalar SDK. **No existen aún mediciones C# de tamaño ni rendimiento atribuidas a esta ejecución.**
+- Primer run de GitHub Actions: `50466399598`, observado en estado `queued`. Su conclusión deberá recuperarse posteriormente.
+- **No probado:** WASM, MAUI, compatibilidad binaria, tamaños QR, escaneo, URLs compartidas, cifrado, niveles de compresión alternativos.
+- **Aceptación humana y decisión arquitectónica:** pendientes.
+
+## Limitaciones conscientes de la iteración
+
+- Prioriza primera prueba reproducible antes de incorporar dependencias externas.
+- Corpus ilustra relaciones y efectos, no define evento real. Los umbrales son aproximados y pueden excederse por unidad de registro.
+- No están implementados MessagePack, CBOR, Zstandard ni selección de nivel. Para comparar esos elementos, extender el mismo corpus y validar roundtrip antes de medir.
+- `median_ms` y `p95_ms` incorporan serialización, compresión, codificación, reversión **y comprobación estructural**; no son mediciones aisladas por etapa. Los bytes sí se registran por etapa.
+- Base45 tiene recargo textual, pero optimización por modo QR debe verificarse generando QR físicos a igualdad de nivel de corrección de errores.
+- El experimento protege parcialmente frente a descompresión sin límites, pero no es un importador endurecido.
+- Versionado, confidencialidad, intervención histórica y borrado semántico requieren experimentos específicos.
+
+## Próximos pasos, en orden
+
+1. Consultar run de Actions `50466399598`, revisar compilación y errores; corregir exclusivamente la rama. Primera acción ejecutable.
+2. Recuperar artefactos `quick-results` y exigir 100% de equivalencia; si falta evidencia, no marcar verificado.
+3. Ejecutar corpus completo en desktop bajo condiciones registradas y repetir con orden reconfigurado.
+4. Incorporar MessagePack y CBOR tras evaluar versiones/compatibilidad. Añadir Zstandard y niveles cuando sean viables, sin esconder exclusiones.
+5. Separar tiempos por fase, calibrar repeticiones y controlar sesgo por orden, calentamiento, GC y tamaño.
+6. Ejecutar subconjuntos idénticos en Blazor WASM y MAUI; registrar restricciones y fallas con evidencia.
+7. Generar QR reales y URLs autocontenidas; evaluar tasa de éxito de escaneo, longitud, fragmentos, cliente desconectado y exposición de información.
+8. Producir tablas comparativas, recomendaciones **condicionales** por transporte y handoff final a Semantic Pressure T5.2.
+
+## Criterio de cierre
+
+Solo cerrar tras mediciones reales, roundtrip equivalente, reproducibilidad, límites explícitos y evaluación diferenciada para archivos, QR y enlaces. Ninguna decisión definitiva de formato se encuentra autorizada por este handoff.
