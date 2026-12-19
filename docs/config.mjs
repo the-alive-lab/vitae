@@ -1,3 +1,0 @@
-export const defaults={gguf:'https://huggingface.co/unsloth/Qwen3-0.6B-GGUF/resolve/main/Qwen3-0.6B-Q4_K_M.gguf',mlc:'Qwen3-0.6B-q4f16_1-MLC',wllama:'2.3.7',webllm:'0.2.79',maxTokens:256};
-export const instruction='Resume el siguiente texto en español de forma compacta. Conserva los hechos relevantes, cifras y distinciones. No inventes información. Devuelve solamente el resumen.';
-export const chat=p=>'<|im_start|>user\n'+p+' /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n';
