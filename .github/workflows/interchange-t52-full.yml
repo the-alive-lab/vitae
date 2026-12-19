@@ -1,0 +1,45 @@
+name: Vitae T5.2 full synthetic interchange matrix
+on:
+  push:
+    branches: [experiment/t5-2-interchange-benchmark]
+    paths: [.github/workflows/interchange-t52-full.yml, experiments/interchange-t52/Program.cs, experiments/interchange-t52/BinaryCodecs.cs]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  full:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 11.0.x
+      - name: Run complete experimental matrix
+        run: dotnet run --project experiments/interchange-t52/Vitae.Interchange.Bench.csproj -c Release -- 9 full-results
+      - name: Summarize and assert all combinations
+        shell: python
+        run: |
+          import json, statistics, collections
+          with open('full-results/results.json', encoding='utf-8') as f: data=json.load(f)
+          rows=data['results']
+          bad=[r for r in rows if not r['verified']]
+          print('TOTAL',len(rows),'VERIFIED',len(rows)-len(bad),'FAILED',len(bad))
+          for r in bad[:10]:print('ERROR',r)
+          assert rows and not bad
+          for size in [256,1024,4096,16384,65536,262144,1048576]:
+              sample=[r for r in rows if r['target']==size and r['transport']=='binary' and r['category'] in ('small-event','text','incompressible')]
+              print('SIZE',size)
+              for category in ('small-event','text','incompressible'):
+                  subset=[r for r in sample if r['category']==category]
+                  for r in sorted(subset,key=lambda x:x['encoded'])[:5]:
+                      print('BEST',category,r['format'],r['compressor'],r['encoded'],'bytes','median_ms',round(r['median_ms'],3))
+          for format in sorted(set(r['format'] for r in rows)):
+              subset=[r for r in rows if r['format']==format and r['transport']=='binary' and r['compressor']=='none']
+              print('RAW_RATIO',format,round(statistics.median(r['encoded']/r['baseline'] for r in subset),4))
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vitae-t52-full-results
+          path: full-results/
+          if-no-files-found: ignore
