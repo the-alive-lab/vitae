@@ -33,11 +33,11 @@ Una representación puede resumir, priorizar u omitir detalles comunicativos mie
 
 Ejemplo ilustrativo: una trayectoria científica contiene veinte publicaciones. Si se necesitan simultáneamente una presentación breve que mencione el total y destaque tres publicaciones y otra extensa que las enumere, se explicitan las intenciones correspondientes. Una modificación de la expresión vigente puede evolucionar su representación sin crear otra coexistente. Si la persona desea presentarse específicamente como investigadora en neurociencia, seleccionar y transformar el conocimiento para esa nueva intención corresponde a una especialización, no meramente a un cambio de formato.
 
-La selección comunicativa no elimina conocimiento de la trayectoria ni modifica por sí misma su historial.
+La selección comunicativa no elimina conocimiento de la trayectoria ni modifica por sí misma su historial de conocimiento; las modificaciones de la representación sí pertenecen al historial transversal.
 
 ### Materializar
 
-Vitae debe permitir representaciones independientes del formato que puedan materializarse en medios compatibles y representaciones especializadas cuando las capacidades de un medio lo justifiquen. PDF y Markdown son ejemplos de materializaciones, no una lista de formatos comprometidos para la primera entrega.
+Vitae debe permitir representaciones independientes del formato que puedan materializarse en medios compatibles y adaptaciones especializadas al medio cuando sus capacidades lo justifiquen, sin multiplicar representaciones semánticas para una misma intención. Si la adaptación altera la intención comunicativa, corresponde explicitar otra intención. PDF y Markdown son ejemplos de materializaciones, no una lista de formatos comprometidos para la primera entrega.
 
 No se exige duplicar una representación por cada formato cuando su significado comunicativo puede conservarse. Tampoco se presume que todos los medios admitan las mismas posibilidades expresivas.
 
