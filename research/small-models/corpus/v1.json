@@ -1,0 +1,753 @@
+{
+  "version": "1.0.0",
+  "status": "draft_pending_review",
+  "purpose": "Vitae: short paragraph summary and translation",
+  "provenance": "16 cases adapted from public professional CV Hernán Álvarez Rubio, 2026-12-19, and 48 synthetic cases; no contact data. References authored by Limen, not independently validated.",
+  "protocol": {
+    "repetitions": 3,
+    "summary_instruction": "Resume el párrafo en español de forma concisa y fiel, sin añadir información.",
+    "translation_instruction": "Translate the paragraph into the target language, preserving meaning and details. Return only the translation.",
+    "evaluation": "Only input and task instruction are sent to candidate models; reference and required_facts are evaluator-only. Accept equivalent wording; penalize unsupported claims, omissions of essential facts, changed numbers, modality, negation and attribution. Translation references are not exclusive valid outputs. Record seed and decoding settings. Separate task scores. This is a development corpus, not a held-out test."
+  },
+  "cases": [
+    {
+      "id": "S01",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "cv_adapted",
+      "input": "Participé en la digitalización del ingreso masivo de denuncias de siniestros provenientes de entidades bancarias, incluyendo su procesamiento y continuidad hacia liquidación y determinación de pagos.",
+      "reference": "Digitalicé junto al equipo el ingreso masivo de denuncias bancarias y su continuidad hacia liquidación y determinación de pagos.",
+      "required_facts": [
+        "participación, no autoría exclusiva",
+        "denuncias bancarias",
+        "liquidación y determinación de pagos"
+      ]
+    },
+    {
+      "id": "S02",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "cv_adapted",
+      "input": "Contribuí al desarrollo de más de ocho microservicios y a la integración de cuatro medios de pago, utilizando principalmente C#, .NET y AWS.",
+      "reference": "Contribuí a más de ocho microservicios y cuatro integraciones de pago con C#, .NET y AWS.",
+      "required_facts": [
+        "más de ocho",
+        "cuatro",
+        "C#, .NET y AWS"
+      ]
+    },
+    {
+      "id": "S03",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "cv_adapted",
+      "input": "Me desempeñé como desarrollador Full Stack en la modernización de un ecosistema empresarial con aproximadamente 20 años de evolución, compuesto por múltiples aplicaciones y líneas de negocio.",
+      "reference": "Modernicé junto al equipo un ecosistema empresarial de unos 20 años como desarrollador Full Stack.",
+      "required_facts": [
+        "aproximadamente 20 años",
+        "Full Stack",
+        "modernización"
+      ]
+    },
+    {
+      "id": "S04",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "cv_adapted",
+      "input": "Estuve a cargo de la planificación técnica, distribución de tareas, revisión de código y acompañamiento de desarrolladores, además de comunicarme con stakeholders.",
+      "reference": "Lideré la planificación técnica, asignación de tareas, revisión de código, acompañamiento y comunicación con stakeholders.",
+      "required_facts": [
+        "planificación",
+        "tareas",
+        "revisión",
+        "acompañamiento",
+        "stakeholders"
+      ]
+    },
+    {
+      "id": "S05",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "cv_adapted",
+      "input": "La célula obtuvo autorización del cliente para clasificar determinados hallazgos de SonarQube como falsos positivos, tras alcanzar un nivel de confianza técnica.",
+      "reference": "El cliente autorizó al equipo a clasificar ciertos hallazgos de SonarQube como falsos positivos.",
+      "required_facts": [
+        "autorización del cliente",
+        "solo determinados hallazgos"
+      ]
+    },
+    {
+      "id": "S06",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "cv_adapted",
+      "input": "Participé en la modernización del proceso de toma de garantías y en la definición de infraestructura sobre AWS para facilitar la modernización de procesos y aplicaciones.",
+      "reference": "Participé en modernizar la toma de garantías y definir infraestructura AWS.",
+      "required_facts": [
+        "participación",
+        "garantías",
+        "AWS"
+      ]
+    },
+    {
+      "id": "S07",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "cv_adapted",
+      "input": "Asumí responsabilidades de liderazgo en proyectos de cumplimiento normativo, desde comprender necesidades regulatorias hasta diseñar y desarrollar soluciones serverless.",
+      "reference": "Lideré actividades de cumplimiento normativo desde el análisis regulatorio hasta soluciones serverless.",
+      "required_facts": [
+        "liderazgo",
+        "cumplimiento normativo",
+        "serverless"
+      ]
+    },
+    {
+      "id": "S08",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "cv_adapted",
+      "input": "Trabajé con stakeholders en el análisis de procesos empresariales, reconstrucción de conocimiento funcional e identificación de dependencias entre sistemas para optimizar la arquitectura y operación.",
+      "reference": "Colaboré con stakeholders para reconstruir conocimiento funcional, analizar procesos y dependencias y optimizar arquitectura y operación.",
+      "required_facts": [
+        "colaboración",
+        "conocimiento funcional",
+        "dependencias"
+      ]
+    },
+    {
+      "id": "S09",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "La biblioteca abre los martes y jueves de 10 a 16 horas. Durante enero solo abre los jueves por mantenimiento.",
+      "reference": "En enero la biblioteca abre solo los jueves de 10 a 16; normalmente también abre los martes.",
+      "required_facts": [
+        "enero",
+        "solo jueves",
+        "10 a 16"
+      ]
+    },
+    {
+      "id": "S10",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "El sensor registró 38,2 °C a las 14:00, pero la calibración está pendiente. No se puede confirmar que la temperatura real haya superado 38 °C.",
+      "reference": "El sensor marcó 38,2 °C a las 14:00; sin calibración no se confirma una temperatura real superior a 38 °C.",
+      "required_facts": [
+        "38,2",
+        "14:00",
+        "incertidumbre"
+      ]
+    },
+    {
+      "id": "S11",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "Ana propuso cambiar el horario. Luis aprobó únicamente realizar una prueba de dos semanas; el cambio permanente sigue pendiente.",
+      "reference": "Ana propuso el cambio; Luis aprobó una prueba de dos semanas, no el cambio permanente.",
+      "required_facts": [
+        "Ana propone",
+        "Luis aprueba prueba",
+        "dos semanas"
+      ]
+    },
+    {
+      "id": "S12",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "Compré tres cuadernos por 2.000 pesos cada uno y devolví uno sin usar. El comercio aún no ha procesado el reembolso.",
+      "reference": "Compré tres cuadernos a 2.000 pesos cada uno y devolví uno; el reembolso sigue pendiente.",
+      "required_facts": [
+        "tres",
+        "2.000 cada uno",
+        "uno devuelto",
+        "pendiente"
+      ]
+    },
+    {
+      "id": "S13",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "El servicio acepta solicitudes sin conexión, pero no confirma su recepción hasta sincronizar con el servidor. Los borradores permanecen en el dispositivo.",
+      "reference": "Las solicitudes se admiten offline y se confirman al sincronizar; los borradores quedan locales.",
+      "required_facts": [
+        "sin conexión",
+        "confirmación posterior",
+        "borradores locales"
+      ]
+    },
+    {
+      "id": "S14",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "La reunión del lunes se canceló. La del miércoles sigue programada, aunque todavía no se ha confirmado la sala.",
+      "reference": "Se canceló la reunión del lunes; la del miércoles sigue prevista sin sala confirmada.",
+      "required_facts": [
+        "lunes cancelado",
+        "miércoles vigente",
+        "sala pendiente"
+      ]
+    },
+    {
+      "id": "S15",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "El ensayo incluyó 24 muestras, de las cuales cuatro se descartaron por contaminación. Los resultados preliminares corresponden a las 20 restantes.",
+      "reference": "El ensayo preliminar analiza 20 de 24 muestras; cuatro se descartaron por contaminación.",
+      "required_facts": [
+        "24",
+        "4",
+        "20",
+        "preliminar"
+      ]
+    },
+    {
+      "id": "S16",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "Quiero aprender fotografía sin comprar una cámara nueva. Primero practicaré con el teléfono y luego decidiré si necesito otro equipo.",
+      "reference": "Practicaré fotografía con el teléfono antes de decidir si compro otro equipo.",
+      "required_facts": [
+        "intención",
+        "primero teléfono",
+        "compra no decidida"
+      ]
+    },
+    {
+      "id": "S17",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "El contrato permite cancelar sin costo hasta 48 horas antes de la cita. Después de ese plazo se cobra la mitad del precio, salvo emergencias acreditadas.",
+      "reference": "Cancelación gratuita hasta 48 horas antes; después, cobro del 50 %, salvo emergencias acreditadas.",
+      "required_facts": [
+        "48 horas",
+        "50%",
+        "excepción"
+      ]
+    },
+    {
+      "id": "S18",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "El equipo encontró una correlación entre humedad y fallos, pero no demostró causalidad. Se propone repetir el experimento con temperatura controlada.",
+      "reference": "Se observó correlación, no causalidad, entre humedad y fallos; se propone controlar la temperatura al repetir.",
+      "required_facts": [
+        "no causalidad",
+        "propuesta"
+      ]
+    },
+    {
+      "id": "S19",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "El paquete contiene dos adaptadores USB-C y un cable. No incluye cargador, aunque la fotografía del anuncio muestra uno.",
+      "reference": "Incluye dos adaptadores USB-C y un cable, pero no cargador pese a la foto.",
+      "required_facts": [
+        "dos adaptadores",
+        "un cable",
+        "sin cargador"
+      ]
+    },
+    {
+      "id": "S20",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "La aplicación guarda las notas localmente. Exportarlas es opcional y requiere una acción explícita; no existe sincronización automática.",
+      "reference": "Las notas son locales; exportación opcional y explícita, sin sincronización automática.",
+      "required_facts": [
+        "local",
+        "opcional",
+        "no automática"
+      ]
+    },
+    {
+      "id": "S21",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "El jardín recibe sol por la mañana y sombra por la tarde. Las plantas nuevas deben regarse cada dos días durante la primera semana.",
+      "reference": "El jardín tiene sol matinal y sombra vespertina; regar plantas nuevas cada dos días la primera semana.",
+      "required_facts": [
+        "mañana",
+        "tarde",
+        "cada dos días",
+        "primera semana"
+      ]
+    },
+    {
+      "id": "S22",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "Se reparó la fuga del baño, pero aún no se ha comprobado si la humedad de la pared disminuye. La revisión será el viernes.",
+      "reference": "Fuga reparada; reducción de humedad aún sin verificar, revisión el viernes.",
+      "required_facts": [
+        "reparación",
+        "no verificado",
+        "viernes"
+      ]
+    },
+    {
+      "id": "S23",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "El curso es gratuito para estudiantes, pero el certificado cuesta 15 dólares. No es necesario adquirirlo para acceder a las lecciones.",
+      "reference": "Estudiantes acceden gratis a las lecciones; certificado opcional de 15 dólares.",
+      "required_facts": [
+        "estudiantes",
+        "15 dólares",
+        "opcional"
+      ]
+    },
+    {
+      "id": "S24",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "La versión 2.1 corrige el error de importación de CSV. El problema de exportación a PDF permanece abierto y no forma parte de esta entrega.",
+      "reference": "La versión 2.1 corrige importación CSV, no exportación PDF.",
+      "required_facts": [
+        "2.1",
+        "CSV importación",
+        "PDF pendiente"
+      ]
+    },
+    {
+      "id": "S25",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "El tren sale a las 08:15 y llega a las 09:40 si no hay retrasos. El billete permite un cambio de fecha, pero no de destino.",
+      "reference": "Tren 08:15–09:40 previsto; billete permite cambiar fecha, no destino.",
+      "required_facts": [
+        "08:15",
+        "09:40",
+        "condicional",
+        "no destino"
+      ]
+    },
+    {
+      "id": "S26",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "La receta utiliza 250 g de harina y 150 ml de agua. Si la masa está seca, se añade agua de a poco, sin duplicar la cantidad inicial.",
+      "reference": "Mezclar 250 g de harina y 150 ml de agua; añadir agua gradualmente si está seca, sin duplicarla.",
+      "required_facts": [
+        "250 g",
+        "150 ml",
+        "condición"
+      ]
+    },
+    {
+      "id": "S27",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "El comité recomendó conservar el edificio, aunque la decisión corresponde al municipio. No se ha aprobado presupuesto para restaurarlo.",
+      "reference": "El comité recomienda conservar el edificio; decide el municipio y no hay presupuesto aprobado.",
+      "required_facts": [
+        "recomendación",
+        "autoridad municipal",
+        "sin presupuesto"
+      ]
+    },
+    {
+      "id": "S28",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "El teléfono antiguo funciona correctamente para llamadas y mensajes. La batería dura menos de cuatro horas con navegación, por lo que se considera reemplazar solo la batería.",
+      "reference": "El teléfono sirve para llamadas y mensajes; navegación dura menos de cuatro horas y se considera cambiar solo la batería.",
+      "required_facts": [
+        "menos de cuatro",
+        "solo batería",
+        "consideración"
+      ]
+    },
+    {
+      "id": "S29",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "El informe distingue tres incidentes confirmados de otros cinco reportes todavía en revisión. No corresponde sumar los ocho como incidentes confirmados.",
+      "reference": "Hay tres incidentes confirmados y cinco reportes en revisión, no ocho confirmados.",
+      "required_facts": [
+        "3",
+        "5",
+        "no 8 confirmados"
+      ]
+    },
+    {
+      "id": "S30",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "La copia de seguridad se completó a medianoche. La restauración no se ha ensayado, así que todavía no sabemos si los archivos son recuperables.",
+      "reference": "Copia completada a medianoche; recuperabilidad no verificada mediante restauración.",
+      "required_facts": [
+        "medianoche",
+        "restauración no probada"
+      ]
+    },
+    {
+      "id": "S31",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "El taller acepta hasta doce personas. Se reservan dos plazas para principiantes hasta el jueves; después quedan disponibles para cualquiera.",
+      "reference": "Taller de doce plazas; dos reservadas para principiantes hasta el jueves.",
+      "required_facts": [
+        "12",
+        "2",
+        "jueves"
+      ]
+    },
+    {
+      "id": "S32",
+      "task": "summary",
+      "source_language": "es",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "El proyecto propone reducir el consumo eléctrico un 10 % respecto al año anterior. La cifra es una meta, no un resultado medido.",
+      "reference": "La meta del proyecto es reducir el consumo eléctrico un 10 % frente al año anterior; aún no es un resultado.",
+      "required_facts": [
+        "10%",
+        "año anterior",
+        "meta"
+      ]
+    },
+    {
+      "id": "T01",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "cv_adapted",
+      "input": "Participé en la digitalización del ingreso masivo de denuncias de siniestros provenientes de entidades bancarias, incluyendo su procesamiento y continuidad hacia liquidación y determinación de pagos.",
+      "reference": "I participated in digitizing the bulk intake of insurance claims reported by banking institutions, including their processing and progression to settlement and payment determination."
+    },
+    {
+      "id": "T02",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "cv_adapted",
+      "input": "Contribuí al desarrollo de más de ocho microservicios y a la integración de cuatro medios de pago, utilizando principalmente C#, .NET y AWS.",
+      "reference": "I contributed to developing more than eight microservices and integrating four payment methods, primarily using C#, .NET and AWS."
+    },
+    {
+      "id": "T03",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "cv_adapted",
+      "input": "Me desempeñé como desarrollador Full Stack en la modernización de un ecosistema empresarial con aproximadamente 20 años de evolución, compuesto por múltiples aplicaciones y líneas de negocio.",
+      "reference": "I worked as a full-stack developer modernizing a business ecosystem that had evolved over approximately 20 years and comprised multiple applications and lines of business."
+    },
+    {
+      "id": "T04",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "cv_adapted",
+      "input": "La célula obtuvo autorización del cliente para clasificar determinados hallazgos de SonarQube como falsos positivos, tras alcanzar un nivel de confianza técnica.",
+      "reference": "After earning a level of technical trust, the team received client authorization to classify certain SonarQube findings as false positives."
+    },
+    {
+      "id": "T05",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "synthetic",
+      "input": "La nota permanece en el dispositivo hasta que la persona decide exportarla. No se envía automáticamente a ningún servidor.",
+      "reference": "The note remains on the device until the person decides to export it. It is not automatically sent to any server."
+    },
+    {
+      "id": "T06",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "synthetic",
+      "input": "La entrega se estima para el viernes, pero el proveedor aún no ha confirmado la fecha.",
+      "reference": "Delivery is estimated for Friday, but the supplier has not yet confirmed the date."
+    },
+    {
+      "id": "T07",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "synthetic",
+      "input": "El descuento se aplica únicamente a compras superiores a 50.000 pesos, no a compras de exactamente ese monto.",
+      "reference": "The discount applies only to purchases exceeding 50,000 pesos, not to purchases of exactly that amount."
+    },
+    {
+      "id": "T08",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "synthetic",
+      "input": "María dijo que el informe estaba incompleto; no afirmó que los datos fueran incorrectos.",
+      "reference": "María said the report was incomplete; she did not claim that the data was incorrect."
+    },
+    {
+      "id": "T09",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "synthetic",
+      "input": "La batería perdió un 15 % de capacidad después de seis meses de uso.",
+      "reference": "The battery lost 15% of its capacity after six months of use."
+    },
+    {
+      "id": "T10",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "synthetic",
+      "input": "Si el archivo ya existe, conserva la versión anterior antes de escribir la nueva.",
+      "reference": "If the file already exists, preserve the previous version before writing the new one."
+    },
+    {
+      "id": "T11",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "synthetic",
+      "input": "Me gustaría retomar la lectura, aunque todavía no he elegido un libro.",
+      "reference": "I would like to start reading again, although I have not chosen a book yet."
+    },
+    {
+      "id": "T12",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "synthetic",
+      "input": "El resultado es compatible con la hipótesis, pero no constituye una demostración.",
+      "reference": "The result is consistent with the hypothesis, but does not constitute proof."
+    },
+    {
+      "id": "T13",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "synthetic",
+      "input": "La puerta queda cerrada con llave a partir de las nueve, excepto cuando hay actividades programadas.",
+      "reference": "The door is locked from nine onward, except when scheduled activities are taking place."
+    },
+    {
+      "id": "T14",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "synthetic",
+      "input": "El equipo revisó el código y encontró dos errores, uno de los cuales ya fue corregido.",
+      "reference": "The team reviewed the code and found two bugs, one of which has already been fixed."
+    },
+    {
+      "id": "T15",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "synthetic",
+      "input": "Agrega media cucharadita de sal y mezcla hasta que no queden grumos.",
+      "reference": "Add half a teaspoon of salt and mix until no lumps remain."
+    },
+    {
+      "id": "T16",
+      "task": "translation",
+      "source_language": "es",
+      "target_language": "en",
+      "origin": "synthetic",
+      "input": "No hace falta instalar la aplicación para consultar la documentación pública.",
+      "reference": "You do not need to install the application to access the public documentation."
+    },
+    {
+      "id": "T17",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "cv_adapted",
+      "input": "I was responsible for technical planning, task allocation, code reviews and mentoring developers, as well as communicating with stakeholders.",
+      "reference": "Estuve a cargo de la planificación técnica, distribución de tareas, revisión de código y acompañamiento de desarrolladores, además de comunicarme con stakeholders."
+    },
+    {
+      "id": "T18",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "cv_adapted",
+      "input": "I participated in modernizing the guarantee intake process and defining AWS infrastructure to support the modernization of business processes and applications.",
+      "reference": "Participé en la modernización del proceso de toma de garantías y en la definición de infraestructura AWS para apoyar la modernización de procesos y aplicaciones empresariales."
+    },
+    {
+      "id": "T19",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "cv_adapted",
+      "input": "I took on leadership responsibilities in regulatory compliance projects, from understanding regulatory needs to designing and developing serverless solutions.",
+      "reference": "Asumí responsabilidades de liderazgo en proyectos de cumplimiento normativo, desde comprender necesidades regulatorias hasta diseñar y desarrollar soluciones serverless."
+    },
+    {
+      "id": "T20",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "cv_adapted",
+      "input": "I worked with stakeholders to analyze business processes, reconstruct functional knowledge and identify dependencies between systems.",
+      "reference": "Trabajé con stakeholders para analizar procesos empresariales, reconstruir conocimiento funcional e identificar dependencias entre sistemas."
+    },
+    {
+      "id": "T21",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "The backup completed successfully, but recovery has not been tested.",
+      "reference": "La copia de seguridad se completó correctamente, pero la recuperación no se ha probado."
+    },
+    {
+      "id": "T22",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "The appointment was moved from Tuesday to Thursday at 3 p.m.",
+      "reference": "La cita se trasladó del martes al jueves a las 15:00."
+    },
+    {
+      "id": "T23",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "The fee is refundable unless the reservation is canceled less than 24 hours in advance.",
+      "reference": "La tarifa es reembolsable salvo que la reserva se cancele con menos de 24 horas de antelación."
+    },
+    {
+      "id": "T24",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "We found no evidence that the update caused the outage.",
+      "reference": "No encontramos evidencia de que la actualización causara la interrupción del servicio."
+    },
+    {
+      "id": "T25",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "The device can store up to 500 records without an internet connection.",
+      "reference": "El dispositivo puede almacenar hasta 500 registros sin conexión a internet."
+    },
+    {
+      "id": "T26",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "I might join the workshop if there are still places available.",
+      "reference": "Podría participar en el taller si todavía quedan plazas disponibles."
+    },
+    {
+      "id": "T27",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "The sample weighed 0.75 grams before drying and 0.42 grams afterward.",
+      "reference": "La muestra pesaba 0,75 gramos antes del secado y 0,42 gramos después."
+    },
+    {
+      "id": "T28",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "Keep the receipt even if you do not intend to return the item.",
+      "reference": "Conserva el recibo aunque no tengas intención de devolver el artículo."
+    },
+    {
+      "id": "T29",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "The proposal was reviewed by the committee, not approved by it.",
+      "reference": "La propuesta fue revisada por el comité, no aprobada por este."
+    },
+    {
+      "id": "T30",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "The service retries failed requests twice before reporting an error.",
+      "reference": "El servicio reintenta dos veces las solicitudes fallidas antes de informar un error."
+    },
+    {
+      "id": "T31",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "The meeting is optional for new members but mandatory for coordinators.",
+      "reference": "La reunión es opcional para los miembros nuevos, pero obligatoria para los coordinadores."
+    },
+    {
+      "id": "T32",
+      "task": "translation",
+      "source_language": "en",
+      "target_language": "es",
+      "origin": "synthetic",
+      "input": "She lent me her notebook; she did not give it to me.",
+      "reference": "Ella me prestó su cuaderno; no me lo regaló."
+    }
+  ]
+}
