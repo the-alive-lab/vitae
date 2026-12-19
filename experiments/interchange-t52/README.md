@@ -1,6 +1,6 @@
 # Vitae — T5.2: intercambio experimental (primera iteración)
 
-**Estado:** implementado y persistido en rama experimental; compilación y ejecución C# **no verificadas** en este entorno (SDK .NET ausente). **No utilizar resultados simulados como mediciones.**
+**Estado:** implementación experimental persistida; **compilación y smoke test de 360/360 combinaciones exitosos** en GitHub Actions (run 50466514536). No se ha ejecutado aún el corpus completo ni las pruebas WASM/MAUI. El SDK .NET está ausente del entorno local de autoría; la evidencia de ejecución proviene de CI.
 
 ## Objetivo
 
@@ -26,7 +26,7 @@ Parámetros posicionales: (1) repeticiones medidas, por defecto 9; (2) carpeta d
 
 | Dimensión | Presente | Pendiente |
 |---|---|---|
-| Serialización | JSON identado, minificado, abreviado y posicional etiquetado | MessagePack, CBOR |
+| Serialización | JSON identado, minificado, abreviado y posicional etiquetado, MessagePack (adaptador desde JSON), CBOR (árbol JSON) | Comparación con serialización binaria tipada y evolución de contrato |
 | Compresión | Ninguna, DEFLATE, ZLib, GZip, Brotli, nivel Optimal | niveles alternativos y Zstandard |
 | Transporte | bytes, Base64Url, Base45 RFC 9285 | capacidades/lecturas QR y URLs reales |
 | Corpus | nueve familias, siete tamaños, semilla fija | corpus más semántico y control explícito de compresibilidad |
@@ -64,3 +64,10 @@ Comprimir **antes** de cifrar. Base64Url y Base45 no son cifrado. Para enlaces, 
 ## Continuidad T5.2
 
 Conservar como pendientes: ejecutar la compilación, añadir binarios y niveles de compresión, medición por etapa, QR real, enlaces entre navegadores, versiones y cifrado autenticado. La selección de formato pertenece a una decisión posterior informada por evidencia.
+
+### Primera evidencia automatizada
+
+- Run inicial [50466399598](https://github.com/the-alive-lab/vitae/actions/runs/50466399598): 240/240 combinaciones JSON verificadas.
+- Run ampliado [50466514536](https://github.com/the-alive-lab/vitae/actions/runs/50466514536): 360/360 combinaciones, incluyendo MessagePack y CBOR, compilación Release y roundtrip exitosos.
+- Ambos usan 256 y 1024 bytes aproximados con categorías `small-event` y `multi-effect` y una repetición medida: **son pruebas de humo, no recomendaciones de velocidad ni tamaño generalizable**.
+- La biblioteca MessagePack aquí parte de JSON intermedio; su medición de CPU no caracteriza la serialización de DTO tipados ni su viabilidad AOT. Para CBOR se codifica el árbol JSON; no el contrato final de eventos.
