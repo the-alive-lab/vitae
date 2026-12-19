@@ -6,8 +6,8 @@ using System.Text.Json.Nodes;
 
 // T5.2 experimental harness. Synthetic data only; NOT Vitae's event contract.
 // First milestone: JSON formats x built-in compressors x binary/Base64Url.
-var sizes = new[] { 256, 1024, 4096, 16384, 65536, 262144, 1048576 };
-var categories = new[] { "small-event", "multi-effect", "events", "snapshot", "text", "repeated", "unicode", "relations", "incompressible" };
+var sizes = args.Length > 2 ? args[2].Split(',').Select(int.Parse).ToArray() : new[] { 256, 1024, 4096, 16384, 65536, 262144, 1048576 };
+var categories = args.Length > 3 ? args[3].Split(',') : new[] { "small-event", "multi-effect", "events", "snapshot", "text", "repeated", "unicode", "relations", "incompressible" };
 var formats = new[] { "json-pretty", "json", "json-short", "json-positional" };
 var compressors = new[] { "none", "deflate", "zlib", "gzip", "brotli" };
 var transports = new[] { "binary", "base64url", "base45" };
@@ -144,7 +144,7 @@ JsonNode Positional(JsonNode node)
 {
     if(node is JsonObject obj) {
         var pairs=new JsonArray();
-        foreach(var kv in obj)pairs.Add(new JsonArray(JsonValue.Create((object)(Array.IndexOf(keyNames,kv.Key) is int n && n>=0 ? n : kv.Key)),kv.Value is null?null:Positional(kv.Value)));
+        foreach(var kv in obj) { int ix=Array.IndexOf(keyNames,kv.Key); JsonNode key=ix>=0 ? JsonValue.Create(ix)! : JsonValue.Create(kv.Key)!; pairs.Add(new JsonArray(key,kv.Value is null?null:Positional(kv.Value))); }
         return new JsonArray("@map",pairs);
     }
     if(node is JsonArray arr){var a=new JsonArray();foreach(var child in arr)a.Add(child is null?null:Positional(child));return a;}
