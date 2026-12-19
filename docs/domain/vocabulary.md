@@ -19,7 +19,7 @@ Vitae facilita que una persona se muestre al mundo conforme a sus propias intenc
 - **Proyección:** selección, omisión, reorganización, reformulación o síntesis de conocimiento conforme a una intención.
 - **Especialización:** derivación hacia una intención más específica.
 - **Generalización:** construcción de una trayectoria suficientemente amplia para convertirse en antecedente de las trayectorias integradas.
-- **Representación:** forma de comunicar el conocimiento de una trayectoria, conservando su intención.
+- **Representación:** forma de comunicar el conocimiento de una trayectoria, conservando su intención. Cada intención admite una única representación semántica, evolutiva, con variantes lingüísticas equivalentes y materializaciones compatibles.
 - **Materialización:** resultado expresado en un medio concreto, como PDF o Markdown.
 - **Currículum:** caso particular de expresión de una trayectoria orientada por una intención; no constituye la raíz del dominio.
 
@@ -27,7 +27,7 @@ Una persona puede preparar una presentación para amistades, una candidatura lab
 
 ## Procedencia
 
-Semantic Pressure de Vitae, revisión 21, respuestas A37, A40–A46, A52 y A55; A24 para representación y materialización. La fuente exploratoria se conserva fuera de este repositorio; sus identificadores permiten auditoría cuando se dispone de ella.
+Semantic Pressure de Vitae, revisión 21, respuestas A37, A40–A46, A52 y A55; A24 para representación y materialización. Consolidaciones aprobadas C8–C10; unicidad de representación acordada en la revisión documental del 19 de diciembre de 2026. Las respuestas citadas no fueron ratificadas individualmente como suficientes. La fuente exploratoria se conserva fuera de este repositorio; sus identificadores permiten auditoría cuando se dispone de ella.
 
 ## Alcance
 
