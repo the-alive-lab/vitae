@@ -16,7 +16,7 @@ metadata:
 
 ### Unidad de significado
 
-Cada trayectoria expresa conocimiento orientado por una intención. La trayectoria personal constituye la raíz del conocimiento voluntariamente aportado. Crear un currículum también constituye una trayectoria personal y debe explicitarse, sin exigir que la persona complete previamente una biografía ni mostrarle una interfaz ajena a su necesidad.
+Cada trayectoria expresa conocimiento orientado por una intención. La trayectoria personal constituye la raíz del conocimiento voluntariamente aportado. Comenzar creando un currículum genera también la trayectoria personal si aún no existe, y esto debe explicitarse, sin exigir que la persona complete previamente una biografía ni mostrarle una interfaz ajena a su necesidad.
 
 ### Ramificación estricta
 
@@ -56,4 +56,4 @@ No se determina un algoritmo de suficiencia, una estructura de persistencia ni u
 
 ## Procedencia
 
-Semantic Pressure de Vitae, revisión 21: P42–P51 (A42–A51); consolidaciones C9 y C11. Las formulaciones de independencia de copias de P12 y derivación opcional de P39 pertenecen a una posición anterior y no autorizan independencia semántica en la ramificación vigente. La fuente exploratoria permanece fuera del repositorio público.
+Semantic Pressure de Vitae, revisión 21: P42–P51 (A42–A51, no ratificadas individualmente como suficientes); consolidaciones C9 y C11. Las formulaciones de independencia de copias de P12 y derivación opcional de P39 pertenecen a una posición anterior y no autorizan independencia semántica en la ramificación vigente. La fuente exploratoria permanece fuera del repositorio público.
