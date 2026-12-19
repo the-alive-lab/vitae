@@ -9,7 +9,7 @@ using System.Text.Json.Nodes;
 var sizes = args.Length > 2 ? args[2].Split(',').Select(int.Parse).ToArray() : new[] { 256, 1024, 4096, 16384, 65536, 262144, 1048576 };
 var categories = args.Length > 3 ? args[3].Split(',') : new[] { "small-event", "multi-effect", "events", "snapshot", "text", "repeated", "unicode", "relations", "incompressible" };
 var formats = new[] { "json-pretty", "json", "json-short", "json-positional", "messagepack", "cbor" };
-var compressors = new[] { "none", "deflate", "zlib", "gzip", "brotli" };
+var compressors = new[] { "none", "deflate", "zlib", "gzip", "brotli", "brotli-fast", "brotli-small", "zstd-3", "zstd-9" };
 var transports = new[] { "binary", "base64url", "base45" };
 int repeat = args.Length > 0 ? int.Parse(args[0]) : 9;
 string directory = args.Length > 1 ? args[1] : "results";
@@ -171,12 +171,15 @@ JsonNode Unpositional(JsonNode node)
 static byte[] Compress(byte[] payload,string name)
 {
     if(name=="none")return payload;
+    if(name.StartsWith("zstd-")) {using var compressor=new ZstdSharp.Compressor(int.Parse(name[5..]));return compressor.Wrap(payload).ToArray();}
+    var algorithm=name.Split('-')[0];
+    CompressionLevel level=name.EndsWith("-fast") ? CompressionLevel.Fastest : name.EndsWith("-small") ? CompressionLevel.SmallestSize : CompressionLevel.Optimal;
     using var dst=new MemoryStream();
-    using(Stream s=name switch {
-        "gzip" => new GZipStream(dst,CompressionLevel.Optimal,true),
-        "deflate" => new DeflateStream(dst,CompressionLevel.Optimal,true),
-        "zlib" => new ZLibStream(dst,CompressionLevel.Optimal,true),
-        "brotli" => new BrotliStream(dst,CompressionLevel.Optimal,true),
+    using(Stream s=algorithm switch {
+        "gzip" => new GZipStream(dst,level,true),
+        "deflate" => new DeflateStream(dst,level,true),
+        "zlib" => new ZLibStream(dst,level,true),
+        "brotli" => new BrotliStream(dst,level,true),
         _ => throw new NotSupportedException(name)
     })s.Write(payload);
     return dst.ToArray();
@@ -184,8 +187,10 @@ static byte[] Compress(byte[] payload,string name)
 static byte[] Expand(byte[] payload,string name,int maxBytes)
 {
     if(name=="none") {if(payload.Length>maxBytes)throw new InvalidDataException("Size limit");return payload;}
+    if(name.StartsWith("zstd-")) {using var decompressor=new ZstdSharp.Decompressor();var output=decompressor.Unwrap(payload).ToArray(); if(output.Length>maxBytes)throw new InvalidDataException("Size limit (post-decompression only; NOT safe for untrusted input)");return output;}
+    var algorithm=name.Split('-')[0];
     using var src=new MemoryStream(payload);
-    using Stream stream=name switch {
+    using Stream stream=algorithm switch {
         "gzip" => new GZipStream(src,CompressionMode.Decompress),
         "deflate" => new DeflateStream(src,CompressionMode.Decompress),
         "zlib" => new ZLibStream(src,CompressionMode.Decompress),
