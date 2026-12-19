@@ -26,8 +26,8 @@ Investigar formatos de transferencia para bases consolidadas y eventos increment
 ## Realizado y persistido
 
 - Creada rama independiente y carpeta `experiments/interchange-t52`.
-- `Program.cs` y `BinaryCodecs.cs`: corpus determinista con 9 categorías y 7 umbrales; JSON indentado, minificado, nombres abreviados y posicional etiquetado, MessagePack y CBOR; compresión none/DEFLATE/ZLib/GZip/Brotli; transporte bytes/Base64Url/Base45; ida/vuelta semántica obligatoria por combinación; límite experimental de expansión; mediana y p95 del ciclo completo, bytes por etapa y asignaciones por hilo; exporta JSON/CSV.
-- `Vitae.Interchange.Bench.csproj`: consola net11.0, MessagePack 4.1.1, CBOR 11.0.1 (versión corregida ante GHSA-jhxf-6qff-p2jg).
+- `Program.cs` y `BinaryCodecs.cs`: corpus determinista con 9 categorías y 7 umbrales; JSON indentado, minificado, nombres abreviados y posicional etiquetado, MessagePack y CBOR; compresión none/DEFLATE/ZLib/GZip/Brotli y Zstandard (niveles 3 y 9); transporte bytes/Base64Url/Base45; ida/vuelta semántica obligatoria por combinación; límite experimental de expansión; mediana y p95 del ciclo completo, bytes por etapa y asignaciones por hilo; exporta JSON/CSV.
+- `Vitae.Interchange.Bench.csproj`: consola net11.0, MessagePack 4.1.1, CBOR 11.0.1 (versión corregida ante GHSA-jhxf-6qff-p2jg) y ZstdSharp.Port 0.8.8.
 - `README.md`: procedimiento, alcance exacto, limitaciones, seguridad y pendientes.
 - `.github/workflows/interchange-t52.yml`: compila en SDK 11, ejecuta matriz reducida, falla ante errores de roundtrip y sube artefactos de resultados.
 
@@ -35,7 +35,7 @@ Investigar formatos de transferencia para bases consolidadas y eventos increment
 
 - Confirmada por conector GitHub la persistencia de archivos y la creación de la rama.
 - Verificado documentalmente el funcionamiento de Mermaid `serde.ts` y las fuentes del dominio en `main`.
-- **Compilación C#: verificada en GitHub Actions**, no localmente: entorno de autoría sin SDK. La prueba de humo inicial **240/240** (run `50466399598`) y la ampliada **360/360** (run `50466514536`) finalizaron con equivalencia satisfactoria. Existen artefactos brutos JSON/CSV en Actions, pero sus medidas de una repetición no bastan para seleccionar formatos.
+- **Compilación C#: verificada en GitHub Actions**, no localmente: entorno de autoría sin SDK. La prueba de humo inicial **240/240** (run `50466399598`) y la ampliada **360/360** (run `50466514536`) y la tercera **648/648** (run `50466785147`) finalizaron con equivalencia satisfactoria. Existen artefactos brutos JSON/CSV en Actions, pero sus medidas de una repetición no bastan para seleccionar formatos.
 - Comprobación de primera y segunda matriz confirmada por logs de Actions; consultar los runs citados y sus artefactos antes de analizar magnitudes.
 - **No probado:** WASM, MAUI, compatibilidad binaria, tamaños QR, escaneo, URLs compartidas, cifrado, niveles de compresión alternativos.
 - **Aceptación humana y decisión arquitectónica:** pendientes.
@@ -44,7 +44,7 @@ Investigar formatos de transferencia para bases consolidadas y eventos increment
 
 - Prioriza primera prueba reproducible antes de incorporar dependencias externas.
 - Corpus ilustra relaciones y efectos, no define evento real. Los umbrales son aproximados y pueden excederse por unidad de registro.
-- No están implementados Zstandard ni selección de nivel. MessagePack y CBOR se han incorporado como adaptadores sobre árbol JSON; aún no representan una comparación de DTO tipados ni de compatibilidad con WASM/MAUI.
+- Zstandard 3/9 y Brotli Fastest/SmallestSize están incorporados en la matriz, con roundtrip verificado para subconjunto. MessagePack y CBOR se han incorporado como adaptadores sobre árbol JSON; aún no representan una comparación de DTO tipados ni de compatibilidad con WASM/MAUI.
 - `median_ms` y `p95_ms` incorporan serialización, compresión, codificación, reversión **y comprobación estructural**; no son mediciones aisladas por etapa. Los bytes sí se registran por etapa.
 - Base45 tiene recargo textual, pero optimización por modo QR debe verificarse generando QR físicos a igualdad de nivel de corrección de errores.
 - El experimento protege parcialmente frente a descompresión sin límites, pero no es un importador endurecido.
@@ -64,3 +64,9 @@ Investigar formatos de transferencia para bases consolidadas y eventos increment
 ## Criterio de cierre
 
 Solo cerrar tras mediciones reales, roundtrip equivalente, reproducibilidad, límites explícitos y evaluación diferenciada para archivos, QR y enlaces. Ninguna decisión definitiva de formato se encuentra autorizada por este handoff.
+
+## Actualización de pruebas
+
+- Run [50466785147](https://github.com/the-alive-lab/vitae/actions/runs/50466785147) sobre implementación ampliada: **648/648** roundtrips y compilación correctos. Se ensayaron dos tamaños pequeños, dos categorías y una repetición medida por combinación.
+- Matriz completa anterior: [50466593191](https://github.com/the-alive-lab/vitae/actions/runs/50466593191); matriz completa con Zstd y niveles: [50466785179](https://github.com/the-alive-lab/vitae/actions/runs/50466785179). Su conclusión y resultados requieren revisión al retomarse.
+- Seguridad: el adaptador de Zstandard del benchmark descomprime antes de comprobar el tamaño final, por lo que **no está listo para importar datos externos**. No reutilizar sin mecanismo estricto de limitación.
