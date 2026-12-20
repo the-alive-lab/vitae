@@ -1,0 +1,439 @@
+{
+  "source_sha256": "cf1936571c7305522945b160e59cfb0417dea7f1c746195f1e1349a83db18c03",
+  "corpus_sha256": "9ac5ce736d00d81dcd768d462e76390d8ab43c483927bcd4a13766e45ee2061a",
+  "environment": {
+    "ollama_version": {
+      "version": "0.40.22"
+    },
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+    "cpu_count": 8
+  },
+  "models": [
+    {
+      "checkpoint": "Qwen/Qwen3.5-0.8B",
+      "tag": "qwen3.5:0.8b-q8_0",
+      "digest": "7c00f78aed0fd757e9ba2f2720896768fd22da24b7fb6fe17096bb1e85bb2d25",
+      "requested_precision": "Q8",
+      "actual_precision": "Q8_0",
+      "details": {
+        "parent_model": "model.gguf",
+        "format": "gguf",
+        "family": "qwen35",
+        "families": [
+          "qwen35"
+        ],
+        "parameter_size": "752.39M",
+        "quantization_level": "Q8_0",
+        "runner": "llamacpp"
+      },
+      "parameter_count": 752393024,
+      "architecture": "qwen35"
+    },
+    {
+      "checkpoint": "Qwen/Qwen3-0.6B",
+      "tag": "qwen3:0.6b-q4_K_M",
+      "digest": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+      "requested_precision": "Q4",
+      "actual_precision": "Q4_K_M",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "751.63M",
+        "quantization_level": "Q4_K_M"
+      },
+      "parameter_count": 751632384,
+      "architecture": "qwen3"
+    },
+    {
+      "checkpoint": "Qwen/Qwen3-0.6B",
+      "tag": "qwen3:0.6b-q8_0",
+      "digest": "f6358994266d548dc070c564d49588fa3a6fac0cccd196bef38128aaa6ed22f3",
+      "requested_precision": "Q8",
+      "actual_precision": "Q8_0",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "751.63M",
+        "quantization_level": "Q8_0"
+      },
+      "parameter_count": 751632384,
+      "architecture": "qwen3"
+    },
+    {
+      "checkpoint": "Qwen/Qwen3-0.6B",
+      "tag": "qwen3:0.6b-fp16",
+      "digest": "626c9556a80fcb9c30ebd28292edf465ccda990282c5fb1e680d106d23bacc1c",
+      "requested_precision": "FP16",
+      "actual_precision": "F16",
+      "details": {
+        "parent_model": "/Users/administrator/.ollama/models/blobs/sha256-bc2421370aa09f86eedd8e57e5b5ff3d1200f4638623c749c2ec820c3b5bff97",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "751.63M",
+        "quantization_level": "F16"
+      },
+      "parameter_count": 751632384,
+      "architecture": "qwen3"
+    },
+    {
+      "checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
+      "tag": "qwen2.5:0.5b-instruct-q4_K_M",
+      "digest": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67",
+      "requested_precision": "Q4",
+      "actual_precision": "Q4_K_M",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "494.03M",
+        "quantization_level": "Q4_K_M"
+      },
+      "parameter_count": 494032768,
+      "architecture": "qwen2"
+    },
+    {
+      "checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
+      "tag": "qwen2.5:0.5b-instruct-q8_0",
+      "digest": "84d044692a2ce0a5a063d3177ca7a69fb189fd81b3139a7a3ead74ccf42a51dc",
+      "requested_precision": "Q8",
+      "actual_precision": "Q8_0",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "494.03M",
+        "quantization_level": "Q8_0"
+      },
+      "parameter_count": 494032768,
+      "architecture": "qwen2"
+    },
+    {
+      "checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
+      "tag": "qwen2.5:0.5b-instruct-fp16",
+      "digest": "c82efd44bfdceead1596114a378e8c9f4f3c4509e98af0c034e1dcd5396f0547",
+      "requested_precision": "FP16",
+      "actual_precision": "F16",
+      "details": {
+        "parent_model": "/Users/ollama/.ollama/models/blobs/sha256-6f96e01a3f550ca08aea1e5725bb8d5a7eccc6f281c30417e9d380b8c46467bd",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "494.03M",
+        "quantization_level": "F16"
+      },
+      "parameter_count": 494032768,
+      "architecture": "qwen2"
+    },
+    {
+      "checkpoint": "Qwen/Qwen2-0.5B-Instruct",
+      "tag": "qwen2:0.5b-instruct-q4_K_M",
+      "digest": "19d15f48d098447ba8537115febf92c04cd505d56ee6423fb8d6e8f02ed0cf81",
+      "requested_precision": "Q4",
+      "actual_precision": "Q4_K_M",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "494.03M",
+        "quantization_level": "Q4_K_M"
+      },
+      "parameter_count": 494032768,
+      "architecture": "qwen2"
+    },
+    {
+      "checkpoint": "Qwen/Qwen2-0.5B-Instruct",
+      "tag": "qwen2:0.5b-instruct-q8_0",
+      "digest": "6b8eef84f0bf85b30c850954c2a2731868a19b605566014dae024baa97d6ecbc",
+      "requested_precision": "Q8",
+      "actual_precision": "Q8_0",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "494.03M",
+        "quantization_level": "Q8_0"
+      },
+      "parameter_count": 494032768,
+      "architecture": "qwen2"
+    },
+    {
+      "checkpoint": "Qwen/Qwen2-0.5B-Instruct",
+      "tag": "qwen2:0.5b-instruct-fp16",
+      "digest": "f9b12d5481d200f56555df298d546433eccea495e4943cb94d49ac04ad64d036",
+      "requested_precision": "FP16",
+      "actual_precision": "F16",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "494.03M",
+        "quantization_level": "F16"
+      },
+      "parameter_count": 494032768,
+      "architecture": "qwen2"
+    },
+    {
+      "checkpoint": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "tag": "smollm2:360m-instruct-q4_K_M",
+      "digest": "4ca41655e80ee494d564982eb1480e01af4ca817575c149b54f4c2aa0d225cc8",
+      "requested_precision": "Q4",
+      "actual_precision": "Q4_K_M",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "361.82M",
+        "quantization_level": "Q4_K_M"
+      },
+      "parameter_count": 361821120,
+      "architecture": "llama"
+    },
+    {
+      "checkpoint": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "tag": "smollm2:360m-instruct-q8_0",
+      "digest": "dfd48b1fa28f91f94d51037458e22eb461591d2f2f92bb44b115c86ac11b560f",
+      "requested_precision": "Q8",
+      "actual_precision": "Q8_0",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "361.82M",
+        "quantization_level": "Q8_0"
+      },
+      "parameter_count": 361821120,
+      "architecture": "llama"
+    },
+    {
+      "checkpoint": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "tag": "smollm2:360m-instruct-fp16",
+      "digest": "297281b699fc51376006233ca400cd664c4f7b80ed88a47ef084f1e4b089803b",
+      "requested_precision": "FP16",
+      "actual_precision": "F16",
+      "details": {
+        "parent_model": "/Users/administrator/.ollama/models/blobs/sha256-7d23be4097d67c5c43c3df62ebc19609a25f483c7d0b77d3989e1d94e36ccab6",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "361.82M",
+        "quantization_level": "F16"
+      },
+      "parameter_count": 361821120,
+      "architecture": "llama"
+    },
+    {
+      "checkpoint": "LiquidAI/LFM2.5-350M",
+      "tag": "LiquidAI/lfm2.5-350m:q4_K_M",
+      "digest": "6fe7a2762c529794d869d9c8c86bd1f38fde3646f709d957910b45c00bcbd50a",
+      "requested_precision": "Q4",
+      "actual_precision": "Q4_K_M",
+      "details": {
+        "parent_model": "/Users/maxime/.ollama/models/blobs/sha256-7e6f72643caafc9a68256686638c4d7916f2cec76d1df478d4c3ddcd95a6aed4",
+        "format": "gguf",
+        "family": "lfm2",
+        "families": [
+          "lfm2"
+        ],
+        "parameter_size": "354.48M",
+        "quantization_level": "Q4_K_M"
+      },
+      "parameter_count": 354483968,
+      "architecture": "lfm2"
+    },
+    {
+      "checkpoint": "LiquidAI/LFM2.5-350M",
+      "tag": "LiquidAI/lfm2.5-350m:q8_0",
+      "digest": "994de2c1a96537923acee94db5829f14b3eb717ef868a1a872a9e463198551c5",
+      "requested_precision": "Q8",
+      "actual_precision": "Q8_0",
+      "details": {
+        "parent_model": "/Users/maxime/.ollama/models/blobs/sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766",
+        "format": "gguf",
+        "family": "lfm2",
+        "families": [
+          "lfm2"
+        ],
+        "parameter_size": "354.48M",
+        "quantization_level": "Q8_0"
+      },
+      "parameter_count": 354483968,
+      "architecture": "lfm2"
+    },
+    {
+      "checkpoint": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "tag": "smollm2:135m-instruct-q4_K_M",
+      "digest": "fd316850965252d917ac2bf811adef10ba91e129e5f2809f2a24a8501ff73e4f",
+      "requested_precision": "Q4",
+      "actual_precision": "Q4_K_M",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "134.52M",
+        "quantization_level": "Q4_K_M"
+      },
+      "parameter_count": 134515008,
+      "architecture": "llama"
+    },
+    {
+      "checkpoint": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "tag": "smollm2:135m-instruct-q8_0",
+      "digest": "2d470404841a51320639b2c2418c7ad8643cccbbcb88c2a242b211ae83bf46a9",
+      "requested_precision": "Q8",
+      "actual_precision": "Q8_0",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "134.52M",
+        "quantization_level": "Q8_0"
+      },
+      "parameter_count": 134515008,
+      "architecture": "llama"
+    },
+    {
+      "checkpoint": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "tag": "smollm2:135m-instruct-fp16",
+      "digest": "9077fe9d2ae1a4a41a868836b56b8163731a8fe16621397028c2c76f838c6907",
+      "requested_precision": "FP16",
+      "actual_precision": "F16",
+      "details": {
+        "parent_model": "/Users/administrator/.ollama/models/blobs/sha256-f535f83ec568d040f88ddc04a199fa6da90923bbb41d4dcaed02caa924d6ef57",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "134.52M",
+        "quantization_level": "F16"
+      },
+      "parameter_count": 134515008,
+      "architecture": "llama"
+    }
+  ],
+  "request_settings": [
+    {
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 2048,
+        "num_predict": 256,
+        "num_thread": 4,
+        "seed": 1001,
+        "temperature": 0.2
+      },
+      "stream": false,
+      "think": false
+    },
+    {
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 2048,
+        "num_predict": 256,
+        "num_thread": 4,
+        "seed": 1001,
+        "temperature": 0.2
+      },
+      "stream": false
+    },
+    {
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 2048,
+        "num_predict": 256,
+        "num_thread": 4,
+        "seed": 1002,
+        "temperature": 0.2
+      },
+      "stream": false,
+      "think": false
+    },
+    {
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 2048,
+        "num_predict": 256,
+        "num_thread": 4,
+        "seed": 1002,
+        "temperature": 0.2
+      },
+      "stream": false
+    },
+    {
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 2048,
+        "num_predict": 256,
+        "num_thread": 4,
+        "seed": 1003,
+        "temperature": 0.2
+      },
+      "stream": false,
+      "think": false
+    },
+    {
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 2048,
+        "num_predict": 256,
+        "num_thread": 4,
+        "seed": 1003,
+        "temperature": 0.2
+      },
+      "stream": false
+    }
+  ],
+  "prompt_templates": {
+    "summary_es_es": [
+      "Resume el párrafo en español de forma concisa y fiel, sin añadir información. Devuelve solo el resumen.\n\n{input}"
+    ],
+    "translation_es_en": [
+      "Translate the paragraph into English. Preserve all meaning and details. Return only the translation.\n\n{input}"
+    ],
+    "translation_en_es": [
+      "Translate the paragraph into Spanish. Preserve all meaning and details. Return only the translation.\n\n{input}"
+    ]
+  }
+}
