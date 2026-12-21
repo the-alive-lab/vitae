@@ -70,4 +70,8 @@ Evaluación individual consolidada en CSV y JSONL: incluye entrada, referencia, 
 - `run-manifest.json`: metadatos de configuración, hashes de origen/modelos, plantillas y entorno, extraídos de las inferencias originales.
 - `analyze.py`: reconstruye el CSV individual y ambos rankings a partir de las seis partes.
 
-Ejecutar desde cualquier directorio: `python analyze.py --out ./derived` (sin dependencias externas). El JSONL consolidado y CSV pueden reconstruirse localmente. No se incluye el volcado original completo de Ollama: la evidencia publicada conserva todos los textos de entrada, referencia y respuesta, identificador de ejecución, modelo, tiempos observados y adjudicaciones. No contiene el objeto raw_response ni los metadatos redundantes de cada llamada.
+Ejecutar desde cualquier directorio: `python analyze.py --out ./derived` (sin dependencias externas). El JSONL consolidado y CSV pueden reconstruirse localmente. El volcado original de Ollama se conserva en `results.jsonl` (3.456 líneas según el diff de incorporación). Su SHA-256 remoto queda pendiente de comprobación independiente.
+
+- `results.jsonl`: resultados originales de inferencia, incluidos los metadatos de las llamadas.
+- `vitae_ollama.py`: script de ejecución aportado junto con los resultados.
+- `models_ollama.json`: configuración de modelos aportada junto con el script.
