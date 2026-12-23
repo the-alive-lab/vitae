@@ -1,0 +1,3565 @@
+{
+  "artifact": {
+    "id": "software-initiative",
+    "kind": "path",
+    "targetIds": [
+      "0b85cf2c-3504-4295-9f5c-08180bb3934d",
+      "37b9cc39-5b9d-4441-bbe3-c7deeb84e63d",
+      "4c1da643-c0ea-4a1c-980c-4accb24ee56e",
+      "8e95913a-27c0-41c8-9b70-063a685f3e35",
+      "a470623f-9613-44bb-b21d-9f9893e30c3f",
+      "e5b000ee-2456-419a-8ba2-775c1b17fde4",
+      "fa1688bc-38c5-4306-ba0c-984dba4511c5"
+    ]
+  },
+  "connections": [
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "4d8b2a19-684b-4738-8cdb-79ac9b478edc",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T1",
+              "pointer": "/topics/0"
+            },
+            {
+              "id": "T1-Q1",
+              "pointer": "/topics/0/questions/0"
+            },
+            {
+              "id": "T1-Q1-A1",
+              "pointer": "/topics/0/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/0/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "87c80378-4563-4b43-abb1-3f75d64f5c6f"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "a18eac74-4943-4fed-9877-1f5f24477623",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T1",
+              "pointer": "/topics/0"
+            },
+            {
+              "id": "T1-Q2",
+              "pointer": "/topics/0/questions/1"
+            },
+            {
+              "id": "T1-Q2-A1",
+              "pointer": "/topics/0/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/0/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "cfe8229e-32f0-4001-802b-589dd52fac56"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "0fa880ad-95b8-432c-ac9f-8231a02bb6ca",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q6",
+              "pointer": "/topics/3/questions/5"
+            },
+            {
+              "id": "T4-Q6-A1",
+              "pointer": "/topics/3/questions/5/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/5/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "a38639f0-3f19-47cd-baad-61e5c5442204"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "3c8818f7-0c37-41b7-8b94-27d326741ce7",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q4",
+              "pointer": "/topics/4/questions/3"
+            },
+            {
+              "id": "T5-Q4-A1",
+              "pointer": "/topics/4/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "af71cb74-2221-453b-8540-f240374d56da"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "05add62e-5dad-43ed-9379-878f06e0e549",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q2",
+              "pointer": "/topics/5/questions/1"
+            },
+            {
+              "id": "T6-Q2-A1",
+              "pointer": "/topics/5/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "5b83fed5-bfed-49da-862a-3431a0a09e87"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "8c71fbd3-f929-4326-a9c2-ddd096f066c6",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q4",
+              "pointer": "/topics/5/questions/3"
+            },
+            {
+              "id": "T6-Q4-A1",
+              "pointer": "/topics/5/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "2c4f7109-bb49-4032-811f-a1770921b8ab"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "526ca702-3e33-4313-b4a9-cbb098dc9f1b",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q1",
+              "pointer": "/topics/1/questions/0"
+            },
+            {
+              "id": "T2-Q1-A1",
+              "pointer": "/topics/1/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "fddb03f4-7024-4777-8d10-d41c9f3dda3f"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "2d6521be-223c-47d9-945c-d209dc45bdfd",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q2",
+              "pointer": "/topics/1/questions/1"
+            },
+            {
+              "id": "T2-Q2-A1",
+              "pointer": "/topics/1/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "b6ae8555-6e3e-4e5b-84bb-d3d19a062ad6"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "07746a15-4771-457d-a19c-c21d3e6e1ccb",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q3",
+              "pointer": "/topics/1/questions/2"
+            },
+            {
+              "id": "T2-Q3-A1",
+              "pointer": "/topics/1/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "c62f84ac-c525-4903-a81b-d25afe16dbd0"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "a486a1ec-03be-4aed-acfa-00713b6f8514",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q4",
+              "pointer": "/topics/1/questions/3"
+            },
+            {
+              "id": "T2-Q4-A1",
+              "pointer": "/topics/1/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "1689e76c-07f9-4037-bd00-1c1a74046860"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "00084662-7601-45c4-b470-1ad144dc3e81",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q5",
+              "pointer": "/topics/1/questions/4"
+            },
+            {
+              "id": "T2-Q5-A1",
+              "pointer": "/topics/1/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "41eaf330-4bcd-4937-a736-2c44cca41d30"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "1edf8c62-ee5f-4748-8410-d53892543d2b",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q6",
+              "pointer": "/topics/1/questions/5"
+            },
+            {
+              "id": "T2-Q6-A1",
+              "pointer": "/topics/1/questions/5/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/5/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "78a66af5-b523-4e15-b5d5-bcd2d4965f18"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "c503c7cc-b255-41c1-8bde-a5e1a7c87d91",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q7",
+              "pointer": "/topics/1/questions/6"
+            },
+            {
+              "id": "T2-Q7-A1",
+              "pointer": "/topics/1/questions/6/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/6/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "a5051273-39a6-4950-bbdb-f91d81e939e3"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "aa562f5b-e312-4a62-923c-f5ed320545e6",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q1",
+              "pointer": "/topics/2/questions/0"
+            },
+            {
+              "id": "T3-Q1-A1",
+              "pointer": "/topics/2/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "d8e022d3-4979-430a-b114-e1793726d3f5"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "4eedb25a-4775-449e-b1b0-1201e7d852a7",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q2",
+              "pointer": "/topics/2/questions/1"
+            },
+            {
+              "id": "T3-Q2-A1",
+              "pointer": "/topics/2/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "f6fef54e-b38c-4446-881c-d6f0d51715a1"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "c8c166e8-3117-4868-87c9-ca4687bbb361",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q3",
+              "pointer": "/topics/2/questions/2"
+            },
+            {
+              "id": "T3-Q3-A1",
+              "pointer": "/topics/2/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "22096358-38bc-41db-a135-eeaf3f98e290"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "bc812f3e-fab5-4982-910e-15d57ce98864",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q4",
+              "pointer": "/topics/2/questions/3"
+            },
+            {
+              "id": "T3-Q4-A1",
+              "pointer": "/topics/2/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "d155ada0-c3bb-46ca-a01b-6ecd728dc5e6"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "8932f71d-7f53-41e1-9f1b-89edcdf867fc",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q1",
+              "pointer": "/topics/3/questions/0"
+            },
+            {
+              "id": "T4-Q1-A1",
+              "pointer": "/topics/3/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "38626b8b-cc9d-4810-95dd-53bfdc19a0a5"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "548e11b4-2c18-4592-8f49-ac4adc38b605",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q2",
+              "pointer": "/topics/3/questions/1"
+            },
+            {
+              "id": "T4-Q2-A1",
+              "pointer": "/topics/3/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "84a72ebe-eb92-4c43-b535-38d5e002796f"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "15e0a3a1-5a48-4a97-b6d1-48e9913da57b",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q3",
+              "pointer": "/topics/3/questions/2"
+            },
+            {
+              "id": "T4-Q3-A1",
+              "pointer": "/topics/3/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "a9b30cd3-b8a8-4c2f-a065-e1b7f75ff4a5"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "49a29a20-633c-42b4-9580-5e4ec9455060",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q4",
+              "pointer": "/topics/3/questions/3"
+            },
+            {
+              "id": "T4-Q4-A1",
+              "pointer": "/topics/3/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "8d36e2e1-4a3c-49f5-bdd9-4546df814109"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "dbc59bdb-8535-42f4-b4ca-393c10a53dcd",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q5",
+              "pointer": "/topics/3/questions/4"
+            },
+            {
+              "id": "T4-Q5-A1",
+              "pointer": "/topics/3/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "c4642475-7192-4a01-a8b3-1918abd1f52a"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "70246eeb-1055-44a3-a422-be7818ef5168",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q1",
+              "pointer": "/topics/4/questions/0"
+            },
+            {
+              "id": "T5-Q1-A1",
+              "pointer": "/topics/4/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "1dd24828-7aac-4c0d-bb8b-cc9f242fda01"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "3008fb79-7c26-46d7-9c3e-d23ffe3f8e42",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q2",
+              "pointer": "/topics/4/questions/1"
+            },
+            {
+              "id": "T5-Q2-A1",
+              "pointer": "/topics/4/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "983a6eab-ace6-4eac-ad07-d38f42278b90"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "a75748ac-e6d4-432a-82a8-297258b5ad61",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q3",
+              "pointer": "/topics/4/questions/2"
+            },
+            {
+              "id": "T5-Q3-A1",
+              "pointer": "/topics/4/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "8bf1954a-d48a-40ea-8285-38ccf37b99a3"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "db952b21-b9ed-4b12-91d5-757c26c60e4e",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q5",
+              "pointer": "/topics/4/questions/4"
+            },
+            {
+              "id": "T5-Q5-A1",
+              "pointer": "/topics/4/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "f746adcb-8b72-4d26-872f-b207ae845ea5"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "ac84881b-b83d-435e-8911-148819ab530c",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q3",
+              "pointer": "/topics/5/questions/2"
+            },
+            {
+              "id": "T6-Q3-A1",
+              "pointer": "/topics/5/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "bc647d46-392f-4515-b416-aad913d0c2db"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "415ed5b9-3596-46c2-89ed-f0b3ea9cc2dc",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q7",
+              "pointer": "/topics/5/questions/6"
+            },
+            {
+              "id": "T6-Q7-A4",
+              "pointer": "/topics/5/questions/6/answers/3"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/6/answers/3",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "89bd3010-9c6c-4da5-9c7a-9829f98fd39f"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "42c7a9b5-36fe-4ee6-9b34-218d1c7bdc24",
+      "relation": "se verifica mediante",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q1",
+              "pointer": "/topics/5/questions/0"
+            },
+            {
+              "id": "T6-Q1-A1",
+              "pointer": "/topics/5/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "fa569a8f-ec92-4d1b-a0dc-d73fec8cc4d8"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "fe90764c-a081-4d03-ab3e-be14037aaf48",
+      "relation": "se verifica mediante",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q5",
+              "pointer": "/topics/5/questions/4"
+            },
+            {
+              "id": "T6-Q5-A1",
+              "pointer": "/topics/5/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "5888b964-99f4-4d18-9a33-9e459afdeee1"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "36afd723-5213-4feb-8297-5076e4608564",
+      "relation": "se verifica mediante",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q6",
+              "pointer": "/topics/5/questions/5"
+            },
+            {
+              "id": "T6-Q6-A1",
+              "pointer": "/topics/5/questions/5/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/5/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "0478ebfb-8098-4e69-b1e5-a4f16fc24e3d"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "23265140-b569-4265-86e1-97a4f46f9538",
+      "relation": "se verifica mediante",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q8",
+              "pointer": "/topics/5/questions/7"
+            },
+            {
+              "id": "T6-Q8-A1",
+              "pointer": "/topics/5/questions/7/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/7/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "b2f82aec-ebb7-4e53-8891-2873480de3a8"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "85b27789-f3a1-4be3-af9a-47d274a013ec",
+      "relation": "se verifica mediante",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q9",
+              "pointer": "/topics/5/questions/8"
+            },
+            {
+              "id": "T6-Q9-A1",
+              "pointer": "/topics/5/questions/8/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/8/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "94b68996-788f-4abd-a050-6fe1237912c9"
+    },
+    {
+      "from": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "id": "b5cce9e4-798e-4361-ab6c-9e463fdcc2fd",
+      "relation": "se verifica mediante",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q10",
+              "pointer": "/topics/5/questions/9"
+            },
+            {
+              "id": "T6-Q10-A1",
+              "pointer": "/topics/5/questions/9/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/9/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "2384037b-a50b-467b-b774-5d3bfcc2e7c1"
+    },
+    {
+      "from": "fddb03f4-7024-4777-8d10-d41c9f3dda3f",
+      "id": "2723fc72-95a5-4a70-952c-ede4947c6752",
+      "relation": "admite incorporación desde",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q1",
+              "pointer": "/topics/1/questions/0"
+            },
+            {
+              "id": "T2-Q1-A1",
+              "pointer": "/topics/1/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q2",
+              "pointer": "/topics/1/questions/1"
+            },
+            {
+              "id": "T2-Q2-A1",
+              "pointer": "/topics/1/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "b6ae8555-6e3e-4e5b-84bb-d3d19a062ad6"
+    },
+    {
+      "from": "b6ae8555-6e3e-4e5b-84bb-d3d19a062ad6",
+      "id": "f466a89b-c718-4149-ac76-97c312d3b56e",
+      "relation": "utiliza fuentes de importación",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q2",
+              "pointer": "/topics/1/questions/1"
+            },
+            {
+              "id": "T2-Q2-A1",
+              "pointer": "/topics/1/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q5",
+              "pointer": "/topics/1/questions/4"
+            },
+            {
+              "id": "T2-Q5-A1",
+              "pointer": "/topics/1/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "41eaf330-4bcd-4937-a736-2c44cca41d30"
+    },
+    {
+      "from": "c62f84ac-c525-4903-a81b-d25afe16dbd0",
+      "id": "7ef8fbfd-a7f9-4088-a21d-c3a7db97e847",
+      "relation": "requiere reconciliación",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q3",
+              "pointer": "/topics/1/questions/2"
+            },
+            {
+              "id": "T2-Q3-A1",
+              "pointer": "/topics/1/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q4",
+              "pointer": "/topics/1/questions/3"
+            },
+            {
+              "id": "T2-Q4-A1",
+              "pointer": "/topics/1/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "1689e76c-07f9-4037-bd00-1c1a74046860"
+    },
+    {
+      "from": "78a66af5-b523-4e15-b5d5-bcd2d4965f18",
+      "id": "8e753441-3e10-4db5-9c34-e18d30aabb85",
+      "relation": "complementa conservación con portabilidad",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q6",
+              "pointer": "/topics/1/questions/5"
+            },
+            {
+              "id": "T2-Q6-A1",
+              "pointer": "/topics/1/questions/5/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/5/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q7",
+              "pointer": "/topics/1/questions/6"
+            },
+            {
+              "id": "T2-Q7-A1",
+              "pointer": "/topics/1/questions/6/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/6/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "a5051273-39a6-4950-bbdb-f91d81e939e3"
+    },
+    {
+      "from": "d8e022d3-4979-430a-b114-e1793726d3f5",
+      "id": "ff4cdb56-f86e-4b3d-ad49-1fd973322515",
+      "relation": "especializa por subintención",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q1",
+              "pointer": "/topics/2/questions/0"
+            },
+            {
+              "id": "T3-Q1-A1",
+              "pointer": "/topics/2/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q4",
+              "pointer": "/topics/2/questions/3"
+            },
+            {
+              "id": "T3-Q4-A1",
+              "pointer": "/topics/2/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "d155ada0-c3bb-46ca-a01b-6ecd728dc5e6"
+    },
+    {
+      "from": "f6fef54e-b38c-4446-881c-d6f0d51715a1",
+      "id": "73fef732-c3ca-4efc-b4fd-c28f1bdf33bb",
+      "relation": "admite oportunidad concreta",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q2",
+              "pointer": "/topics/2/questions/1"
+            },
+            {
+              "id": "T3-Q2-A1",
+              "pointer": "/topics/2/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q3",
+              "pointer": "/topics/2/questions/2"
+            },
+            {
+              "id": "T3-Q3-A1",
+              "pointer": "/topics/2/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "22096358-38bc-41db-a135-eeaf3f98e290"
+    },
+    {
+      "from": "d155ada0-c3bb-46ca-a01b-6ecd728dc5e6",
+      "id": "fe504441-513d-4616-ac3d-d0644c429f55",
+      "relation": "distingue materialización y reconciliación",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q4",
+              "pointer": "/topics/2/questions/3"
+            },
+            {
+              "id": "T3-Q4-A1",
+              "pointer": "/topics/2/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q7",
+              "pointer": "/topics/5/questions/6"
+            },
+            {
+              "id": "T6-Q7-A4",
+              "pointer": "/topics/5/questions/6/answers/3"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/6/answers/3",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "89bd3010-9c6c-4da5-9c7a-9829f98fd39f"
+    },
+    {
+      "from": "38626b8b-cc9d-4810-95dd-53bfdc19a0a5",
+      "id": "a5d0c622-8a4e-42d6-9e22-a132ac9d318c",
+      "relation": "preserva conocimiento",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q1",
+              "pointer": "/topics/3/questions/0"
+            },
+            {
+              "id": "T4-Q1-A1",
+              "pointer": "/topics/3/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q2",
+              "pointer": "/topics/3/questions/1"
+            },
+            {
+              "id": "T4-Q2-A1",
+              "pointer": "/topics/3/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "84a72ebe-eb92-4c43-b535-38d5e002796f"
+    },
+    {
+      "from": "84a72ebe-eb92-4c43-b535-38d5e002796f",
+      "id": "47a7b7b7-dc7d-4ef0-8323-43e92d2bf4e5",
+      "relation": "materializa en formatos",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q2",
+              "pointer": "/topics/3/questions/1"
+            },
+            {
+              "id": "T4-Q2-A1",
+              "pointer": "/topics/3/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q3",
+              "pointer": "/topics/3/questions/2"
+            },
+            {
+              "id": "T4-Q3-A1",
+              "pointer": "/topics/3/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "a9b30cd3-b8a8-4c2f-a065-e1b7f75ff4a5"
+    },
+    {
+      "from": "8d36e2e1-4a3c-49f5-bdd9-4546df814109",
+      "id": "0cc116b8-f0b2-4fc6-9934-e1219a494c04",
+      "relation": "prioriza legibilidad",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q4",
+              "pointer": "/topics/3/questions/3"
+            },
+            {
+              "id": "T4-Q4-A1",
+              "pointer": "/topics/3/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q5",
+              "pointer": "/topics/3/questions/4"
+            },
+            {
+              "id": "T4-Q5-A1",
+              "pointer": "/topics/3/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "c4642475-7192-4a01-a8b3-1918abd1f52a"
+    },
+    {
+      "from": "1dd24828-7aac-4c0d-bb8b-cc9f242fda01",
+      "id": "00eea925-6cba-44bb-bbdb-a4642d6b2ef9",
+      "relation": "subordina asistencia a autoridad personal",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q1",
+              "pointer": "/topics/4/questions/0"
+            },
+            {
+              "id": "T5-Q1-A1",
+              "pointer": "/topics/4/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q2",
+              "pointer": "/topics/4/questions/1"
+            },
+            {
+              "id": "T5-Q2-A1",
+              "pointer": "/topics/4/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "983a6eab-ace6-4eac-ad07-d38f42278b90"
+    },
+    {
+      "from": "8bf1954a-d48a-40ea-8285-38ccf37b99a3",
+      "id": "8ab57344-acb3-4310-8ad4-96e147225629",
+      "relation": "condiciona incorporación incremental",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q3",
+              "pointer": "/topics/4/questions/2"
+            },
+            {
+              "id": "T5-Q3-A1",
+              "pointer": "/topics/4/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q3",
+              "pointer": "/topics/5/questions/2"
+            },
+            {
+              "id": "T6-Q3-A1",
+              "pointer": "/topics/5/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "bc647d46-392f-4515-b416-aad913d0c2db"
+    },
+    {
+      "from": "f746adcb-8b72-4d26-872f-b207ae845ea5",
+      "id": "b93c11e3-1c5c-4dd0-b879-1e1fa695edc8",
+      "relation": "permite validación manual",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q5",
+              "pointer": "/topics/4/questions/4"
+            },
+            {
+              "id": "T5-Q5-A1",
+              "pointer": "/topics/4/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q10",
+              "pointer": "/topics/5/questions/9"
+            },
+            {
+              "id": "T6-Q10-A1",
+              "pointer": "/topics/5/questions/9/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/9/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "2384037b-a50b-467b-b774-5d3bfcc2e7c1"
+    },
+    {
+      "from": "b6ae8555-6e3e-4e5b-84bb-d3d19a062ad6",
+      "id": "e6812c33-b138-4eeb-95f8-49629119a016",
+      "relation": "habilita inicio desde CV existente",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q2",
+              "pointer": "/topics/1/questions/1"
+            },
+            {
+              "id": "T2-Q2-A1",
+              "pointer": "/topics/1/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q5",
+              "pointer": "/topics/5/questions/4"
+            },
+            {
+              "id": "T6-Q5-A1",
+              "pointer": "/topics/5/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "5888b964-99f4-4d18-9a33-9e459afdeee1"
+    },
+    {
+      "from": "d8e022d3-4979-430a-b114-e1793726d3f5",
+      "id": "fc7312ba-6df6-423a-a818-a1f9f7d0c443",
+      "relation": "habilita reutilización",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q1",
+              "pointer": "/topics/2/questions/0"
+            },
+            {
+              "id": "T3-Q1-A1",
+              "pointer": "/topics/2/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q6",
+              "pointer": "/topics/5/questions/5"
+            },
+            {
+              "id": "T6-Q6-A1",
+              "pointer": "/topics/5/questions/5/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/5/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "0478ebfb-8098-4e69-b1e5-a4f16fc24e3d"
+    },
+    {
+      "from": "78a66af5-b523-4e15-b5d5-bcd2d4965f18",
+      "id": "936d7c17-c41a-4a0b-9ec9-188de64abb13",
+      "relation": "habilita recuperación",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q6",
+              "pointer": "/topics/1/questions/5"
+            },
+            {
+              "id": "T2-Q6-A1",
+              "pointer": "/topics/1/questions/5/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/5/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q9",
+              "pointer": "/topics/5/questions/8"
+            },
+            {
+              "id": "T6-Q9-A1",
+              "pointer": "/topics/5/questions/8/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/8/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "94b68996-788f-4abd-a050-6fe1237912c9"
+    },
+    {
+      "from": "a5051273-39a6-4950-bbdb-f91d81e939e3",
+      "id": "9b55eca5-4d9d-4017-8222-34ada1fb24eb",
+      "relation": "habilita traslado",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q7",
+              "pointer": "/topics/1/questions/6"
+            },
+            {
+              "id": "T2-Q7-A1",
+              "pointer": "/topics/1/questions/6/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/6/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q9",
+              "pointer": "/topics/5/questions/8"
+            },
+            {
+              "id": "T6-Q9-A1",
+              "pointer": "/topics/5/questions/8/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/8/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "94b68996-788f-4abd-a050-6fe1237912c9"
+    },
+    {
+      "from": "fa569a8f-ec92-4d1b-a0dc-d73fec8cc4d8",
+      "id": "fe075406-8443-4be9-a2dd-dd29373af9b6",
+      "relation": "se evalúa mediante casos reales",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q1",
+              "pointer": "/topics/5/questions/0"
+            },
+            {
+              "id": "T6-Q1-A1",
+              "pointer": "/topics/5/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q8",
+              "pointer": "/topics/5/questions/7"
+            },
+            {
+              "id": "T6-Q8-A1",
+              "pointer": "/topics/5/questions/7/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/7/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": "b2f82aec-ebb7-4e53-8891-2873480de3a8"
+    }
+  ],
+  "continuity": "Delimitar la primera realización curricular y su continuidad.",
+  "points": [
+    {
+      "id": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc",
+      "label": "Determinar el alcance suficiente de la primera realizacion funcional de Vitae, orientada a satisfacer las necesidades de las personas que desean presentarse al mundo laboral mediante curriculums. Permitir incorporar, mantener, transformar y presentar conocimiento profesional, reduciendo el tiempo y esfuerzo sin desligar a las personas de sus prioridades. Especializar sobre las estructuras y responsabilidades del dominio, preservando la reutilizacion del conocimiento y las capacidades bajo futuras intenciones. Criterios: suficiencia funcional, economia del esfuerzo, continuidad semantica y de realizacion, autoridad personal y complejidad justificada. No redefinir el dominio salvo insuficiencia material, ni anticipar funcionalidades futuras o decisiones tecnicas. Cierre: delimitar capacidades, exclusiones y criterios de aceptacion para software-initiative.",
+      "questionId": "d5465243-f064-4dd5-ba7c-daa955b1e1c8",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "orientation-3a24dd8d85a04ec6a94d6d398c2bb86c",
+              "pointer": "/orientation"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/orientation/text",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "87c80378-4563-4b43-abb1-3f75d64f5c6f",
+      "label": "Crear una primera presentación, mantenerla y adaptarla a perfiles u oportunidades diferentes, incluyendo otros idiomas.",
+      "questionId": "5fc46be1-c78d-49e3-8636-66acf77d3b62",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T1",
+              "pointer": "/topics/0"
+            },
+            {
+              "id": "T1-Q1",
+              "pointer": "/topics/0/questions/0"
+            },
+            {
+              "id": "T1-Q1-A1",
+              "pointer": "/topics/0/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/0/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "cfe8229e-32f0-4001-802b-589dd52fac56",
+      "label": "No existirá registro de usuarios en las iteraciones del alcance curricular actual. Podrá reconsiderarse al ampliar el alcance.",
+      "questionId": "3bf9b8b0-7c81-48d8-a976-b6f237dd0922",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T1",
+              "pointer": "/topics/0"
+            },
+            {
+              "id": "T1-Q2",
+              "pointer": "/topics/0/questions/1"
+            },
+            {
+              "id": "T1-Q2-A1",
+              "pointer": "/topics/0/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/0/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "a38639f0-3f19-47cd-baad-61e5c5442204",
+      "label": "Sí. Considerarlas una representación complementaria de la intención laboral, derivada del conocimiento existente y adaptable a una oportunidad concreta.",
+      "questionId": "3bf9b8b0-7c81-48d8-a976-b6f237dd0922",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q6",
+              "pointer": "/topics/3/questions/5"
+            },
+            {
+              "id": "T4-Q6-A1",
+              "pointer": "/topics/3/questions/5/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/5/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "af71cb74-2221-453b-8540-f240374d56da",
+      "label": "Propuesta rechazada: Ofrecer observaciones concretas sobre claridad, extensión, coherencia y pertinencia respecto de la intención. Evitar una puntuación global que aparente medir objetivamente el valor profesional de la persona.",
+      "questionId": "3bf9b8b0-7c81-48d8-a976-b6f237dd0922",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q4",
+              "pointer": "/topics/4/questions/3"
+            },
+            {
+              "id": "T5-Q4-A1",
+              "pointer": "/topics/4/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "5b83fed5-bfed-49da-862a-3431a0a09e87",
+      "label": "Conservar conocimiento, intenciones y relaciones de derivación de forma recuperable, sin reducirlos al formato curricular ni exigir futuras funcionalidades.",
+      "questionId": "3bf9b8b0-7c81-48d8-a976-b6f237dd0922",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q2",
+              "pointer": "/topics/5/questions/1"
+            },
+            {
+              "id": "T6-Q2-A1",
+              "pointer": "/topics/5/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "2c4f7109-bb49-4032-811f-a1770921b8ab",
+      "label": "Ofrecer gratuitamente las capacidades realizadas, sin limitar exportaciones ni funcionalidades esenciales mediante pagos. Mantener las donaciones como contribuciones voluntarias e independientes del acceso.",
+      "questionId": "3bf9b8b0-7c81-48d8-a976-b6f237dd0922",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q4",
+              "pointer": "/topics/5/questions/3"
+            },
+            {
+              "id": "T6-Q4-A1",
+              "pointer": "/topics/5/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "fddb03f4-7024-4777-8d10-d41c9f3dda3f",
+      "label": "Ofrecer captura guiada y edición libre de datos de contacto, experiencia, formación, habilidades, idiomas y secciones adicionales, conservando conocimiento reutilizable en la trayectoria.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q1",
+              "pointer": "/topics/1/questions/0"
+            },
+            {
+              "id": "T2-Q1-A1",
+              "pointer": "/topics/1/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "b6ae8555-6e3e-4e5b-84bb-d3d19a062ad6",
+      "label": "Incorporación manual, estructurada y asistida desde currículums existentes y textos libres mediante propuestas revisables.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q2",
+              "pointer": "/topics/1/questions/1"
+            },
+            {
+              "id": "T2-Q2-A1",
+              "pointer": "/topics/1/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "c62f84ac-c525-4903-a81b-d25afe16dbd0",
+      "label": "Incorporarlo a la ascendencia pertinente o derivar desde un ancestro suficiente; distinguir hechos nuevos de reformulaciones.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q3",
+              "pointer": "/topics/1/questions/2"
+            },
+            {
+              "id": "T2-Q3-A1",
+              "pointer": "/topics/1/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "1689e76c-07f9-4037-bd00-1c1a74046860",
+      "label": "Detectar impactos en ambas direcciones y proponer reconciliación revisable, sin imponer toda novedad a todas las ramas.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q4",
+              "pointer": "/topics/1/questions/3"
+            },
+            {
+              "id": "T2-Q4-A1",
+              "pointer": "/topics/1/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "41eaf330-4bcd-4937-a736-2c44cca41d30",
+      "label": "Importar archivos propios de Vitae, recuperar texto desde PDF y DOCX, y permitir pegar texto libre. La interpretación del contenido recuperado debe ser revisable.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q5",
+              "pointer": "/topics/1/questions/4"
+            },
+            {
+              "id": "T2-Q5-A1",
+              "pointer": "/topics/1/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "78a66af5-b523-4e15-b5d5-bcd2d4965f18",
+      "label": "Conservar localmente el conocimiento, las intenciones, las proyecciones y el trabajo en curso, permitiendo recuperar una sesión interrumpida sin reconstruirla.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q6",
+              "pointer": "/topics/1/questions/5"
+            },
+            {
+              "id": "T2-Q6-A1",
+              "pointer": "/topics/1/questions/5/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/5/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "a5051273-39a6-4950-bbdb-f91d81e939e3",
+      "label": "Permitir exportar e importar el contexto propio de Vitae, preservando su estructura y relaciones. No exigir sincronización mediante servidores de Alive Lab.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q7",
+              "pointer": "/topics/1/questions/6"
+            },
+            {
+              "id": "T2-Q7-A1",
+              "pointer": "/topics/1/questions/6/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/6/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "d8e022d3-4979-430a-b114-e1793726d3f5",
+      "label": "Derivar una trayectoria orientada por una intención laboral, seleccionar, omitir, reorganizar y reformular conocimiento sin reingresarlo ni alterar inadvertidamente la fuente.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q1",
+              "pointer": "/topics/2/questions/0"
+            },
+            {
+              "id": "T3-Q1-A1",
+              "pointer": "/topics/2/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "f6fef54e-b38c-4446-881c-d6f0d51715a1",
+      "label": "Permitir texto libre y estructura opcional, incluyendo perfil, oportunidad u objetivo; reutilizar una intención previa o derivar otra.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q2",
+              "pointer": "/topics/2/questions/1"
+            },
+            {
+              "id": "T3-Q2-A1",
+              "pointer": "/topics/2/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "22096358-38bc-41db-a135-eeaf3f98e290",
+      "label": "Sí. Permitir aportar la descripción de una oferta laboral y utilizarla para orientar la selección y reformulación de conocimiento existente, sin inventar competencias o experiencias.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q3",
+              "pointer": "/topics/2/questions/2"
+            },
+            {
+              "id": "T3-Q3-A1",
+              "pointer": "/topics/2/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "d155ada0-c3bb-46ca-a01b-6ecd728dc5e6",
+      "label": "Sí. Los perfiles y postulaciones específicas son subintenciones con trayectoria proyectada propia; especializar un currículum existente expresa esta operación. Una intención tiene una trayectoria y una trayectoria admite múltiples materializaciones.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q4",
+              "pointer": "/topics/2/questions/3"
+            },
+            {
+              "id": "T3-Q4-A1",
+              "pointer": "/topics/2/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "38626b8b-cc9d-4810-95dd-53bfdc19a0a5",
+      "label": "Permitir elegir y cambiar plantillas, ordenar secciones y ajustar presentación visual sin perder contenido; ofrecer previsualización y exportación PDF y texto.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q1",
+              "pointer": "/topics/3/questions/0"
+            },
+            {
+              "id": "T4-Q1-A1",
+              "pointer": "/topics/3/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "84a72ebe-eb92-4c43-b535-38d5e002796f",
+      "label": "Permitir cambiar representación visual sin alterar el conocimiento; materializar copias independientes de la trayectoria.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q2",
+              "pointer": "/topics/3/questions/1"
+            },
+            {
+              "id": "T4-Q2-A1",
+              "pointer": "/topics/3/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "a9b30cd3-b8a8-4c2f-a065-e1b7f75ff4a5",
+      "label": "PDF para presentación final, DOCX para edición externa y texto plano para reutilización en formularios y plataformas laborales. Separadamente, permitir exportar el conocimiento en un formato portable propio de Vitae.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q3",
+              "pointer": "/topics/3/questions/2"
+            },
+            {
+              "id": "T4-Q3-A1",
+              "pointer": "/topics/3/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "8d36e2e1-4a3c-49f5-bdd9-4546df814109",
+      "label": "Ofrecer un conjunto reducido de plantillas, configuraciones de tipografía, colores, orden de secciones y distribución. Priorizar legibilidad y calidad sobre cantidad de diseños.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q4",
+              "pointer": "/topics/3/questions/3"
+            },
+            {
+              "id": "T4-Q4-A1",
+              "pointer": "/topics/3/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "c4642475-7192-4a01-a8b3-1918abd1f52a",
+      "label": "Sí. Ofrecer al menos una representación curricular con estructura sencilla, texto extraíble y orden de lectura coherente, sin prometer compatibilidad universal ni puntuaciones arbitrarias.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q5",
+              "pointer": "/topics/3/questions/4"
+            },
+            {
+              "id": "T4-Q5-A1",
+              "pointer": "/topics/3/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "1dd24828-7aac-4c0d-bb8b-cc9f242fda01",
+      "label": "Ofrecer sugerencias editables, resumen, traducción y revisión de contenido, sin inventar hechos ni sustituir la aprobación personal.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q1",
+              "pointer": "/topics/4/questions/0"
+            },
+            {
+              "id": "T5-Q1-A1",
+              "pointer": "/topics/4/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "983a6eab-ace6-4eac-ad07-d38f42278b90",
+      "label": "Permitir edición manual sin IA, revisar propuestas antes de incorporarlas y decidir qué información comparte externamente.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q2",
+              "pointer": "/topics/4/questions/1"
+            },
+            {
+              "id": "T5-Q2-A1",
+              "pointer": "/topics/4/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "8bf1954a-d48a-40ea-8285-38ccf37b99a3",
+      "label": "Recuperar conocimiento desde textos, sugerir reformulaciones, resumir, traducir, seleccionar contenido pertinente y detectar posibles omisiones o inconsistencias. Todas deben admitir revisión manual. Objetivo incremental sujeto a pruebas de realización técnica, no compromiso íntegro de v0.1.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q3",
+              "pointer": "/topics/4/questions/2"
+            },
+            {
+              "id": "T5-Q3-A1",
+              "pointer": "/topics/4/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "f746adcb-8b72-4d26-872f-b207ae845ea5",
+      "label": "Las operaciones fundamentales admiten realización completamente manual o delegación directa a un proveedor. La ausencia de asistencia no impide utilizar Vitae.",
+      "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q5",
+              "pointer": "/topics/4/questions/4"
+            },
+            {
+              "id": "T5-Q5-A1",
+              "pointer": "/topics/4/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "bc647d46-392f-4515-b416-aad913d0c2db",
+      "label": "Considerar necesidad, viabilidad técnica, calidad observable y continuidad. Una capacidad deseada no constituye compromiso de publicación. La antigua v1.0 pasa a v0.1 y la antigua v1.1 a v0.2; v0.N son incrementales y v1.0 corresponde a la realización madura de lo que Vitae quiere ser.",
+      "questionId": "2b923d4c-87e7-49f6-b864-5447f0186bb1",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q3",
+              "pointer": "/topics/5/questions/2"
+            },
+            {
+              "id": "T6-Q3-A1",
+              "pointer": "/topics/5/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "89bd3010-9c6c-4da5-9c7a-9829f98fd39f",
+      "label": "Independencia de materialización: generar PDF, DOCX u otras representaciones de una misma trayectoria sin modificar su conocimiento ni crear nuevas intenciones. Reconciliación de intenciones: Cuando dos trayectorias proyectadas presentan una similitud significativa, Vitae debe facilitar el esclarecimiento de las intenciones correspondientes. Si la persona confirma su equivalencia, deben poder unificarse preservando su continuidad. Si confirma su diferenciación, Vitae debe facilitar la recuperación, incorporación o transformación del conocimiento pertinente para expresar adecuadamente ambas intenciones. La coincidencia residual de sus contenidos es admisible cuando la diferenciación intencional ha sido confirmada.",
+      "questionId": "2b923d4c-87e7-49f6-b864-5447f0186bb1",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q7",
+              "pointer": "/topics/5/questions/6"
+            },
+            {
+              "id": "T6-Q7-A4",
+              "pointer": "/topics/5/questions/6/answers/3"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/6/answers/3",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "fa569a8f-ec92-4d1b-a0dc-d73fec8cc4d8",
+      "label": "Completar el recorrido desde conocimiento aportado hasta currículum utilizable, reutilizarlo para otra intención y mantener acceso gratuito; evaluar esfuerzo real y no cantidad de plantillas.",
+      "questionId": "1c5a1f9a-d315-4950-a61c-900162808eb2",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q1",
+              "pointer": "/topics/5/questions/0"
+            },
+            {
+              "id": "T6-Q1-A1",
+              "pointer": "/topics/5/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "5888b964-99f4-4d18-9a33-9e459afdeee1",
+      "label": "Una persona debe poder comenzar desde cero o desde un currículum existente, incorporar su conocimiento profesional y obtener una presentación laboral utilizable. Modelos de clasificación como JEV son candidatos técnicos, no requisitos.",
+      "questionId": "1c5a1f9a-d315-4950-a61c-900162808eb2",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q5",
+              "pointer": "/topics/5/questions/4"
+            },
+            {
+              "id": "T6-Q5-A1",
+              "pointer": "/topics/5/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "0478ebfb-8098-4e69-b1e5-a4f16fc24e3d",
+      "label": "Una persona debe poder especializar una presentación existente para otra intención laboral sin volver a introducir el conocimiento que ya aportó.",
+      "questionId": "1c5a1f9a-d315-4950-a61c-900162808eb2",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q6",
+              "pointer": "/topics/5/questions/5"
+            },
+            {
+              "id": "T6-Q6-A1",
+              "pointer": "/topics/5/questions/5/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/5/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "b2f82aec-ebb7-4e53-8891-2873480de3a8",
+      "label": "Utilizar casos laborales reales y comparar el esfuerzo requerido con el proceso habitual de elaboración y mantenimiento curricular. Vitae debe reducirlo de manera observable.",
+      "questionId": "1c5a1f9a-d315-4950-a61c-900162808eb2",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q8",
+              "pointer": "/topics/5/questions/7"
+            },
+            {
+              "id": "T6-Q8-A1",
+              "pointer": "/topics/5/questions/7/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/7/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "94b68996-788f-4abd-a050-6fe1237912c9",
+      "label": "Una persona debe poder interrumpir su trabajo, recuperarlo posteriormente y trasladarlo a otro dispositivo sin perder conocimiento ni relaciones.",
+      "questionId": "1c5a1f9a-d315-4950-a61c-900162808eb2",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q9",
+              "pointer": "/topics/5/questions/8"
+            },
+            {
+              "id": "T6-Q9-A1",
+              "pointer": "/topics/5/questions/8/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/8/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    },
+    {
+      "id": "2384037b-a50b-467b-b774-5d3bfcc2e7c1",
+      "label": "Validar primero que las operaciones fundamentales sean realizables manualmente. Evaluar después las capacidades delegadas mediante experimentos técnicos y funcionales, sin condicionar toda la realización a su disponibilidad.",
+      "questionId": "1c5a1f9a-d315-4950-a61c-900162808eb2",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q10",
+              "pointer": "/topics/5/questions/9"
+            },
+            {
+              "id": "T6-Q10-A1",
+              "pointer": "/topics/5/questions/9/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/9/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "definitionId": "addressed-scenario",
+      "id": "5fc46be1-c78d-49e3-8636-66acf77d3b62",
+      "parent": null,
+      "reason": "Organizar decisiones de la fuente cerrada",
+      "text": "¿Qué parte del escenario aborda?"
+    },
+    {
+      "definitionId": "work-line-scope",
+      "id": "3bf9b8b0-7c81-48d8-a976-b6f237dd0922",
+      "parent": null,
+      "reason": "Organizar decisiones de la fuente cerrada",
+      "text": "¿Qué líneas de trabajo incluye, excluye o posterga?"
+    },
+    {
+      "definitionId": "required-capabilities",
+      "id": "ceb857aa-59ea-499c-b885-fe656a89307e",
+      "parent": null,
+      "reason": "Organizar decisiones de la fuente cerrada",
+      "text": "¿Qué capacidades requiere?"
+    },
+    {
+      "definitionId": "scope-decisions",
+      "id": "2b923d4c-87e7-49f6-b864-5447f0186bb1",
+      "parent": null,
+      "reason": "Organizar decisiones de la fuente cerrada",
+      "text": "¿Qué decisiones explican su alcance?"
+    },
+    {
+      "definitionId": "initiative-viability",
+      "id": "1c5a1f9a-d315-4950-a61c-900162808eb2",
+      "parent": null,
+      "reason": "Organizar decisiones de la fuente cerrada",
+      "text": "¿Es viable abordar esta iniciativa ahora?"
+    }
+  ],
+  "references": [
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc"
+      },
+      "id": "62433601-94a1-49a4-8366-59277c21a521",
+      "reason": "Fundamenta la especializacion curricular del proposito general.",
+      "relation": "contextualizes",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "orientation-3a24dd8d85a04ec6a94d6d398c2bb86c",
+              "pointer": "/orientation"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/orientation/text",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "vitae-purpose",
+        "kind": "artifact",
+        "nodeId": "vitae-purpose"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc"
+      },
+      "id": "32e5b94d-95c5-4d68-8e42-37b34c645edb",
+      "reason": "Conserva el contexto del dominio de la iniciativa.",
+      "relation": "contextualizes",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "orientation-3a24dd8d85a04ec6a94d6d398c2bb86c",
+              "pointer": "/orientation"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/orientation/text",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "domain-context",
+        "kind": "artifact",
+        "nodeId": "domain-context"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "fddb03f4-7024-4777-8d10-d41c9f3dda3f"
+      },
+      "id": "efa543de-5d78-4604-80a4-cb9a1bab7970",
+      "reason": "Organiza el conocimiento reutilizable.",
+      "relation": "contextualizes",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q1",
+              "pointer": "/topics/1/questions/0"
+            },
+            {
+              "id": "T2-Q1-A1",
+              "pointer": "/topics/1/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "trajectory-structure",
+        "kind": "artifact",
+        "nodeId": "trajectory-structure"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "78a66af5-b523-4e15-b5d5-bcd2d4965f18"
+      },
+      "id": "a4b9dc30-b287-4acd-b0be-7edb88da1d22",
+      "reason": "Explica la conservacion del conocimiento.",
+      "relation": "contextualizes",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q6",
+              "pointer": "/topics/1/questions/5"
+            },
+            {
+              "id": "T2-Q6-A1",
+              "pointer": "/topics/1/questions/5/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/5/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "knowledge-conservation",
+        "kind": "artifact",
+        "nodeId": "knowledge-conservation"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "1689e76c-07f9-4037-bd00-1c1a74046860"
+      },
+      "id": "bb40d13b-f9ff-4ba7-984b-74e2abc337f5",
+      "reason": "Explica la coherencia entre trayectorias.",
+      "relation": "contextualizes",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q4",
+              "pointer": "/topics/1/questions/3"
+            },
+            {
+              "id": "T2-Q4-A1",
+              "pointer": "/topics/1/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "trajectory-consistency",
+        "kind": "artifact",
+        "nodeId": "trajectory-consistency"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "89bd3010-9c6c-4da5-9c7a-9829f98fd39f"
+      },
+      "id": "c53f8d3c-fc3c-4c31-bbaa-0dc8500b3f55",
+      "reason": "Relaciona la reconciliacion de intenciones con el dominio.",
+      "relation": "contextualizes",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q7",
+              "pointer": "/topics/5/questions/6"
+            },
+            {
+              "id": "T6-Q7-A4",
+              "pointer": "/topics/5/questions/6/answers/3"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/6/answers/3",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "trajectory-reconciliation",
+        "kind": "artifact",
+        "nodeId": "trajectory-reconciliation"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "d8e022d3-4979-430a-b114-e1793726d3f5"
+      },
+      "id": "45e62ca9-0338-493d-9353-79290b29510c",
+      "reason": "Explica la proyeccion orientada por intencion.",
+      "relation": "contextualizes",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q1",
+              "pointer": "/topics/2/questions/0"
+            },
+            {
+              "id": "T3-Q1-A1",
+              "pointer": "/topics/2/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "projection-behavior",
+        "kind": "artifact",
+        "nodeId": "projection-behavior"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "84a72ebe-eb92-4c43-b535-38d5e002796f"
+      },
+      "id": "3d8239b0-5155-434f-b7d5-b525060c4bac",
+      "reason": "Distingue representacion y conocimiento.",
+      "relation": "contextualizes",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q2",
+              "pointer": "/topics/3/questions/1"
+            },
+            {
+              "id": "T4-Q2-A1",
+              "pointer": "/topics/3/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "representation-behavior",
+        "kind": "artifact",
+        "nodeId": "representation-behavior"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "983a6eab-ace6-4eac-ad07-d38f42278b90"
+      },
+      "id": "e95bbb9f-3366-468f-af87-7a6d8581de4e",
+      "reason": "Conserva la autoridad personal sobre las propuestas.",
+      "relation": "contextualizes",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q2",
+              "pointer": "/topics/4/questions/1"
+            },
+            {
+              "id": "T5-Q2-A1",
+              "pointer": "/topics/4/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "personal-knowledge-authority",
+        "kind": "artifact",
+        "nodeId": "personal-knowledge-authority"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "1dd24828-7aac-4c0d-bb8b-cc9f242fda01"
+      },
+      "id": "f269f1a3-089b-4492-bb6c-bd65beed2494",
+      "reason": "Explica las responsabilidades de asistencia.",
+      "relation": "contextualizes",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q1",
+              "pointer": "/topics/4/questions/0"
+            },
+            {
+              "id": "T5-Q1-A1",
+              "pointer": "/topics/4/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "assistance-behavior",
+        "kind": "artifact",
+        "nodeId": "assistance-behavior"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "d155ada0-c3bb-46ca-a01b-6ecd728dc5e6"
+      },
+      "id": "d80469eb-b856-4e4b-8b3f-c28c5477e25a",
+      "reason": "Relaciona los conceptos de intencion y trayectoria.",
+      "relation": "contextualizes",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q4",
+              "pointer": "/topics/2/questions/3"
+            },
+            {
+              "id": "T3-Q4-A1",
+              "pointer": "/topics/2/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "vitae-domain-vocabulary",
+        "kind": "artifact",
+        "nodeId": "vitae-domain-vocabulary"
+      }
+    }
+  ],
+  "responsibility": {
+    "definition": {
+      "blob": "1318804de04f1bc8289454df557c0f7f1b6554c8",
+      "path": "continuity-paths/software-initiative.yml"
+    },
+    "question": {
+      "id": "software-initiative",
+      "text": "¿Qué intenta cubrir esta iniciativa y qué piezas participan?"
+    },
+    "type": "software-initiative"
+  },
+  "revision": 3,
+  "rootId": "d5465243-f064-4dd5-ba7c-daa955b1e1c8",
+  "schemaVersion": "1.0.0"
+}
