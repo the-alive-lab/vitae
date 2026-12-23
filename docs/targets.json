@@ -5,6 +5,18 @@
       "perspective": "behavior",
       "target": "a470623f-9613-44bb-b21d-9f9893e30c3f"
     },
+    "domain-context": {
+      "kind": "path",
+      "targets": [
+        "0b85cf2c-3504-4295-9f5c-08180bb3934d",
+        "37b9cc39-5b9d-4441-bbe3-c7deeb84e63d",
+        "4c1da643-c0ea-4a1c-980c-4accb24ee56e",
+        "8e95913a-27c0-41c8-9b70-063a685f3e35",
+        "a470623f-9613-44bb-b21d-9f9893e30c3f",
+        "e5b000ee-2456-419a-8ba2-775c1b17fde4",
+        "fa1688bc-38c5-4306-ba0c-984dba4511c5"
+      ]
+    },
     "knowledge-conservation": {
       "kind": "document",
       "perspective": "behavior",
