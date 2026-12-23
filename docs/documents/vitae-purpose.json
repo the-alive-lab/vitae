@@ -1,0 +1,250 @@
+{
+  "artifact": {
+    "id": "vitae-purpose",
+    "kind": "document",
+    "targetId": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+  },
+  "continuity": "Reconstruir el conocimiento del dominio de Vitae desde la definición inicial, preservando su procedencia y orientando posteriormente el MVP.",
+  "questions": [],
+  "references": [],
+  "responsibility": {
+    "definition": {
+      "blob": "2c01324320411ee63bda02912c21bd25e503a26c",
+      "path": "documents/objective-document.yml"
+    },
+    "question": {
+      "id": "objective",
+      "text": "¿Qué buscamos conseguir?"
+    },
+    "target": "vitae",
+    "type": "objective"
+  },
+  "revision": 1,
+  "rootAnswer": {
+    "fragments": [
+      {
+        "id": "3697048a-edd1-454f-821f-a252effa601f",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P41",
+                "pointer": "/topics/2/questions/28"
+              },
+              {
+                "id": "A41",
+                "pointer": "/topics/2/questions/28/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/28/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Vitae busca facilitar que las personas se muestren al mundo de acuerdo con sus intenciones, mediante el conocimiento personal que deciden aportar. El currículum es un caso particular de esa finalidad, no el límite del dominio."
+      },
+      {
+        "id": "2e17050a-48ad-4521-ab6c-8266a41bcd93",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "purpose",
+                "pointer": "/topics/0"
+              },
+              {
+                "id": "P1",
+                "pointer": "/topics/0/questions/0"
+              },
+              {
+                "id": "A1",
+                "pointer": "/topics/0/questions/0/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/0/questions/0/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "La dificultad que motiva Vitae no se reduce al costo de las herramientas curriculares: expresar las propias capacidades es una habilidad difícil de adquirir. La vida evoluciona, las expresiones estáticas pueden quedar desactualizadas y el esfuerzo disponible varía según el momento vital."
+      },
+      {
+        "id": "79b60f8e-7ab2-4143-9163-a6e4a66a1990",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P55",
+                "pointer": "/topics/2/questions/42"
+              },
+              {
+                "id": "A55",
+                "pointer": "/topics/2/questions/42/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/42/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Vitae ofrece un espacio para mantener y evolucionar la forma de mostrarse al mundo. No exige narrar toda la vida: basta el conocimiento que la persona quiere mostrar."
+      },
+      {
+        "id": "a691a5a8-d015-425b-8f0a-71d368fb067f",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "purpose",
+                "pointer": "/topics/0"
+              },
+              {
+                "id": "P2",
+                "pointer": "/topics/0/questions/1"
+              },
+              {
+                "id": "A2",
+                "pointer": "/topics/0/questions/1/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/0/questions/1/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "purpose",
+                "pointer": "/topics/0"
+              },
+              {
+                "id": "P17",
+                "pointer": "/topics/0/questions/2"
+              },
+              {
+                "id": "A17",
+                "pointer": "/topics/0/questions/2/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/0/questions/2/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P53",
+                "pointer": "/topics/2/questions/40"
+              },
+              {
+                "id": "A53",
+                "pointer": "/topics/2/questions/40/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/40/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "La responsabilidad de Vitae es facilitar que la persona pueda explicar su conocimiento, no sustituirla en esa tarea. La persona conserva autoridad sobre su conocimiento, su veracidad e interpretación; Vitae facilita la revisión de interpretaciones producidas por mecanismos no deterministas. Los comportamientos predeterminados pueden ser explícitos y modificables, sin introducir carga innecesaria."
+      },
+      {
+        "id": "067ca232-f0b4-41be-b6f8-267455115c86",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "purpose",
+                "pointer": "/topics/0"
+              },
+              {
+                "id": "P20",
+                "pointer": "/topics/0/questions/3"
+              },
+              {
+                "id": "A20",
+                "pointer": "/topics/0/questions/3/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/0/questions/3/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "El acceso no debe exigir pago. Las contribuciones voluntarias buscan sostener Vitae y otras iniciativas de Alive Lab, en coherencia con la motivación de ayudar a las personas cuando más lo necesitan."
+      },
+      {
+        "id": "3bd341bc-a2d6-4800-ba59-11f6d7aa71f8",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P56",
+                "pointer": "/topics/2/questions/43"
+              },
+              {
+                "id": "A56",
+                "pointer": "/topics/2/questions/43/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/43/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "En el alcance actual, Vitae no busca convertirse en un medio de comunicación propio. Esa posibilidad futura permanece abierta y condicionada a infraestructura disponible."
+      }
+    ],
+    "id": "9e428929-58f0-414d-b9e7-2859032dfda4"
+  },
+  "rootId": "a1e34c0e-22c9-43ce-805e-22a5e1a72c",
+  "schemaVersion": "1.0.0"
+}
