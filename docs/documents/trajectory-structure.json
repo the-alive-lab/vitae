@@ -1,0 +1,434 @@
+{
+  "artifact": {
+    "id": "trajectory-structure",
+    "kind": "document",
+    "targetId": "e5b000ee-2456-419a-8ba2-775c1b17fde4"
+  },
+  "continuity": "Reconstruir la organización semántica de las trayectorias personales y derivadas.",
+  "questions": [],
+  "references": [],
+  "responsibility": {
+    "definition": {
+      "blob": "8e0c8c91a2150cf424420bb0d6de611719729717",
+      "path": "documents/structure-document.yml"
+    },
+    "question": {
+      "id": "structure",
+      "text": "¿Cómo se organiza?"
+    },
+    "target": "trayectoria",
+    "type": "structure"
+  },
+  "revision": 1,
+  "rootAnswer": {
+    "fragments": [
+      {
+        "id": "51a36782-8aa1-4a65-a316-90f5d76443f2",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P41",
+                "pointer": "/topics/2/questions/28"
+              },
+              {
+                "id": "A41",
+                "pointer": "/topics/2/questions/28/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/28/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P52",
+                "pointer": "/topics/2/questions/39"
+              },
+              {
+                "id": "A52",
+                "pointer": "/topics/2/questions/39/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/39/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "La trayectoria personal contiene todo el conocimiento que la persona decide aportar, sin exigir exhaustividad. Cada par de intención y trayectoria permite derivar nuevas intenciones y trayectorias mediante proyección."
+      },
+      {
+        "id": "7401f591-12cf-4a1f-b2c5-d09370a3e942",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P45",
+                "pointer": "/topics/2/questions/32"
+              },
+              {
+                "id": "A45",
+                "pointer": "/topics/2/questions/32/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/32/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Las trayectorias se organizan mediante una ramificación estricta. Una unión generalizadora crea un padre de las trayectorias integradas; el orden en que se construyen no determina su ascendencia semántica."
+      },
+      {
+        "id": "fc5ba2a0-7d2f-441b-8644-a41def58f02b",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P43",
+                "pointer": "/topics/2/questions/30"
+              },
+              {
+                "id": "A43",
+                "pointer": "/topics/2/questions/30/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/30/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P44",
+                "pointer": "/topics/2/questions/31"
+              },
+              {
+                "id": "A44",
+                "pointer": "/topics/2/questions/31/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/31/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Una trayectoria derivada no incorpora conocimiento independiente de su ascendencia: el conocimiento nuevo requiere incorporarse a toda la ascendencia pertinente o iniciar una rama desde el ancestro suficiente más cercano, que no tiene por qué ser la raíz. Transformar conocimiento existente no implica necesariamente introducir conocimiento independiente."
+      },
+      {
+        "id": "8a784fb9-6cad-418e-8294-634e6cde6481",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P46",
+                "pointer": "/topics/2/questions/33"
+              },
+              {
+                "id": "A46",
+                "pointer": "/topics/2/questions/33/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/33/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "La unión de trayectorias es estrictamente generalizadora; una especialización puede realizarse posteriormente. La asistencia mediante IA puede facilitar la generalización por su coste cognitivo, conservando bloques editables manualmente."
+      },
+      {
+        "id": "0ef7ee4c-8ba4-4f3c-ada4-0ea3f1ff7356",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P47",
+                "pointer": "/topics/2/questions/34"
+              },
+              {
+                "id": "A47",
+                "pointer": "/topics/2/questions/34/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/34/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P48",
+                "pointer": "/topics/2/questions/35"
+              },
+              {
+                "id": "A48",
+                "pointer": "/topics/2/questions/35/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/35/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Los cambios requieren evaluar la coherencia recursivamente en ambas direcciones y reorganizar la ascendencia hasta la trayectoria personal bajo confirmación. La coherencia no obliga a incorporar todo conocimiento nuevo en cada hija."
+      },
+      {
+        "id": "3bc03631-8b97-40af-a723-f20fb4ee8a9d",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P41",
+                "pointer": "/topics/2/questions/28"
+              },
+              {
+                "id": "A41",
+                "pointer": "/topics/2/questions/28/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/28/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P43",
+                "pointer": "/topics/2/questions/30"
+              },
+              {
+                "id": "A43",
+                "pointer": "/topics/2/questions/30/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/30/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P44",
+                "pointer": "/topics/2/questions/31"
+              },
+              {
+                "id": "A44",
+                "pointer": "/topics/2/questions/31/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/31/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P45",
+                "pointer": "/topics/2/questions/32"
+              },
+              {
+                "id": "A45",
+                "pointer": "/topics/2/questions/32/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/32/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P46",
+                "pointer": "/topics/2/questions/33"
+              },
+              {
+                "id": "A46",
+                "pointer": "/topics/2/questions/33/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/33/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P47",
+                "pointer": "/topics/2/questions/34"
+              },
+              {
+                "id": "A47",
+                "pointer": "/topics/2/questions/34/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/34/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P48",
+                "pointer": "/topics/2/questions/35"
+              },
+              {
+                "id": "A48",
+                "pointer": "/topics/2/questions/35/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/35/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P52",
+                "pointer": "/topics/2/questions/39"
+              },
+              {
+                "id": "A52",
+                "pointer": "/topics/2/questions/39/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/39/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Estas afirmaciones proceden de respuestas parciales de la definición inicial; no representan una ratificación posterior de su suficiencia."
+      }
+    ],
+    "id": "0ff1f8cf-2446-401c-9e66-b28e2ba0a3f6"
+  },
+  "rootId": "2ece9a2d-a6c0-4a7f-b8fc-5d06582d55ad",
+  "schemaVersion": "1.0.0"
+}
