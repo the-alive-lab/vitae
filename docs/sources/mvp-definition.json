@@ -1,0 +1,212 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ctx-12ae0066b8b64847aff0179f99c62e25",
+  "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+  "revision": 1,
+  "previousRevision": 0,
+  "activity": {
+    "id": "activity-b37a7613e73c40ef87c12703c61f2806",
+    "phase": "exploring"
+  },
+  "orientation": {
+    "id": "orientation-3a24dd8d85a04ec6a94d6d398c2bb86c",
+    "text": "Determinar el alcance suficiente de la primera realizacion funcional de Vitae, orientada a satisfacer las necesidades de las personas que desean presentarse al mundo laboral mediante curriculums. Permitir incorporar, mantener, transformar y presentar conocimiento profesional, reduciendo el tiempo y esfuerzo sin desligar a las personas de sus prioridades. Especializar sobre las estructuras y responsabilidades del dominio, preservando la reutilizacion del conocimiento y las capacidades bajo futuras intenciones. Criterios: suficiencia funcional, economia del esfuerzo, continuidad semantica y de realizacion, autoridad personal y complejidad justificada. No redefinir el dominio salvo insuficiencia material, ni anticipar funcionalidades futuras o decisiones tecnicas. Cierre: delimitar capacidades, exclusiones y criterios de aceptacion para software-initiative.",
+    "confirmed": true,
+    "history": [
+      {
+        "field": "confirmed",
+        "before": false,
+        "reason": "Orientacion ratificada por el usuario",
+        "actor": "Hernan",
+        "approval": {
+          "by": "Hernan",
+          "reference": "conversation: Perfecto, mira, el artefacto JSON de semantic pressure, subelo como archivo fuente en github"
+        }
+      }
+    ]
+  },
+  "topics": [
+    {
+      "id": "T1",
+      "title": "Necesidades de presentación profesional",
+      "summary": {
+        "id": "T1-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [],
+      "subtopics": []
+    },
+    {
+      "id": "T2",
+      "title": "Incorporación y mantenimiento del conocimiento",
+      "summary": {
+        "id": "T2-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [],
+      "subtopics": []
+    },
+    {
+      "id": "T3",
+      "title": "Intenciones y proyecciones curriculares",
+      "summary": {
+        "id": "T3-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [],
+      "subtopics": []
+    },
+    {
+      "id": "T4",
+      "title": "Representación y materialización",
+      "summary": {
+        "id": "T4-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [],
+      "subtopics": []
+    },
+    {
+      "id": "T5",
+      "title": "Asistencia y economía del esfuerzo",
+      "summary": {
+        "id": "T5-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [],
+      "subtopics": []
+    },
+    {
+      "id": "T6",
+      "title": "Suficiencia de la realización inicial",
+      "summary": {
+        "id": "T6-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [],
+      "subtopics": []
+    }
+  ],
+  "pendingConsequences": [],
+  "events": [
+    {
+      "id": "event-783b7355ed6041c1abd0db56742fe53d",
+      "revision": 1,
+      "type": "transition-orientation",
+      "targetIds": [
+        "orientation-3a24dd8d85a04ec6a94d6d398c2bb86c"
+      ],
+      "metadata": {
+        "actor": "Hernan",
+        "reason": "Orientacion ratificada por el usuario",
+        "approval": {
+          "by": "Hernan",
+          "reference": "conversation: Perfecto, mira, el artefacto JSON de semantic pressure, subelo como archivo fuente en github"
+        }
+      },
+      "before": {
+        "id": "orientation-3a24dd8d85a04ec6a94d6d398c2bb86c",
+        "text": "Determinar el alcance suficiente de la primera realizacion funcional de Vitae, orientada a satisfacer las necesidades de las personas que desean presentarse al mundo laboral mediante curriculums. Permitir incorporar, mantener, transformar y presentar conocimiento profesional, reduciendo el tiempo y esfuerzo sin desligar a las personas de sus prioridades. Especializar sobre las estructuras y responsabilidades del dominio, preservando la reutilizacion del conocimiento y las capacidades bajo futuras intenciones. Criterios: suficiencia funcional, economia del esfuerzo, continuidad semantica y de realizacion, autoridad personal y complejidad justificada. No redefinir el dominio salvo insuficiencia material, ni anticipar funcionalidades futuras o decisiones tecnicas. Cierre: delimitar capacidades, exclusiones y criterios de aceptacion para software-initiative.",
+        "confirmed": false,
+        "history": []
+      }
+    },
+    {
+      "id": "event-d8147a1d6697458ab27ccc09e6c012af",
+      "revision": 1,
+      "type": "add-topic",
+      "targetIds": [
+        "T1",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Temas iniciales de la orientacion ratificada"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-53c9251a9586476fb7aca17d137bdc79",
+      "revision": 1,
+      "type": "add-topic",
+      "targetIds": [
+        "T2",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Temas iniciales de la orientacion ratificada"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-2a022129dd564996a494f0d753b9c507",
+      "revision": 1,
+      "type": "add-topic",
+      "targetIds": [
+        "T3",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Temas iniciales de la orientacion ratificada"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-9352a362fd2c4f7f94a7af3e0e4a55c4",
+      "revision": 1,
+      "type": "add-topic",
+      "targetIds": [
+        "T4",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Temas iniciales de la orientacion ratificada"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-ea3f2449623f418aa91e1f5576058919",
+      "revision": 1,
+      "type": "add-topic",
+      "targetIds": [
+        "T5",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Temas iniciales de la orientacion ratificada"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-12918836e52f4b26a1027459a6f7917d",
+      "revision": 1,
+      "type": "add-topic",
+      "targetIds": [
+        "T6",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Temas iniciales de la orientacion ratificada"
+      },
+      "before": {}
+    }
+  ],
+  "sources": []
+}
