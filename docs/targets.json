@@ -1,5 +1,10 @@
 {
   "artifacts": {
+    "knowledge-conservation": {
+      "kind": "document",
+      "perspective": "behavior",
+      "target": "e5b000ee-2456-419a-8ba2-775c1b17fde4"
+    },
     "projection-behavior": {
       "kind": "document",
       "perspective": "behavior",

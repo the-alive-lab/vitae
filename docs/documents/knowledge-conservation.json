@@ -1,0 +1,555 @@
+{
+  "artifact": {
+    "id": "knowledge-conservation",
+    "kind": "document",
+    "targetId": "e5b000ee-2456-419a-8ba2-775c1b17fde4"
+  },
+  "continuity": "Reconstruir la conservación del conocimiento personal y el historial transversal de modificaciones.",
+  "questions": [],
+  "references": [],
+  "responsibility": {
+    "definition": {
+      "blob": "ebc009ede40e9b775eeaf1dff6cad3fc5e4e0654",
+      "path": "documents/behavior-document.yml"
+    },
+    "question": {
+      "id": "behavior",
+      "text": "¿Qué debe ocurrir?"
+    },
+    "target": "trayectoria",
+    "type": "behavior"
+  },
+  "revision": 1,
+  "rootAnswer": {
+    "fragments": [
+      {
+        "id": "f092cfab-0cfc-4857-9acb-45810d6376c5",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P32",
+                "pointer": "/topics/2/questions/19"
+              },
+              {
+                "id": "A32",
+                "pointer": "/topics/2/questions/19/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/19/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Distinguir conservación del conocimiento personal, selección intencional e historial transversal de modificaciones. Las modalidades de conservación de la trayectoria no se extienden automáticamente a otros artefactos."
+      },
+      {
+        "id": "563f2e7b-1bb5-4cc3-a8a8-1c2179a12931",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P11",
+                "pointer": "/topics/2/questions/0"
+              },
+              {
+                "id": "A11c",
+                "pointer": "/topics/2/questions/0/answers/2"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/0/answers/2",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P52",
+                "pointer": "/topics/2/questions/39"
+              },
+              {
+                "id": "A52",
+                "pointer": "/topics/2/questions/39/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/39/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "La trayectoria conserva el conocimiento que la persona decide incorporar, sin exigir pertinencia curricular previa ni exhaustividad."
+      },
+      {
+        "id": "8c130f39-d3af-4d82-a8a9-f1255cf923df",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P15",
+                "pointer": "/topics/2/questions/4"
+              },
+              {
+                "id": "A15",
+                "pointer": "/topics/2/questions/4/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/4/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P16",
+                "pointer": "/topics/2/questions/5"
+              },
+              {
+                "id": "A16",
+                "pointer": "/topics/2/questions/5/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/5/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "La persona puede escoger y modificar la modalidad histórica o vigente de la trayectoria; ambas admiten conservación selectiva de estados anteriores. La modalidad futura y el destino del historial acumulado son decisiones independientes."
+      },
+      {
+        "id": "4e9f6916-fbae-480c-a59b-6eb07b93010e",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P28",
+                "pointer": "/topics/2/questions/15"
+              },
+              {
+                "id": "A28",
+                "pointer": "/topics/2/questions/15/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/15/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P29",
+                "pointer": "/topics/2/questions/16"
+              },
+              {
+                "id": "A29",
+                "pointer": "/topics/2/questions/16/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/16/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "El historial de modificaciones es transversal a trayectoria, currículum y representaciones; permite consultar, restaurar y derivar estados anteriores."
+      },
+      {
+        "id": "488390fe-f296-49eb-bcc6-b3f68fdfec88",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P30",
+                "pointer": "/topics/2/questions/17"
+              },
+              {
+                "id": "A30",
+                "pointer": "/topics/2/questions/17/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/17/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P33",
+                "pointer": "/topics/2/questions/20"
+              },
+              {
+                "id": "A33",
+                "pointer": "/topics/2/questions/20/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/20/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P32",
+                "pointer": "/topics/2/questions/19"
+              },
+              {
+                "id": "A32",
+                "pointer": "/topics/2/questions/19/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/19/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Se admite eliminación ordinaria y definitiva; esta última impide recuperar el contenido eliminado desde los datos gestionados por Vitae. Las intervenciones explícitas preservan integridad mediante sustitución equivalente e indicación de modificación, sin exigir conservar el contenido sustituido. Se recomienda conservar el historial."
+      },
+      {
+        "id": "16ed43a9-2255-4b9c-a31a-74d4d927c3b5",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P31",
+                "pointer": "/topics/2/questions/18"
+              },
+              {
+                "id": "A31",
+                "pointer": "/topics/2/questions/18/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/18/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "La persona selecciona el alcance de eliminación; distinguir apariciones conocidas por vínculos explícitos y potenciales identificadas mediante asistencia, sin garantía de exhaustividad."
+      },
+      {
+        "id": "9d7c3dd0-b1a9-4af3-8791-3c1d703997db",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P32",
+                "pointer": "/topics/2/questions/19"
+              },
+              {
+                "id": "A32",
+                "pointer": "/topics/2/questions/19/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/19/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P11",
+                "pointer": "/topics/2/questions/0"
+              },
+              {
+                "id": "A11c",
+                "pointer": "/topics/2/questions/0/answers/2"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/0/answers/2",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P52",
+                "pointer": "/topics/2/questions/39"
+              },
+              {
+                "id": "A52",
+                "pointer": "/topics/2/questions/39/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/39/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P15",
+                "pointer": "/topics/2/questions/4"
+              },
+              {
+                "id": "A15",
+                "pointer": "/topics/2/questions/4/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/4/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P16",
+                "pointer": "/topics/2/questions/5"
+              },
+              {
+                "id": "A16",
+                "pointer": "/topics/2/questions/5/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/5/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P28",
+                "pointer": "/topics/2/questions/15"
+              },
+              {
+                "id": "A28",
+                "pointer": "/topics/2/questions/15/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/15/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P29",
+                "pointer": "/topics/2/questions/16"
+              },
+              {
+                "id": "A29",
+                "pointer": "/topics/2/questions/16/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/16/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P30",
+                "pointer": "/topics/2/questions/17"
+              },
+              {
+                "id": "A30",
+                "pointer": "/topics/2/questions/17/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/17/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P33",
+                "pointer": "/topics/2/questions/20"
+              },
+              {
+                "id": "A33",
+                "pointer": "/topics/2/questions/20/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/20/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P31",
+                "pointer": "/topics/2/questions/18"
+              },
+              {
+                "id": "A31",
+                "pointer": "/topics/2/questions/18/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/18/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "P32 tiene suficiencia ratificada; las restantes respuestas citadas conservan estado parcial y suficiencia pendiente."
+      }
+    ],
+    "id": "c653a41a-86ed-40d1-a736-bb5e1c4d55d0"
+  },
+  "rootId": "a013059d-7202-44ce-b346-0d79d2e949ff",
+  "schemaVersion": "1.0.0"
+}
