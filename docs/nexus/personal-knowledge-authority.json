@@ -1,0 +1,357 @@
+{
+  "artifact": {
+    "id": "personal-knowledge-authority",
+    "kind": "nexus",
+    "targetId": "fa1688bc-38c5-4306-ba0c-984dba4511c5"
+  },
+  "continuity": "Componer las perspectivas sobre la distribución de autoridad entre persona, Vitae y asistencia.",
+  "questions": [
+    {
+      "answer": {
+        "fragments": [
+          {
+            "id": "7323fd3a-6e27-4cf4-8e65-f42562589ea6",
+            "sources": [
+              {
+                "anchors": [
+                  {
+                    "id": "knowledge",
+                    "pointer": "/topics/2"
+                  },
+                  {
+                    "id": "P53",
+                    "pointer": "/topics/2/questions/40"
+                  },
+                  {
+                    "id": "A53",
+                    "pointer": "/topics/2/questions/40/answers/0"
+                  }
+                ],
+                "contextId": "legacy-c06f1b700b8c1b58",
+                "kind": "semantic-pressure",
+                "locator": "docs/sources/initial-definition.json",
+                "pointer": "/topics/2/questions/40/answers/0",
+                "revision": 21,
+                "schemaVersion": "1.0.0",
+                "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+              },
+              {
+                "anchors": [
+                  {
+                    "id": "knowledge",
+                    "pointer": "/topics/2"
+                  },
+                  {
+                    "id": "P54",
+                    "pointer": "/topics/2/questions/41"
+                  },
+                  {
+                    "id": "A54",
+                    "pointer": "/topics/2/questions/41/answers/0"
+                  }
+                ],
+                "contextId": "legacy-c06f1b700b8c1b58",
+                "kind": "semantic-pressure",
+                "locator": "docs/sources/initial-definition.json",
+                "pointer": "/topics/2/questions/41/answers/0",
+                "revision": 21,
+                "schemaVersion": "1.0.0",
+                "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+              },
+              {
+                "anchors": [
+                  {
+                    "id": "knowledge",
+                    "pointer": "/topics/2"
+                  },
+                  {
+                    "id": "P33",
+                    "pointer": "/topics/2/questions/20"
+                  },
+                  {
+                    "id": "A33",
+                    "pointer": "/topics/2/questions/20/answers/0"
+                  }
+                ],
+                "contextId": "legacy-c06f1b700b8c1b58",
+                "kind": "semantic-pressure",
+                "locator": "docs/sources/initial-definition.json",
+                "pointer": "/topics/2/questions/20/answers/0",
+                "revision": 21,
+                "schemaVersion": "1.0.0",
+                "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+              },
+              {
+                "anchors": [
+                  {
+                    "id": "knowledge",
+                    "pointer": "/topics/2"
+                  },
+                  {
+                    "id": "P51",
+                    "pointer": "/topics/2/questions/38"
+                  },
+                  {
+                    "id": "A51",
+                    "pointer": "/topics/2/questions/38/answers/0"
+                  }
+                ],
+                "contextId": "legacy-c06f1b700b8c1b58",
+                "kind": "semantic-pressure",
+                "locator": "docs/sources/initial-definition.json",
+                "pointer": "/topics/2/questions/38/answers/0",
+                "revision": 21,
+                "schemaVersion": "1.0.0",
+                "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+              }
+            ],
+            "text": "La composición reorganiza respuestas parciales; no ratifica su suficiencia."
+          }
+        ],
+        "id": "4948061b-1795-4ca4-981f-bf4984a8ee26"
+      },
+      "id": "6e249c6d-23c4-4111-b211-d3815ad4d92a",
+      "parent": null,
+      "reason": "Preservar el estado de las fuentes.",
+      "text": "¿Qué límite de suficiencia tiene esta composición?"
+    }
+  ],
+  "references": [
+    {
+      "from": {
+        "artifactId": "personal-knowledge-authority",
+        "kind": "artifact",
+        "nodeId": "personal-knowledge-authority"
+      },
+      "id": "c97f00bd-3bdc-4721-995c-0e8f27986346",
+      "reason": "Vitae facilita la explicación sin sustituir a la persona.",
+      "relation": "fundamenta",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "purpose",
+              "pointer": "/topics/0"
+            },
+            {
+              "id": "P2",
+              "pointer": "/topics/0/questions/1"
+            },
+            {
+              "id": "A2",
+              "pointer": "/topics/0/questions/1/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/0/questions/1/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P53",
+              "pointer": "/topics/2/questions/40"
+            },
+            {
+              "id": "A53",
+              "pointer": "/topics/2/questions/40/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/40/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "vitae-purpose",
+        "kind": "artifact",
+        "nodeId": "vitae-purpose"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "personal-knowledge-authority",
+        "kind": "artifact",
+        "nodeId": "personal-knowledge-authority"
+      },
+      "id": "cd0d37f9-6747-495e-9d13-40b500a7a224",
+      "reason": "Vitae garantiza integridad verificable; la persona evalúa suficiencia semántica.",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P51",
+              "pointer": "/topics/2/questions/38"
+            },
+            {
+              "id": "A51",
+              "pointer": "/topics/2/questions/38/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/38/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "trajectory-consistency",
+        "kind": "artifact",
+        "nodeId": "trajectory-consistency"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "personal-knowledge-authority",
+        "kind": "artifact",
+        "nodeId": "personal-knowledge-authority"
+      },
+      "id": "ebb558bf-9bf5-4f9d-bb03-27266fcd095d",
+      "reason": "La intervención explícita del historial exige integridad, no retención del contenido sustituido.",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P32",
+              "pointer": "/topics/2/questions/19"
+            },
+            {
+              "id": "A32",
+              "pointer": "/topics/2/questions/19/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/19/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P33",
+              "pointer": "/topics/2/questions/20"
+            },
+            {
+              "id": "A33",
+              "pointer": "/topics/2/questions/20/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/20/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "knowledge-conservation",
+        "kind": "artifact",
+        "nodeId": "knowledge-conservation"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "personal-knowledge-authority",
+        "kind": "artifact",
+        "nodeId": "personal-knowledge-authority"
+      },
+      "id": "fa394c50-5ed3-43b1-94de-e12fb7711365",
+      "reason": "La persona conserva autoridad interpretativa y decide qué comparte externamente.",
+      "relation": "delimita",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P53",
+              "pointer": "/topics/2/questions/40"
+            },
+            {
+              "id": "A53",
+              "pointer": "/topics/2/questions/40/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/40/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P54",
+              "pointer": "/topics/2/questions/41"
+            },
+            {
+              "id": "A54",
+              "pointer": "/topics/2/questions/41/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/41/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "assistance-behavior",
+        "kind": "artifact",
+        "nodeId": "assistance-behavior"
+      }
+    }
+  ],
+  "responsibility": {
+    "purpose": "Componer las perspectivas sobre la distribución de autoridad entre persona, Vitae y asistencia.",
+    "target": "autoridad-personal",
+    "typelessReason": "Composición transversal de autoridad, no una política nueva ni un actor individual."
+  },
+  "revision": 1,
+  "schemaVersion": "1.0.0"
+}
