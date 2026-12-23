@@ -1,0 +1,607 @@
+{
+  "artifact": {
+    "id": "assistance-behavior",
+    "kind": "document",
+    "targetId": "a470623f-9613-44bb-b21d-9f9893e30c3f"
+  },
+  "continuity": "Reconstruir el comportamiento de la asistencia y sus límites de responsabilidad.",
+  "questions": [],
+  "references": [],
+  "responsibility": {
+    "definition": {
+      "blob": "ebc009ede40e9b775eeaf1dff6cad3fc5e4e0654",
+      "path": "documents/behavior-document.yml"
+    },
+    "question": {
+      "id": "behavior",
+      "text": "¿Qué debe ocurrir?"
+    },
+    "target": "asistencia",
+    "type": "behavior"
+  },
+  "revision": 1,
+  "rootAnswer": {
+    "fragments": [
+      {
+        "id": "aa1e6f11-86e8-446c-b2eb-f065a2c187e2",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "purpose",
+                "pointer": "/topics/0"
+              },
+              {
+                "id": "P2",
+                "pointer": "/topics/0/questions/1"
+              },
+              {
+                "id": "A2",
+                "pointer": "/topics/0/questions/1/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/0/questions/1/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Vitae facilita que la persona explique su conocimiento, distinguiendo capacidades deterministas de asistencia no determinista."
+      },
+      {
+        "id": "3f12c460-481f-45eb-a917-7efd5d8affe1",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P3",
+                "pointer": "/topics/1/questions/0"
+              },
+              {
+                "id": "A3",
+                "pointer": "/topics/1/questions/0/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/0/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P5",
+                "pointer": "/topics/1/questions/2"
+              },
+              {
+                "id": "A5",
+                "pointer": "/topics/1/questions/2/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/2/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Ofrecer trabajo autónomo sin IA, intercambio manual con IA externa, integración mediante API y modelos locales. La definición inicial prioriza trabajo autónomo e intercambio manual; el contexto manual se prepara mediante plantilla determinista, intención seleccionada y texto abierto."
+      },
+      {
+        "id": "2a767bb9-9f55-4fcc-955a-7a338ca50cb6",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P5",
+                "pointer": "/topics/1/questions/2"
+              },
+              {
+                "id": "A5",
+                "pointer": "/topics/1/questions/2/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/2/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P6",
+                "pointer": "/topics/1/questions/3"
+              },
+              {
+                "id": "A6",
+                "pointer": "/topics/1/questions/3/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/3/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Sin IA se ofrece un input; en intercambio manual, contexto e input; en API y modelo local, autorización de solicitud e input para dejar la respuesta. La preferencia predeterminada puede particularizarse por interacción."
+      },
+      {
+        "id": "141420db-2f17-4dc6-a32c-4c280d1f72ed",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P7",
+                "pointer": "/topics/1/questions/4"
+              },
+              {
+                "id": "A7",
+                "pointer": "/topics/1/questions/4/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/4/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "La asistencia puede operar sobre información particular, unidad de conocimiento y conjunto transversal."
+      },
+      {
+        "id": "96a29331-e9a9-434e-b3e5-7d2e71d07977",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P4",
+                "pointer": "/topics/1/questions/1"
+              },
+              {
+                "id": "A4",
+                "pointer": "/topics/1/questions/1/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/1/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P8",
+                "pointer": "/topics/1/questions/5"
+              },
+              {
+                "id": "A8",
+                "pointer": "/topics/1/questions/5/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/5/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P10",
+                "pointer": "/topics/1/questions/7"
+              },
+              {
+                "id": "A10",
+                "pointer": "/topics/1/questions/7/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/7/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Facilitar la reincorporación de conocimiento a la trayectoria mediante propuestas estructuradas con revisión humana, incluidas propuestas originadas externamente. Una Skill puede orientar a las IAs en el formato de Vitae."
+      },
+      {
+        "id": "b4d1467e-780e-4346-8c06-640e62773ebd",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P9",
+                "pointer": "/topics/1/questions/6"
+              },
+              {
+                "id": "A9p",
+                "pointer": "/topics/1/questions/6/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/6/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P53",
+                "pointer": "/topics/2/questions/40"
+              },
+              {
+                "id": "A53",
+                "pointer": "/topics/2/questions/40/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/40/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "La interoperabilidad comprende semántica, formatos y conducta respetuosa de la autoridad humana. La validación estructural no garantiza veracidad; la persona responde por veracidad e interpretación y Vitae facilita verificar interpretaciones no deterministas."
+      },
+      {
+        "id": "ce23cab7-63e2-48a8-9e1b-409b9fdb7840",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P54",
+                "pointer": "/topics/2/questions/41"
+              },
+              {
+                "id": "A54",
+                "pointer": "/topics/2/questions/41/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/41/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "La persona decide qué información entrega a sistemas externos. La preparación local mediante un modelo pequeño es una hipótesis experimental, no una garantía de privacidad."
+      },
+      {
+        "id": "6eed295a-3c28-4cef-a830-4302ed13139c",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "purpose",
+                "pointer": "/topics/0"
+              },
+              {
+                "id": "P2",
+                "pointer": "/topics/0/questions/1"
+              },
+              {
+                "id": "A2",
+                "pointer": "/topics/0/questions/1/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/0/questions/1/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P3",
+                "pointer": "/topics/1/questions/0"
+              },
+              {
+                "id": "A3",
+                "pointer": "/topics/1/questions/0/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/0/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P4",
+                "pointer": "/topics/1/questions/1"
+              },
+              {
+                "id": "A4",
+                "pointer": "/topics/1/questions/1/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/1/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P5",
+                "pointer": "/topics/1/questions/2"
+              },
+              {
+                "id": "A5",
+                "pointer": "/topics/1/questions/2/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/2/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P9",
+                "pointer": "/topics/1/questions/6"
+              },
+              {
+                "id": "A9p",
+                "pointer": "/topics/1/questions/6/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/6/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P6",
+                "pointer": "/topics/1/questions/3"
+              },
+              {
+                "id": "A6",
+                "pointer": "/topics/1/questions/3/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/3/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P7",
+                "pointer": "/topics/1/questions/4"
+              },
+              {
+                "id": "A7",
+                "pointer": "/topics/1/questions/4/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/4/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P8",
+                "pointer": "/topics/1/questions/5"
+              },
+              {
+                "id": "A8",
+                "pointer": "/topics/1/questions/5/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/5/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "assistance",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "P10",
+                "pointer": "/topics/1/questions/7"
+              },
+              {
+                "id": "A10",
+                "pointer": "/topics/1/questions/7/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/1/questions/7/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P53",
+                "pointer": "/topics/2/questions/40"
+              },
+              {
+                "id": "A53",
+                "pointer": "/topics/2/questions/40/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/40/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P54",
+                "pointer": "/topics/2/questions/41"
+              },
+              {
+                "id": "A54",
+                "pointer": "/topics/2/questions/41/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/41/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "P2, P3, P4, P5 y P9 tienen suficiencia ratificada; P6, P7, P8, P10, P53 y P54 permanecen parciales."
+      }
+    ],
+    "id": "b615c908-bf27-43ce-b650-b5dd8f04bdf6"
+  },
+  "rootId": "ef357273-e969-4760-b1f1-fe5d1083222a",
+  "schemaVersion": "1.0.0"
+}
