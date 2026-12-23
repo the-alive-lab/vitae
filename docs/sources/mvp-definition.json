@@ -2,8 +2,8 @@
   "schemaVersion": "1.0.0",
   "id": "ctx-12ae0066b8b64847aff0179f99c62e25",
   "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
-  "revision": 1,
-  "previousRevision": 0,
+  "revision": 5,
+  "previousRevision": 4,
   "activity": {
     "id": "activity-b37a7613e73c40ef87c12703c61f2806",
     "phase": "exploring"
@@ -35,7 +35,37 @@
         "citations": [],
         "history": []
       },
-      "questions": [],
+      "questions": [
+        {
+          "id": "T1-Q1",
+          "text": "¿Qué situaciones de presentación laboral debe resolver Vitae?",
+          "answers": [
+            {
+              "id": "T1-Q1-A1",
+              "text": "Crear una primera presentación, mantenerla y adaptarla a perfiles u oportunidades diferentes, incluyendo otros idiomas.",
+              "author": "Limen",
+              "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+              "state": "Partial",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T1-Q1-A1"
+        }
+      ],
       "subtopics": []
     },
     {
@@ -47,7 +77,124 @@
         "citations": [],
         "history": []
       },
-      "questions": [],
+      "questions": [
+        {
+          "id": "T2-Q1",
+          "text": "¿Cómo incorporar y mantener conocimiento profesional?",
+          "answers": [
+            {
+              "id": "T2-Q1-A1",
+              "text": "Ofrecer captura guiada y edición libre de datos de contacto, experiencia, formación, habilidades, idiomas y secciones adicionales, conservando conocimiento reutilizable en la trayectoria.",
+              "author": "Limen",
+              "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+              "state": "Partial",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T2-Q1-A1"
+        },
+        {
+          "id": "T2-Q2",
+          "text": "¿Qué formas de incorporación de conocimiento profesional existente debe admitir la realización inicial?",
+          "answers": [
+            {
+              "id": "T2-Q2-A1",
+              "text": "Incorporación manual, estructurada y asistida desde currículums existentes y textos libres mediante propuestas revisables.",
+              "author": "Hernán",
+              "provenance": "conversation: T2-Q2 C",
+              "state": "Partial",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aceptación explícita de C sin confirmar suficiencia",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T2-Q2: C — Estoy deacuerdo con esto"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T2-Q2-A1"
+        },
+        {
+          "id": "T2-Q3",
+          "text": "¿Cómo incorporar conocimiento nuevo descubierto al editar un currículum?",
+          "answers": [
+            {
+              "id": "T2-Q3-A1",
+              "text": "Incorporarlo a la ascendencia pertinente o derivar desde un ancestro suficiente; distinguir hechos nuevos de reformulaciones.",
+              "author": "Limen",
+              "provenance": "docs/sources/initial-definition.json: P43,P44; propuesta de alcance MVP",
+              "state": "Partial",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T2-Q3-A1"
+        },
+        {
+          "id": "T2-Q4",
+          "text": "¿Cómo mantener coherencia entre presentaciones derivadas?",
+          "answers": [
+            {
+              "id": "T2-Q4-A1",
+              "text": "Detectar impactos en ambas direcciones y proponer reconciliación revisable, sin imponer toda novedad a todas las ramas.",
+              "author": "Limen",
+              "provenance": "docs/sources/initial-definition.json: P48,P50; propuesta de alcance MVP",
+              "state": "Partial",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T2-Q4-A1"
+        }
+      ],
       "subtopics": []
     },
     {
@@ -59,7 +206,66 @@
         "citations": [],
         "history": []
       },
-      "questions": [],
+      "questions": [
+        {
+          "id": "T3-Q1",
+          "text": "¿Cómo adaptar una presentación existente?",
+          "answers": [
+            {
+              "id": "T3-Q1-A1",
+              "text": "Derivar una trayectoria orientada por una intención laboral, seleccionar, omitir, reorganizar y reformular conocimiento sin reingresarlo ni alterar inadvertidamente la fuente.",
+              "author": "Limen",
+              "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+              "state": "Partial",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T3-Q1-A1"
+        },
+        {
+          "id": "T3-Q2",
+          "text": "¿Cómo expresar la intención laboral?",
+          "answers": [
+            {
+              "id": "T3-Q2-A1",
+              "text": "Permitir texto libre y estructura opcional, incluyendo perfil, oportunidad u objetivo; reutilizar una intención previa o derivar otra.",
+              "author": "Limen",
+              "provenance": "docs/sources/initial-definition.json: P36,P37,P39; propuesta de alcance MVP",
+              "state": "Partial",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T3-Q2-A1"
+        }
+      ],
       "subtopics": []
     },
     {
@@ -71,7 +277,66 @@
         "citations": [],
         "history": []
       },
-      "questions": [],
+      "questions": [
+        {
+          "id": "T4-Q1",
+          "text": "¿Qué representación curricular debe ofrecerse?",
+          "answers": [
+            {
+              "id": "T4-Q1-A1",
+              "text": "Permitir elegir y cambiar plantillas, ordenar secciones y ajustar presentación visual sin perder contenido; ofrecer previsualización y exportación PDF y texto.",
+              "author": "Limen",
+              "provenance": "Propuesta: zety-templates; orientación confirmada de Vitae. No implica aprobación.",
+              "state": "Partial",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T4-Q1-A1"
+        },
+        {
+          "id": "T4-Q2",
+          "text": "¿Qué relación existe entre contenido y apariencia?",
+          "answers": [
+            {
+              "id": "T4-Q2-A1",
+              "text": "Permitir cambiar representación visual sin alterar el conocimiento; materializar copias independientes de la trayectoria.",
+              "author": "Limen",
+              "provenance": "docs/sources/initial-definition.json: P41,P42; propuesta de alcance MVP",
+              "state": "Partial",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T4-Q2-A1"
+        }
+      ],
       "subtopics": []
     },
     {
@@ -83,7 +348,66 @@
         "citations": [],
         "history": []
       },
-      "questions": [],
+      "questions": [
+        {
+          "id": "T5-Q1",
+          "text": "¿Qué asistencia reduce el esfuerzo de redacción?",
+          "answers": [
+            {
+              "id": "T5-Q1-A1",
+              "text": "Ofrecer sugerencias editables, resumen, traducción y revisión de contenido, sin inventar hechos ni sustituir la aprobación personal.",
+              "author": "Limen",
+              "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+              "state": "Partial",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T5-Q1-A1"
+        },
+        {
+          "id": "T5-Q2",
+          "text": "¿Qué control conserva la persona sobre la asistencia?",
+          "answers": [
+            {
+              "id": "T5-Q2-A1",
+              "text": "Permitir edición manual sin IA, revisar propuestas antes de incorporarlas y decidir qué información comparte externamente.",
+              "author": "Limen",
+              "provenance": "docs/sources/initial-definition.json: P4,P8,P51,P54; propuesta de alcance MVP",
+              "state": "Partial",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T5-Q2-A1"
+        }
+      ],
       "subtopics": []
     },
     {
@@ -95,7 +419,66 @@
         "citations": [],
         "history": []
       },
-      "questions": [],
+      "questions": [
+        {
+          "id": "T6-Q1",
+          "text": "¿Qué distingue una realización suficiente?",
+          "answers": [
+            {
+              "id": "T6-Q1-A1",
+              "text": "Completar el recorrido desde conocimiento aportado hasta currículum utilizable, reutilizarlo para otra intención y mantener acceso gratuito; evaluar esfuerzo real y no cantidad de plantillas.",
+              "author": "Limen",
+              "provenance": "Propuesta: zety-prices; orientación confirmada de Vitae. No implica aprobación.",
+              "state": "Partial",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T6-Q1-A1"
+        },
+        {
+          "id": "T6-Q2",
+          "text": "¿Qué debe conservarse para futuras intenciones?",
+          "answers": [
+            {
+              "id": "T6-Q2-A1",
+              "text": "Conservar conocimiento, intenciones y relaciones de derivación de forma recuperable, sin reducirlos al formato curricular ni exigir futuras funcionalidades.",
+              "author": "Limen",
+              "provenance": "docs/sources/initial-definition.json: P32,P41,P43; propuesta de alcance MVP",
+              "state": "Partial",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T6-Q2-A1"
+        }
+      ],
       "subtopics": []
     }
   ],
@@ -206,7 +589,767 @@
         "reason": "Temas iniciales de la orientacion ratificada"
       },
       "before": {}
+    },
+    {
+      "id": "event-2d4e720508664ae5ba896bfa46633de9",
+      "revision": 2,
+      "type": "add-source",
+      "targetIds": [
+        "zety-editor",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-985def4eac0d4f9d86d1d15edc45b141",
+      "revision": 2,
+      "type": "add-source",
+      "targetIds": [
+        "zety-templates",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-413539f549b641caa2c0f1e0586c1149",
+      "revision": 2,
+      "type": "add-source",
+      "targetIds": [
+        "zety-prices",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-50f202ec46974883bc144e762f7ba5f9",
+      "revision": 2,
+      "type": "add-question",
+      "targetIds": [
+        "T1-Q1",
+        "T1"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-0716ebdf18874744ad726932750f2427",
+      "revision": 2,
+      "type": "add-answer",
+      "targetIds": [
+        "T1-Q1-A1",
+        "T1-Q1"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-7fc2c6cfc3ec4f17b174c0379c9e9ec6",
+      "revision": 2,
+      "type": "add-question",
+      "targetIds": [
+        "T2-Q1",
+        "T2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-c45ff4be521b4e2faa5d60e4a06851e7",
+      "revision": 2,
+      "type": "add-answer",
+      "targetIds": [
+        "T2-Q1-A1",
+        "T2-Q1"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-0dac65005e4e4499bb69313e646abfb0",
+      "revision": 2,
+      "type": "add-question",
+      "targetIds": [
+        "T3-Q1",
+        "T3"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-b6e0e01173e64c3ebb4059ae83df5b2e",
+      "revision": 2,
+      "type": "add-answer",
+      "targetIds": [
+        "T3-Q1-A1",
+        "T3-Q1"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-b685adeceb6f4a349795579615fd62c3",
+      "revision": 2,
+      "type": "add-question",
+      "targetIds": [
+        "T4-Q1",
+        "T4"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-f32b3dee6180423999c5906e4ffd984e",
+      "revision": 2,
+      "type": "add-answer",
+      "targetIds": [
+        "T4-Q1-A1",
+        "T4-Q1"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-960110e23bfe41edaacc8d51c5981124",
+      "revision": 2,
+      "type": "add-question",
+      "targetIds": [
+        "T5-Q1",
+        "T5"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-ee2a24506134465994328eaba081cc84",
+      "revision": 2,
+      "type": "add-answer",
+      "targetIds": [
+        "T5-Q1-A1",
+        "T5-Q1"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-798fa5dd748c4ee0b83b057b73e91560",
+      "revision": 2,
+      "type": "add-question",
+      "targetIds": [
+        "T6-Q1",
+        "T6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-a59fdc213f3a44a88f0baf7b85e05004",
+      "revision": 2,
+      "type": "add-answer",
+      "targetIds": [
+        "T6-Q1-A1",
+        "T6-Q1"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-dffb1fdce0e6439a895cb1fcf2614c8e",
+      "revision": 3,
+      "type": "transition-answer",
+      "targetIds": [
+        "T1-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+        }
+      },
+      "before": {
+        "id": "T1-Q1-A1",
+        "text": "Crear una primera presentación, mantenerla y adaptarla a perfiles u oportunidades diferentes, incluyendo otros idiomas.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-ce23918900dd441893f9c52bc924ac69",
+      "revision": 3,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+        }
+      },
+      "before": {
+        "id": "T2-Q1-A1",
+        "text": "Ofrecer captura guiada y edición libre de datos de contacto, experiencia, formación, habilidades, idiomas y secciones adicionales, conservando conocimiento reutilizable en la trayectoria.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-2c514bb1b7354beaa13d7c162bee1efd",
+      "revision": 3,
+      "type": "transition-answer",
+      "targetIds": [
+        "T3-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+        }
+      },
+      "before": {
+        "id": "T3-Q1-A1",
+        "text": "Derivar una trayectoria orientada por una intención laboral, seleccionar, omitir, reorganizar y reformular conocimiento sin reingresarlo ni alterar inadvertidamente la fuente.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-5da23f2d747948d793e61a582fd0d6c2",
+      "revision": 3,
+      "type": "transition-answer",
+      "targetIds": [
+        "T4-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+        }
+      },
+      "before": {
+        "id": "T4-Q1-A1",
+        "text": "Permitir elegir y cambiar plantillas, ordenar secciones y ajustar presentación visual sin perder contenido; ofrecer previsualización y exportación PDF y texto.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-templates; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-fb3fb6d281a44ad096e7b722bcf71aec",
+      "revision": 3,
+      "type": "transition-answer",
+      "targetIds": [
+        "T5-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+        }
+      },
+      "before": {
+        "id": "T5-Q1-A1",
+        "text": "Ofrecer sugerencias editables, resumen, traducción y revisión de contenido, sin inventar hechos ni sustituir la aprobación personal.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-f42b24ebb7244386b354bf5647570965",
+      "revision": 3,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+        }
+      },
+      "before": {
+        "id": "T6-Q1-A1",
+        "text": "Completar el recorrido desde conocimiento aportado hasta currículum utilizable, reutilizarlo para otra intención y mantener acceso gratuito; evaluar esfuerzo real y no cantidad de plantillas.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-prices; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-a1fea20151cb47c793d73805f5f6c0b2",
+      "revision": 3,
+      "type": "add-question",
+      "targetIds": [
+        "T2-Q2",
+        "T2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reducir esfuerzo de incorporación inicial."
+      },
+      "before": {}
+    },
+    {
+      "id": "event-38815d318e5241b5b489f5d26f781327",
+      "revision": 4,
+      "type": "add-answer",
+      "targetIds": [
+        "T2-Q2-A1",
+        "T2-Q2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-d8670d8909ec4252b097b84674e12a82",
+      "revision": 4,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Aceptación explícita de C sin confirmar suficiencia",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T2-Q2: C — Estoy deacuerdo con esto"
+        }
+      },
+      "before": {
+        "id": "T2-Q2-A1",
+        "text": "Incorporación manual, estructurada y asistida desde currículums existentes y textos libres mediante propuestas revisables.",
+        "author": "Hernán",
+        "provenance": "conversation: T2-Q2 C",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-da5040d0cc0e4c75b1fc122eefed29e3",
+      "revision": 4,
+      "type": "add-question",
+      "targetIds": [
+        "T2-Q3",
+        "T2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-5e9bfca7c2584d138234e7f4f961ec36",
+      "revision": 4,
+      "type": "add-answer",
+      "targetIds": [
+        "T2-Q3-A1",
+        "T2-Q3"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-cafe6c59ad0848c3aa0cd82d24ef31b9",
+      "revision": 4,
+      "type": "add-question",
+      "targetIds": [
+        "T2-Q4",
+        "T2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-e4a5d9b62f434c0a9eb801d16319c22c",
+      "revision": 4,
+      "type": "add-answer",
+      "targetIds": [
+        "T2-Q4-A1",
+        "T2-Q4"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-b814953c8f9d46c6b157e5d4e10bd87c",
+      "revision": 4,
+      "type": "add-question",
+      "targetIds": [
+        "T3-Q2",
+        "T3"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-5ed5536305e5489ba6b5d8ef5c0a53ce",
+      "revision": 4,
+      "type": "add-answer",
+      "targetIds": [
+        "T3-Q2-A1",
+        "T3-Q2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-91787160044c4dddbf2219265707c23d",
+      "revision": 4,
+      "type": "add-question",
+      "targetIds": [
+        "T4-Q2",
+        "T4"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-34ca75b75da648e69c75dd7f5354b813",
+      "revision": 4,
+      "type": "add-answer",
+      "targetIds": [
+        "T4-Q2-A1",
+        "T4-Q2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-ccac73b59af24e8299195da1a2573003",
+      "revision": 4,
+      "type": "add-question",
+      "targetIds": [
+        "T5-Q2",
+        "T5"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-8a8af5bc57354737b2bfb03bb100c5cc",
+      "revision": 4,
+      "type": "add-answer",
+      "targetIds": [
+        "T5-Q2-A1",
+        "T5-Q2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-6675a115ffdc4ec8b9031fd032300551",
+      "revision": 4,
+      "type": "add-question",
+      "targetIds": [
+        "T6-Q2",
+        "T6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-3f2f3828a9b242cca714b0542887a919",
+      "revision": 4,
+      "type": "add-answer",
+      "targetIds": [
+        "T6-Q2-A1",
+        "T6-Q2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-23ee4d6ec7de4393865b830051e40324",
+      "revision": 5,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q3-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+        }
+      },
+      "before": {
+        "id": "T2-Q3-A1",
+        "text": "Incorporarlo a la ascendencia pertinente o derivar desde un ancestro suficiente; distinguir hechos nuevos de reformulaciones.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P43,P44; propuesta de alcance MVP",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-4f340cfdde9546fc9331783b555bece5",
+      "revision": 5,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q4-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+        }
+      },
+      "before": {
+        "id": "T2-Q4-A1",
+        "text": "Detectar impactos en ambas direcciones y proponer reconciliación revisable, sin imponer toda novedad a todas las ramas.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P48,P50; propuesta de alcance MVP",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-e94c9c7c94584040b10b017a250c5c2d",
+      "revision": 5,
+      "type": "transition-answer",
+      "targetIds": [
+        "T3-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+        }
+      },
+      "before": {
+        "id": "T3-Q2-A1",
+        "text": "Permitir texto libre y estructura opcional, incluyendo perfil, oportunidad u objetivo; reutilizar una intención previa o derivar otra.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P36,P37,P39; propuesta de alcance MVP",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-d5ddc07246d04627b93f252eb8190577",
+      "revision": 5,
+      "type": "transition-answer",
+      "targetIds": [
+        "T4-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+        }
+      },
+      "before": {
+        "id": "T4-Q2-A1",
+        "text": "Permitir cambiar representación visual sin alterar el conocimiento; materializar copias independientes de la trayectoria.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P41,P42; propuesta de alcance MVP",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-a146cccf83dd450dadf76073a867d749",
+      "revision": 5,
+      "type": "transition-answer",
+      "targetIds": [
+        "T5-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+        }
+      },
+      "before": {
+        "id": "T5-Q2-A1",
+        "text": "Permitir edición manual sin IA, revisar propuestas antes de incorporarlas y decidir qué información comparte externamente.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P4,P8,P51,P54; propuesta de alcance MVP",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-7c3614d1beb547c79e29bed648855761",
+      "revision": 5,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+        }
+      },
+      "before": {
+        "id": "T6-Q2-A1",
+        "text": "Conservar conocimiento, intenciones y relaciones de derivación de forma recuperable, sin reducirlos al formato curricular ni exigir futuras funcionalidades.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P32,P41,P43; propuesta de alcance MVP",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "id": "zety-editor",
+      "uri": "https://zety.es/curriculum-online",
+      "role": "Referencia externa de funcionalidades anunciadas, consultada el 2026-12-23"
+    },
+    {
+      "id": "zety-templates",
+      "uri": "https://zety.es/plantilla-curriculum",
+      "role": "Referencia externa de funcionalidades anunciadas, consultada el 2026-12-23"
+    },
+    {
+      "id": "zety-prices",
+      "uri": "https://zety.es/precios",
+      "role": "Referencia externa de funcionalidades anunciadas, consultada el 2026-12-23"
+    }
+  ]
 }
