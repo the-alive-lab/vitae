@@ -1,5 +1,10 @@
 {
   "artifacts": {
+    "vitae-domain-vocabulary": {
+      "kind": "document",
+      "perspective": "domain-vocabulary",
+      "target": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+    },
     "vitae-purpose": {
       "kind": "document",
       "perspective": "objective",
