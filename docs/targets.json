@@ -1,0 +1,22 @@
+{
+  "artifacts": {
+    "vitae-purpose": {
+      "kind": "document",
+      "perspective": "objective",
+      "target": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+    }
+  },
+  "ids": {
+    "vitae": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+  },
+  "names": {
+    "vitae": {
+      "aliases": [],
+      "name": "Vitae"
+    }
+  },
+  "schemaVersion": 2,
+  "targets": [
+    "vitae"
+  ]
+}
