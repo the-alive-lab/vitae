@@ -1,5 +1,10 @@
 {
   "artifacts": {
+    "projection-behavior": {
+      "kind": "document",
+      "perspective": "behavior",
+      "target": "4c1da643-c0ea-4a1c-980c-4accb24ee56e"
+    },
     "trajectory-structure": {
       "kind": "document",
       "perspective": "structure",
@@ -17,10 +22,15 @@
     }
   },
   "ids": {
+    "proyeccion": "4c1da643-c0ea-4a1c-980c-4accb24ee56e",
     "trayectoria": "e5b000ee-2456-419a-8ba2-775c1b17fde4",
     "vitae": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
   },
   "names": {
+    "proyeccion": {
+      "aliases": [],
+      "name": "Proyección"
+    },
     "trayectoria": {
       "aliases": [],
       "name": "Trayectoria"
@@ -32,6 +42,7 @@
   },
   "schemaVersion": 2,
   "targets": [
+    "proyeccion",
     "trayectoria",
     "vitae"
   ]
