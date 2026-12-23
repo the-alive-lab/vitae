@@ -1,0 +1,371 @@
+{
+  "artifact": {
+    "id": "trajectory-consistency",
+    "kind": "document",
+    "targetId": "e5b000ee-2456-419a-8ba2-775c1b17fde4"
+  },
+  "continuity": "Reconstruir las garantias de integridad y reconciliacion de trayectorias.",
+  "questions": [],
+  "references": [],
+  "responsibility": {
+    "definition": {
+      "blob": "364eca773a91b9291178dc93bb415e4337ebd238",
+      "path": "documents/consistency-document.yml"
+    },
+    "question": {
+      "id": "consistency",
+      "text": "¿Qué debe mantenerse coherente?"
+    },
+    "target": "trayectoria",
+    "type": "consistency"
+  },
+  "revision": 1,
+  "rootAnswer": {
+    "fragments": [
+      {
+        "id": "d603433d-129e-4bf9-a09f-995ce947f173",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P47",
+                "pointer": "/topics/2/questions/34"
+              },
+              {
+                "id": "A47",
+                "pointer": "/topics/2/questions/34/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/34/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P48",
+                "pointer": "/topics/2/questions/35"
+              },
+              {
+                "id": "A48",
+                "pointer": "/topics/2/questions/35/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/35/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Ante cambios ascendentes se evalúa y reorganiza recursivamente hasta la trayectoria personal, bajo confirmación. La coherencia se evalúa en ambas direcciones sin imponer la incorporación de todo conocimiento nuevo a las hijas."
+      },
+      {
+        "id": "c4131152-ccc4-4e61-ba12-cf98d1f6d307",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P48",
+                "pointer": "/topics/2/questions/35"
+              },
+              {
+                "id": "A48",
+                "pointer": "/topics/2/questions/35/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/35/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Las propuestas de reconciliación requieren confirmación; las deterministas se preseleccionan y las no deterministas parten excluidas."
+      },
+      {
+        "id": "a2b145e1-9322-4dbe-b9d8-69bd25b98641",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P49",
+                "pointer": "/topics/2/questions/36"
+              },
+              {
+                "id": "A49",
+                "pointer": "/topics/2/questions/36/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/36/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Se distingue el estado consolidado de las modificaciones en preparación. La edición puede ser temporalmente inconsistente, pero la persistencia consolidada requiere confirmación y verificación previa de integridad."
+      },
+      {
+        "id": "39ca70d0-cd8e-4943-9a56-ee9d56eb4bb1",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P50",
+                "pointer": "/topics/2/questions/37"
+              },
+              {
+                "id": "A50",
+                "pointer": "/topics/2/questions/37/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/37/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Las modificaciones semánticamente dependientes se consolidan conjuntamente; los conjuntos independientes pueden confirmarse por separado."
+      },
+      {
+        "id": "a2fb576d-f178-4aaf-ba82-c74109e43c02",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P51",
+                "pointer": "/topics/2/questions/38"
+              },
+              {
+                "id": "A51",
+                "pointer": "/topics/2/questions/38/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/38/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Vitae garantiza la integridad verificable determinísticamente, incluida la estructura y el historial. Facilita la evaluación de suficiencia semántica y adecuación a la intención, cuya autoridad conserva la persona, sin exigir IA."
+      },
+      {
+        "id": "7b44743e-4921-48cd-ace9-9935b950d01c",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P34",
+                "pointer": "/topics/2/questions/21"
+              },
+              {
+                "id": "A34",
+                "pointer": "/topics/2/questions/21/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/21/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Ante datos inválidos, Vitae facilita diagnóstico y corrección determinista o asistida bajo confirmación."
+      },
+      {
+        "id": "f006afc1-19d4-48ed-a5b9-324cd951f7fe",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P34",
+                "pointer": "/topics/2/questions/21"
+              },
+              {
+                "id": "A34",
+                "pointer": "/topics/2/questions/21/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/21/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P47",
+                "pointer": "/topics/2/questions/34"
+              },
+              {
+                "id": "A47",
+                "pointer": "/topics/2/questions/34/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/34/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P48",
+                "pointer": "/topics/2/questions/35"
+              },
+              {
+                "id": "A48",
+                "pointer": "/topics/2/questions/35/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/35/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P49",
+                "pointer": "/topics/2/questions/36"
+              },
+              {
+                "id": "A49",
+                "pointer": "/topics/2/questions/36/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/36/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P50",
+                "pointer": "/topics/2/questions/37"
+              },
+              {
+                "id": "A50",
+                "pointer": "/topics/2/questions/37/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/37/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P51",
+                "pointer": "/topics/2/questions/38"
+              },
+              {
+                "id": "A51",
+                "pointer": "/topics/2/questions/38/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/38/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Las respuestas de origen tienen estado parcial: su contenido fue aceptado, pero su suficiencia permanece pendiente."
+      }
+    ],
+    "id": "adf4dbe2-ed1e-4a3a-99ef-681e9b7dbf2a"
+  },
+  "rootId": "254ef5f8-1bff-4e7c-ae25-b554615edb8f",
+  "schemaVersion": "1.0.0"
+}

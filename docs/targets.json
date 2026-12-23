@@ -10,6 +10,11 @@
       "perspective": "behavior",
       "target": "8e95913a-27c0-41c8-9b70-063a685f3e35"
     },
+    "trajectory-consistency": {
+      "kind": "document",
+      "perspective": "consistency",
+      "target": "e5b000ee-2456-419a-8ba2-775c1b17fde4"
+    },
     "trajectory-structure": {
       "kind": "document",
       "perspective": "structure",
