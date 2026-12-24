@@ -1,0 +1,480 @@
+{
+  "artifact": {
+    "id": "representation-behavior",
+    "kind": "document",
+    "targetId": "8e95913a-27c0-41c8-9b70-063a685f3e35"
+  },
+  "continuity": "Reconstruir la representación y materialización de trayectorias, distinguiendo el caso curricular.",
+  "questions": [],
+  "references": [],
+  "responsibility": {
+    "definition": {
+      "blob": "ebc009ede40e9b775eeaf1dff6cad3fc5e4e0654",
+      "path": "documents/behavior-document.yml"
+    },
+    "question": {
+      "id": "behavior",
+      "text": "¿Qué debe ocurrir?"
+    },
+    "target": "representacion",
+    "type": "behavior"
+  },
+  "revision": 1,
+  "rootAnswer": {
+    "fragments": [
+      {
+        "id": "a350fa77-79ec-4362-9951-13c8161ccc4a",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P41",
+                "pointer": "/topics/2/questions/28"
+              },
+              {
+                "id": "A41",
+                "pointer": "/topics/2/questions/28/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/28/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Cada trayectoria admite representación y materialización. El currículum es un caso particular de esta capacidad, no su límite."
+      },
+      {
+        "id": "d56d3534-0946-48e8-91b9-39eee97ca98e",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P23",
+                "pointer": "/topics/2/questions/10"
+              },
+              {
+                "id": "A23",
+                "pointer": "/topics/2/questions/10/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/10/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P24",
+                "pointer": "/topics/2/questions/11"
+              },
+              {
+                "id": "A24",
+                "pointer": "/topics/2/questions/11/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/11/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "En el caso curricular, una representación puede seleccionar, resumir o priorizar conocimiento conservando su orientación. Se admiten representaciones independientes del formato, materializables en formatos compatibles, y representaciones especializadas cuando las capacidades del medio lo justifican."
+      },
+      {
+        "id": "c4e01edc-7107-4de5-a6d2-5caa4d32db85",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P12",
+                "pointer": "/topics/2/questions/1"
+              },
+              {
+                "id": "A12a",
+                "pointer": "/topics/2/questions/1/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/1/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "En el caso curricular, las copias independientes constituyen la base funcional; la vinculación se incorpora mediante mecanismos especializados, sin presuponer una vinculación universal. Los cambios que requieren reinterpretación necesitan intervención humana o asistencia según el modo elegido."
+      },
+      {
+        "id": "9b6ee114-6a48-444b-9d41-28bc79784b09",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P19",
+                "pointer": "/topics/2/questions/7"
+              },
+              {
+                "id": "A19",
+                "pointer": "/topics/2/questions/7/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/7/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P21",
+                "pointer": "/topics/2/questions/8"
+              },
+              {
+                "id": "A21",
+                "pointer": "/topics/2/questions/8/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/8/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P22",
+                "pointer": "/topics/2/questions/9"
+              },
+              {
+                "id": "A22",
+                "pointer": "/topics/2/questions/9/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/9/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Los idiomas de interacción, conocimiento y representación son independientes. Las expresiones curriculares en distintos idiomas representan la misma información base; no se exige por ahora una capacidad multilingüe específica de la trayectoria."
+      },
+      {
+        "id": "ac28577f-dd62-491d-b387-4e64e19b3688",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P25",
+                "pointer": "/topics/2/questions/12"
+              },
+              {
+                "id": "A25",
+                "pointer": "/topics/2/questions/12/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/12/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P51",
+                "pointer": "/topics/2/questions/38"
+              },
+              {
+                "id": "A51",
+                "pointer": "/topics/2/questions/38/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/38/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Las actualizaciones de representaciones curriculares requieren confirmación individual: las deterministas se preseleccionan y las no deterministas parten excluidas. La persona conserva autoridad sobre la adecuación semántica."
+      },
+      {
+        "id": "ad59cbc4-7387-4b61-a192-b703bd28a9c7",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P12",
+                "pointer": "/topics/2/questions/1"
+              },
+              {
+                "id": "A12a",
+                "pointer": "/topics/2/questions/1/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/1/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P19",
+                "pointer": "/topics/2/questions/7"
+              },
+              {
+                "id": "A19",
+                "pointer": "/topics/2/questions/7/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/7/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P21",
+                "pointer": "/topics/2/questions/8"
+              },
+              {
+                "id": "A21",
+                "pointer": "/topics/2/questions/8/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/8/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P22",
+                "pointer": "/topics/2/questions/9"
+              },
+              {
+                "id": "A22",
+                "pointer": "/topics/2/questions/9/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/9/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P23",
+                "pointer": "/topics/2/questions/10"
+              },
+              {
+                "id": "A23",
+                "pointer": "/topics/2/questions/10/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/10/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P24",
+                "pointer": "/topics/2/questions/11"
+              },
+              {
+                "id": "A24",
+                "pointer": "/topics/2/questions/11/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/11/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P25",
+                "pointer": "/topics/2/questions/12"
+              },
+              {
+                "id": "A25",
+                "pointer": "/topics/2/questions/12/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/12/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P41",
+                "pointer": "/topics/2/questions/28"
+              },
+              {
+                "id": "A41",
+                "pointer": "/topics/2/questions/28/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/28/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P51",
+                "pointer": "/topics/2/questions/38"
+              },
+              {
+                "id": "A51",
+                "pointer": "/topics/2/questions/38/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/38/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Las respuestas recuperadas son parciales; las decisiones específicas del currículum no se generalizan automáticamente a todas las representaciones."
+      }
+    ],
+    "id": "c7b499d6-faa6-40a7-aac3-e6818c9f4149"
+  },
+  "rootId": "4cd7b5c2-53fb-4b2a-a7d2-8ab4bc6be002",
+  "schemaVersion": "1.0.0"
+}

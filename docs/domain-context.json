@@ -1,0 +1,1776 @@
+{
+  "artifact": {
+    "id": "domain-context",
+    "kind": "path",
+    "targetIds": [
+      "0b85cf2c-3504-4295-9f5c-08180bb3934d",
+      "37b9cc39-5b9d-4441-bbe3-c7deeb84e63d",
+      "4c1da643-c0ea-4a1c-980c-4accb24ee56e",
+      "8e95913a-27c0-41c8-9b70-063a685f3e35",
+      "a470623f-9613-44bb-b21d-9f9893e30c3f",
+      "e5b000ee-2456-419a-8ba2-775c1b17fde4",
+      "fa1688bc-38c5-4306-ba0c-984dba4511c5"
+    ]
+  },
+  "connections": [
+    {
+      "from": "1d240a99-388a-475e-ba1b-56e8499a7656",
+      "id": "dcbab36e-78e3-4300-8d70-3d43b84eb285",
+      "relation": "se expresa mediante",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P41",
+              "pointer": "/topics/2/questions/28"
+            },
+            {
+              "id": "A41",
+              "pointer": "/topics/2/questions/28/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/28/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": "74cff26f-6c6f-4b1d-8efb-33db9e344511"
+    },
+    {
+      "from": "1d240a99-388a-475e-ba1b-56e8499a7656",
+      "id": "286bf929-8c72-457f-9add-6f103d264603",
+      "relation": "se sustenta en",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P41",
+              "pointer": "/topics/2/questions/28"
+            },
+            {
+              "id": "A41",
+              "pointer": "/topics/2/questions/28/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/28/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": "21d79cbc-dceb-4b22-95d9-751f98a07189"
+    },
+    {
+      "from": "21d79cbc-dceb-4b22-95d9-751f98a07189",
+      "id": "3f49c256-39b6-4595-a960-86e460d2374b",
+      "relation": "admite derivación mediante",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P41",
+              "pointer": "/topics/2/questions/28"
+            },
+            {
+              "id": "A41",
+              "pointer": "/topics/2/questions/28/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/28/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P42",
+              "pointer": "/topics/2/questions/29"
+            },
+            {
+              "id": "A42",
+              "pointer": "/topics/2/questions/29/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/29/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": "219bdbd7-517d-44e6-9a96-b50565cf768e"
+    },
+    {
+      "from": "21d79cbc-dceb-4b22-95d9-751f98a07189",
+      "id": "285fb7b1-69b6-4298-bb75-2558bd692ff9",
+      "relation": "admite",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P41",
+              "pointer": "/topics/2/questions/28"
+            },
+            {
+              "id": "A41",
+              "pointer": "/topics/2/questions/28/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/28/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": "b2acca0d-6695-4638-bdb4-ff227b2d2ffd"
+    },
+    {
+      "from": "21d79cbc-dceb-4b22-95d9-751f98a07189",
+      "id": "9ab18fed-e41f-4249-b056-865b41e2538d",
+      "relation": "requiere coherencia",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P48",
+              "pointer": "/topics/2/questions/35"
+            },
+            {
+              "id": "A48",
+              "pointer": "/topics/2/questions/35/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/35/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": "e556181a-b549-40be-8bab-1c4e281e7789"
+    },
+    {
+      "from": "219bdbd7-517d-44e6-9a96-b50565cf768e",
+      "id": "4a245564-9b9f-4407-840e-6436cc5dca93",
+      "relation": "requiere reconciliación ante cambios pertinentes",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P43",
+              "pointer": "/topics/2/questions/30"
+            },
+            {
+              "id": "A43",
+              "pointer": "/topics/2/questions/30/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/30/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P47",
+              "pointer": "/topics/2/questions/34"
+            },
+            {
+              "id": "A47",
+              "pointer": "/topics/2/questions/34/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/34/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": "b06366da-c172-47af-adc9-793c3d5d5a59"
+    },
+    {
+      "from": "e556181a-b549-40be-8bab-1c4e281e7789",
+      "id": "be40b3cf-e26d-40f0-be1f-2d8cdf2c83c5",
+      "relation": "se preserva mediante",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P48",
+              "pointer": "/topics/2/questions/35"
+            },
+            {
+              "id": "A48",
+              "pointer": "/topics/2/questions/35/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/35/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P50",
+              "pointer": "/topics/2/questions/37"
+            },
+            {
+              "id": "A50",
+              "pointer": "/topics/2/questions/37/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/37/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": "b06366da-c172-47af-adc9-793c3d5d5a59"
+    },
+    {
+      "from": "21d79cbc-dceb-4b22-95d9-751f98a07189",
+      "id": "2edb980a-8197-4a33-97bc-4a2193373576",
+      "relation": "admite conservación e historial",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P32",
+              "pointer": "/topics/2/questions/19"
+            },
+            {
+              "id": "A32",
+              "pointer": "/topics/2/questions/19/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/19/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": "938da877-7d5e-4f77-a39a-eaa8046f9777"
+    },
+    {
+      "from": "2b5a3c92-92a2-45c9-8819-29869026d539",
+      "id": "8ac4feee-4570-432a-8917-84c95e839589",
+      "relation": "delimita suficiencia semántica",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P51",
+              "pointer": "/topics/2/questions/38"
+            },
+            {
+              "id": "A51",
+              "pointer": "/topics/2/questions/38/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/38/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": "e556181a-b549-40be-8bab-1c4e281e7789"
+    },
+    {
+      "from": "2b5a3c92-92a2-45c9-8819-29869026d539",
+      "id": "0bed623f-9817-403c-bc63-fd773df80b60",
+      "relation": "delimita intervención",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P32",
+              "pointer": "/topics/2/questions/19"
+            },
+            {
+              "id": "A32",
+              "pointer": "/topics/2/questions/19/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/19/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P33",
+              "pointer": "/topics/2/questions/20"
+            },
+            {
+              "id": "A33",
+              "pointer": "/topics/2/questions/20/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/20/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": "938da877-7d5e-4f77-a39a-eaa8046f9777"
+    },
+    {
+      "from": "2b5a3c92-92a2-45c9-8819-29869026d539",
+      "id": "4a1e3f18-803d-4429-b12d-6c5311f582ca",
+      "relation": "delimita interpretación y divulgación",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P53",
+              "pointer": "/topics/2/questions/40"
+            },
+            {
+              "id": "A53",
+              "pointer": "/topics/2/questions/40/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/40/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P54",
+              "pointer": "/topics/2/questions/41"
+            },
+            {
+              "id": "A54",
+              "pointer": "/topics/2/questions/41/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/41/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": "9e69ab9e-29f3-4bb2-882c-978d4ddfd6b8"
+    },
+    {
+      "from": "9e69ab9e-29f3-4bb2-882c-978d4ddfd6b8",
+      "id": "57f49c3c-11d1-469b-ad26-33bce4088669",
+      "relation": "puede facilitar generalización",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P46",
+              "pointer": "/topics/2/questions/33"
+            },
+            {
+              "id": "A46",
+              "pointer": "/topics/2/questions/33/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/33/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": "219bdbd7-517d-44e6-9a96-b50565cf768e"
+    }
+  ],
+  "continuity": "Recorrer el significado de Vitae sin delimitar su realización MVP.",
+  "points": [
+    {
+      "id": "1d240a99-388a-475e-ba1b-56e8499a7656",
+      "label": "Expresión personal",
+      "questionId": "56696222-631b-47b3-a557-ad0e527e00c3",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P41",
+              "pointer": "/topics/2/questions/28"
+            },
+            {
+              "id": "A41",
+              "pointer": "/topics/2/questions/28/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/28/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P55",
+              "pointer": "/topics/2/questions/42"
+            },
+            {
+              "id": "A55",
+              "pointer": "/topics/2/questions/42/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/42/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "targetId": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+    },
+    {
+      "id": "74cff26f-6c6f-4b1d-8efb-33db9e344511",
+      "label": "Lenguaje del dominio",
+      "questionId": "77f24b52-1cb9-4872-8267-42b29b96a605",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P41",
+              "pointer": "/topics/2/questions/28"
+            },
+            {
+              "id": "A41",
+              "pointer": "/topics/2/questions/28/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/28/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P42",
+              "pointer": "/topics/2/questions/29"
+            },
+            {
+              "id": "A42",
+              "pointer": "/topics/2/questions/29/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/29/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "targetId": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+    },
+    {
+      "id": "21d79cbc-dceb-4b22-95d9-751f98a07189",
+      "label": "Trayectoria",
+      "questionId": "d02ce63c-14c3-40a5-a8e6-e53962c86c8f",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P41",
+              "pointer": "/topics/2/questions/28"
+            },
+            {
+              "id": "A41",
+              "pointer": "/topics/2/questions/28/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/28/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P45",
+              "pointer": "/topics/2/questions/32"
+            },
+            {
+              "id": "A45",
+              "pointer": "/topics/2/questions/32/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/32/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "targetId": "e5b000ee-2456-419a-8ba2-775c1b17fde4"
+    },
+    {
+      "id": "219bdbd7-517d-44e6-9a96-b50565cf768e",
+      "label": "Proyección intencional",
+      "questionId": "ddbced42-28bb-4d9a-940c-4c5c09daabbc",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P41",
+              "pointer": "/topics/2/questions/28"
+            },
+            {
+              "id": "A41",
+              "pointer": "/topics/2/questions/28/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/28/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P42",
+              "pointer": "/topics/2/questions/29"
+            },
+            {
+              "id": "A42",
+              "pointer": "/topics/2/questions/29/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/29/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "targetId": "4c1da643-c0ea-4a1c-980c-4accb24ee56e"
+    },
+    {
+      "id": "b2acca0d-6695-4638-bdb4-ff227b2d2ffd",
+      "label": "Representación y materialización",
+      "questionId": "ddbced42-28bb-4d9a-940c-4c5c09daabbc",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P41",
+              "pointer": "/topics/2/questions/28"
+            },
+            {
+              "id": "A41",
+              "pointer": "/topics/2/questions/28/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/28/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "targetId": "8e95913a-27c0-41c8-9b70-063a685f3e35"
+    },
+    {
+      "id": "e556181a-b549-40be-8bab-1c4e281e7789",
+      "label": "Integridad de trayectorias",
+      "questionId": "d02ce63c-14c3-40a5-a8e6-e53962c86c8f",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P48",
+              "pointer": "/topics/2/questions/35"
+            },
+            {
+              "id": "A48",
+              "pointer": "/topics/2/questions/35/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/35/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P51",
+              "pointer": "/topics/2/questions/38"
+            },
+            {
+              "id": "A51",
+              "pointer": "/topics/2/questions/38/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/38/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "targetId": "e5b000ee-2456-419a-8ba2-775c1b17fde4"
+    },
+    {
+      "id": "b06366da-c172-47af-adc9-793c3d5d5a59",
+      "label": "Reconciliación",
+      "questionId": "ddbced42-28bb-4d9a-940c-4c5c09daabbc",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P47",
+              "pointer": "/topics/2/questions/34"
+            },
+            {
+              "id": "A47",
+              "pointer": "/topics/2/questions/34/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/34/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P48",
+              "pointer": "/topics/2/questions/35"
+            },
+            {
+              "id": "A48",
+              "pointer": "/topics/2/questions/35/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/35/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P50",
+              "pointer": "/topics/2/questions/37"
+            },
+            {
+              "id": "A50",
+              "pointer": "/topics/2/questions/37/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/37/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "targetId": "37b9cc39-5b9d-4441-bbe3-c7deeb84e63d"
+    },
+    {
+      "id": "938da877-7d5e-4f77-a39a-eaa8046f9777",
+      "label": "Conservación e historial",
+      "questionId": "ddbced42-28bb-4d9a-940c-4c5c09daabbc",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P32",
+              "pointer": "/topics/2/questions/19"
+            },
+            {
+              "id": "A32",
+              "pointer": "/topics/2/questions/19/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/19/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P33",
+              "pointer": "/topics/2/questions/20"
+            },
+            {
+              "id": "A33",
+              "pointer": "/topics/2/questions/20/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/20/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "targetId": "e5b000ee-2456-419a-8ba2-775c1b17fde4"
+    },
+    {
+      "id": "9e69ab9e-29f3-4bb2-882c-978d4ddfd6b8",
+      "label": "Asistencia",
+      "questionId": "3c655551-ff28-42c5-ac35-77dc7702e37f",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "assistance",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "P3",
+              "pointer": "/topics/1/questions/0"
+            },
+            {
+              "id": "A3",
+              "pointer": "/topics/1/questions/0/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/1/questions/0/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P53",
+              "pointer": "/topics/2/questions/40"
+            },
+            {
+              "id": "A53",
+              "pointer": "/topics/2/questions/40/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/40/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "targetId": "a470623f-9613-44bb-b21d-9f9893e30c3f"
+    },
+    {
+      "id": "2b5a3c92-92a2-45c9-8819-29869026d539",
+      "label": "Autoridad personal",
+      "questionId": "782635a7-426e-403c-9446-707703475c59",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P51",
+              "pointer": "/topics/2/questions/38"
+            },
+            {
+              "id": "A51",
+              "pointer": "/topics/2/questions/38/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/38/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P53",
+              "pointer": "/topics/2/questions/40"
+            },
+            {
+              "id": "A53",
+              "pointer": "/topics/2/questions/40/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/40/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P54",
+              "pointer": "/topics/2/questions/41"
+            },
+            {
+              "id": "A54",
+              "pointer": "/topics/2/questions/41/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/41/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "targetId": "fa1688bc-38c5-4306-ba0c-984dba4511c5"
+    }
+  ],
+  "questions": [
+    {
+      "definitionId": "domain-language",
+      "id": "77f24b52-1cb9-4872-8267-42b29b96a605",
+      "parent": null,
+      "reason": "Organizar conocimiento disponible sin ratificar suficiencia.",
+      "text": "¿Qué lenguaje pertenece a este contexto?"
+    },
+    {
+      "definitionId": "domain-concepts",
+      "id": "d02ce63c-14c3-40a5-a8e6-e53962c86c8f",
+      "parent": null,
+      "reason": "Organizar conocimiento disponible sin ratificar suficiencia.",
+      "text": "¿Qué conceptos abarca?"
+    },
+    {
+      "definitionId": "domain-behaviors",
+      "id": "ddbced42-28bb-4d9a-940c-4c5c09daabbc",
+      "parent": null,
+      "reason": "Organizar conocimiento disponible sin ratificar suficiencia.",
+      "text": "¿Qué comportamientos expresa?"
+    },
+    {
+      "definitionId": "domain-capabilities",
+      "id": "3c655551-ff28-42c5-ac35-77dc7702e37f",
+      "parent": null,
+      "reason": "Organizar conocimiento disponible sin ratificar suficiencia.",
+      "text": "¿Qué capacidades nacen desde este dominio?"
+    },
+    {
+      "definitionId": "context-boundaries",
+      "id": "782635a7-426e-403c-9446-707703475c59",
+      "parent": null,
+      "reason": "Organizar conocimiento disponible sin ratificar suficiencia.",
+      "text": "¿Qué decisiones delimitan este contexto?"
+    }
+  ],
+  "references": [
+    {
+      "from": {
+        "artifactId": "domain-context",
+        "kind": "point",
+        "nodeId": "1d240a99-388a-475e-ba1b-56e8499a7656"
+      },
+      "id": "3a551083-e7dd-42f7-b66d-97fc356597e4",
+      "reason": "Consultar la perspectiva correspondiente sin duplicar su contenido.",
+      "relation": "contextualiza",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P41",
+              "pointer": "/topics/2/questions/28"
+            },
+            {
+              "id": "A41",
+              "pointer": "/topics/2/questions/28/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/28/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P55",
+              "pointer": "/topics/2/questions/42"
+            },
+            {
+              "id": "A55",
+              "pointer": "/topics/2/questions/42/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/42/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "vitae-purpose",
+        "kind": "artifact",
+        "nodeId": "vitae-purpose"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "domain-context",
+        "kind": "point",
+        "nodeId": "74cff26f-6c6f-4b1d-8efb-33db9e344511"
+      },
+      "id": "e7ccbddb-3021-4f08-9ffb-458f1edceb82",
+      "reason": "Consultar la perspectiva correspondiente sin duplicar su contenido.",
+      "relation": "contextualiza",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P41",
+              "pointer": "/topics/2/questions/28"
+            },
+            {
+              "id": "A41",
+              "pointer": "/topics/2/questions/28/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/28/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P42",
+              "pointer": "/topics/2/questions/29"
+            },
+            {
+              "id": "A42",
+              "pointer": "/topics/2/questions/29/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/29/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "vitae-domain-vocabulary",
+        "kind": "artifact",
+        "nodeId": "vitae-domain-vocabulary"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "domain-context",
+        "kind": "point",
+        "nodeId": "21d79cbc-dceb-4b22-95d9-751f98a07189"
+      },
+      "id": "7777d65f-5298-4029-b7b9-a8af5a5bb51e",
+      "reason": "Consultar la perspectiva correspondiente sin duplicar su contenido.",
+      "relation": "contextualiza",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P41",
+              "pointer": "/topics/2/questions/28"
+            },
+            {
+              "id": "A41",
+              "pointer": "/topics/2/questions/28/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/28/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P45",
+              "pointer": "/topics/2/questions/32"
+            },
+            {
+              "id": "A45",
+              "pointer": "/topics/2/questions/32/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/32/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "trajectory-structure",
+        "kind": "artifact",
+        "nodeId": "trajectory-structure"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "domain-context",
+        "kind": "point",
+        "nodeId": "219bdbd7-517d-44e6-9a96-b50565cf768e"
+      },
+      "id": "0d81e9dd-dfe3-4936-a2d7-660b1020c60f",
+      "reason": "Consultar la perspectiva correspondiente sin duplicar su contenido.",
+      "relation": "contextualiza",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P41",
+              "pointer": "/topics/2/questions/28"
+            },
+            {
+              "id": "A41",
+              "pointer": "/topics/2/questions/28/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/28/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P42",
+              "pointer": "/topics/2/questions/29"
+            },
+            {
+              "id": "A42",
+              "pointer": "/topics/2/questions/29/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/29/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "projection-behavior",
+        "kind": "artifact",
+        "nodeId": "projection-behavior"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "domain-context",
+        "kind": "point",
+        "nodeId": "b2acca0d-6695-4638-bdb4-ff227b2d2ffd"
+      },
+      "id": "f68e054d-426d-4a9c-9973-173010605706",
+      "reason": "Consultar la perspectiva correspondiente sin duplicar su contenido.",
+      "relation": "contextualiza",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P41",
+              "pointer": "/topics/2/questions/28"
+            },
+            {
+              "id": "A41",
+              "pointer": "/topics/2/questions/28/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/28/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "representation-behavior",
+        "kind": "artifact",
+        "nodeId": "representation-behavior"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "domain-context",
+        "kind": "point",
+        "nodeId": "e556181a-b549-40be-8bab-1c4e281e7789"
+      },
+      "id": "79c08275-7b79-43a5-80f8-e4176d8a8917",
+      "reason": "Consultar la perspectiva correspondiente sin duplicar su contenido.",
+      "relation": "contextualiza",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P48",
+              "pointer": "/topics/2/questions/35"
+            },
+            {
+              "id": "A48",
+              "pointer": "/topics/2/questions/35/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/35/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P51",
+              "pointer": "/topics/2/questions/38"
+            },
+            {
+              "id": "A51",
+              "pointer": "/topics/2/questions/38/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/38/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "trajectory-consistency",
+        "kind": "artifact",
+        "nodeId": "trajectory-consistency"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "domain-context",
+        "kind": "point",
+        "nodeId": "b06366da-c172-47af-adc9-793c3d5d5a59"
+      },
+      "id": "adad7597-9a3e-4930-997b-99696714fd39",
+      "reason": "Consultar la perspectiva correspondiente sin duplicar su contenido.",
+      "relation": "contextualiza",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P47",
+              "pointer": "/topics/2/questions/34"
+            },
+            {
+              "id": "A47",
+              "pointer": "/topics/2/questions/34/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/34/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P48",
+              "pointer": "/topics/2/questions/35"
+            },
+            {
+              "id": "A48",
+              "pointer": "/topics/2/questions/35/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/35/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P50",
+              "pointer": "/topics/2/questions/37"
+            },
+            {
+              "id": "A50",
+              "pointer": "/topics/2/questions/37/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/37/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "trajectory-reconciliation",
+        "kind": "artifact",
+        "nodeId": "trajectory-reconciliation"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "domain-context",
+        "kind": "point",
+        "nodeId": "938da877-7d5e-4f77-a39a-eaa8046f9777"
+      },
+      "id": "099366d0-e512-4c7c-8101-661f1cd94ed7",
+      "reason": "Consultar la perspectiva correspondiente sin duplicar su contenido.",
+      "relation": "contextualiza",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P32",
+              "pointer": "/topics/2/questions/19"
+            },
+            {
+              "id": "A32",
+              "pointer": "/topics/2/questions/19/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/19/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P33",
+              "pointer": "/topics/2/questions/20"
+            },
+            {
+              "id": "A33",
+              "pointer": "/topics/2/questions/20/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/20/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "knowledge-conservation",
+        "kind": "artifact",
+        "nodeId": "knowledge-conservation"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "domain-context",
+        "kind": "point",
+        "nodeId": "9e69ab9e-29f3-4bb2-882c-978d4ddfd6b8"
+      },
+      "id": "e8793253-52eb-4239-83b5-c79b01a71928",
+      "reason": "Consultar la perspectiva correspondiente sin duplicar su contenido.",
+      "relation": "contextualiza",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "assistance",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "P3",
+              "pointer": "/topics/1/questions/0"
+            },
+            {
+              "id": "A3",
+              "pointer": "/topics/1/questions/0/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/1/questions/0/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P53",
+              "pointer": "/topics/2/questions/40"
+            },
+            {
+              "id": "A53",
+              "pointer": "/topics/2/questions/40/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/40/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "assistance-behavior",
+        "kind": "artifact",
+        "nodeId": "assistance-behavior"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "domain-context",
+        "kind": "point",
+        "nodeId": "2b5a3c92-92a2-45c9-8819-29869026d539"
+      },
+      "id": "b83234ad-50c7-45f8-8135-2d2667e16af4",
+      "reason": "Consultar la perspectiva correspondiente sin duplicar su contenido.",
+      "relation": "contextualiza",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P51",
+              "pointer": "/topics/2/questions/38"
+            },
+            {
+              "id": "A51",
+              "pointer": "/topics/2/questions/38/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/38/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P53",
+              "pointer": "/topics/2/questions/40"
+            },
+            {
+              "id": "A53",
+              "pointer": "/topics/2/questions/40/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/40/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P54",
+              "pointer": "/topics/2/questions/41"
+            },
+            {
+              "id": "A54",
+              "pointer": "/topics/2/questions/41/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/41/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "personal-knowledge-authority",
+        "kind": "artifact",
+        "nodeId": "personal-knowledge-authority"
+      }
+    }
+  ],
+  "responsibility": {
+    "definition": {
+      "blob": "9f4f604a4f1a03c20e749fe748eb43521d627eaf",
+      "path": "continuity-paths/domain-context.yml"
+    },
+    "question": {
+      "id": "domain-context",
+      "text": "¿Qué lenguaje, conceptos, reglas y comportamientos pertenecen a este contexto?"
+    },
+    "type": "domain-context"
+  },
+  "revision": 1,
+  "rootId": "56696222-631b-47b3-a557-ad0e527e00c3",
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,463 @@
+{
+  "artifact": {
+    "id": "vitae-domain-vocabulary",
+    "kind": "document",
+    "targetId": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+  },
+  "continuity": "Reconstruir el vocabulario del dominio de Vitae desde la definición inicial.",
+  "questions": [],
+  "references": [],
+  "responsibility": {
+    "definition": {
+      "blob": "3fc2ffbb88350c2d3fd1387d6f77c66bb494bda6",
+      "path": "documents/domain-vocabulary.yml"
+    },
+    "question": {
+      "id": "domain-vocabulary",
+      "text": "¿Cómo hablamos?"
+    },
+    "target": "vitae",
+    "type": "domain-vocabulary"
+  },
+  "revision": 1,
+  "rootAnswer": {
+    "fragments": [
+      {
+        "id": "574b226e-58cd-4c6a-8543-ef67c42ddd0c",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P52",
+                "pointer": "/topics/2/questions/39"
+              },
+              {
+                "id": "A52",
+                "pointer": "/topics/2/questions/39/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/39/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P53",
+                "pointer": "/topics/2/questions/40"
+              },
+              {
+                "id": "A53",
+                "pointer": "/topics/2/questions/40/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/40/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Conocimiento personal: aquello que la persona decide aportar o comunicar, incluidas experiencias, convicciones, aspiraciones y autopercepciones. No requiere exhaustividad; la persona conserva autoridad sobre su veracidad e interpretación."
+      },
+      {
+        "id": "09cd2af9-5f23-4c96-adc7-4c6e08ac53c4",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P36",
+                "pointer": "/topics/2/questions/23"
+              },
+              {
+                "id": "A36",
+                "pointer": "/topics/2/questions/23/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/23/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P37",
+                "pointer": "/topics/2/questions/24"
+              },
+              {
+                "id": "A37",
+                "pointer": "/topics/2/questions/24/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/24/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P40",
+                "pointer": "/topics/2/questions/27"
+              },
+              {
+                "id": "A40",
+                "pointer": "/topics/2/questions/27/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/27/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P41",
+                "pointer": "/topics/2/questions/28"
+              },
+              {
+                "id": "A41",
+                "pointer": "/topics/2/questions/28/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/28/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Intención: aquello que la persona quiere mostrar. Puede expresarse libremente o de forma estructurada; un objetivo es una formalización posible, no obligatoria. Si cambia el conocimiento que se desea mostrar, cambia o se deriva la intención."
+      },
+      {
+        "id": "2d614b62-5719-4bbf-a61f-86331d401562",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P41",
+                "pointer": "/topics/2/questions/28"
+              },
+              {
+                "id": "A41",
+                "pointer": "/topics/2/questions/28/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/28/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P45",
+                "pointer": "/topics/2/questions/32"
+              },
+              {
+                "id": "A45",
+                "pointer": "/topics/2/questions/32/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/32/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Trayectoria personal: conjunto de conocimiento que la persona ha decidido aportar. Una trayectoria derivada se obtiene mediante proyección de un par intención-trayectoria; la ascendencia semántica forma una ramificación estricta."
+      },
+      {
+        "id": "2536350c-8321-48ba-8c16-fefbba23d963",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P42",
+                "pointer": "/topics/2/questions/29"
+              },
+              {
+                "id": "A42",
+                "pointer": "/topics/2/questions/29/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/29/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P43",
+                "pointer": "/topics/2/questions/30"
+              },
+              {
+                "id": "A43",
+                "pointer": "/topics/2/questions/30/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/30/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Proyección: transformación de conocimiento orientada por una intención, mediante selección, omisión, reorganización, reformulación o síntesis. Transformar conocimiento existente no equivale necesariamente a incorporar conocimiento independiente."
+      },
+      {
+        "id": "619f59c9-fc4d-4692-b591-17b2fbdc2edb",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P41",
+                "pointer": "/topics/2/questions/28"
+              },
+              {
+                "id": "A41",
+                "pointer": "/topics/2/questions/28/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/28/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Representación y materialización: cada trayectoria admite ambas. El currículum es un caso particular de expresión de una trayectoria, no el dominio fundamental. La fuente no establece aquí un contrato técnico de representación o materialización."
+      },
+      {
+        "id": "9caa120a-9208-4200-8322-4bbdfacb3c7c",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P39",
+                "pointer": "/topics/2/questions/26"
+              },
+              {
+                "id": "A39",
+                "pointer": "/topics/2/questions/26/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/26/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P45",
+                "pointer": "/topics/2/questions/32"
+              },
+              {
+                "id": "A45",
+                "pointer": "/topics/2/questions/32/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/32/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P46",
+                "pointer": "/topics/2/questions/33"
+              },
+              {
+                "id": "A46",
+                "pointer": "/topics/2/questions/33/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/33/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Generalización: integración que crea una trayectoria padre de las trayectorias integradas. Especialización: derivación posterior orientada por una intención más específica. La precedencia de construcción no equivale a ascendencia semántica."
+      },
+      {
+        "id": "15eff521-5dfd-4899-b998-f83afdad8b14",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P47",
+                "pointer": "/topics/2/questions/34"
+              },
+              {
+                "id": "A47",
+                "pointer": "/topics/2/questions/34/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/34/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P48",
+                "pointer": "/topics/2/questions/35"
+              },
+              {
+                "id": "A48",
+                "pointer": "/topics/2/questions/35/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/35/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          },
+          {
+            "anchors": [
+              {
+                "id": "knowledge",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "P51",
+                "pointer": "/topics/2/questions/38"
+              },
+              {
+                "id": "A51",
+                "pointer": "/topics/2/questions/38/answers/0"
+              }
+            ],
+            "contextId": "legacy-c06f1b700b8c1b58",
+            "kind": "semantic-pressure",
+            "locator": "docs/sources/initial-definition.json",
+            "pointer": "/topics/2/questions/38/answers/0",
+            "revision": 21,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+          }
+        ],
+        "text": "Reconciliación: evaluación recursiva de coherencia entre trayectorias ascendentes y descendientes, con confirmación de las modificaciones. Integridad verificable determinísticamente y suficiencia semántica son responsabilidades distintas; la persona conserva autoridad sobre la segunda."
+      }
+    ],
+    "id": "30bdd69c-5638-4e48-90f3-ebc34a7a47a8"
+  },
+  "rootId": "321c9be9-d4cd-45b8-b029-3f61dcdeed52",
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,145 @@
+{
+  "artifacts": {
+    "assistance-behavior": {
+      "kind": "document",
+      "perspective": "behavior",
+      "target": "a470623f-9613-44bb-b21d-9f9893e30c3f"
+    },
+    "domain-context": {
+      "kind": "path",
+      "targets": [
+        "0b85cf2c-3504-4295-9f5c-08180bb3934d",
+        "37b9cc39-5b9d-4441-bbe3-c7deeb84e63d",
+        "4c1da643-c0ea-4a1c-980c-4accb24ee56e",
+        "8e95913a-27c0-41c8-9b70-063a685f3e35",
+        "a470623f-9613-44bb-b21d-9f9893e30c3f",
+        "e5b000ee-2456-419a-8ba2-775c1b17fde4",
+        "fa1688bc-38c5-4306-ba0c-984dba4511c5"
+      ]
+    },
+    "knowledge-conservation": {
+      "kind": "document",
+      "perspective": "behavior",
+      "target": "e5b000ee-2456-419a-8ba2-775c1b17fde4"
+    },
+    "personal-knowledge-authority": {
+      "kind": "nexus",
+      "target": "fa1688bc-38c5-4306-ba0c-984dba4511c5"
+    },
+    "projection-behavior": {
+      "kind": "document",
+      "perspective": "behavior",
+      "target": "4c1da643-c0ea-4a1c-980c-4accb24ee56e"
+    },
+    "representation-behavior": {
+      "kind": "document",
+      "perspective": "behavior",
+      "target": "8e95913a-27c0-41c8-9b70-063a685f3e35"
+    },
+    "software-initiative": {
+      "kind": "path",
+      "targets": [
+        "0b85cf2c-3504-4295-9f5c-08180bb3934d",
+        "37b9cc39-5b9d-4441-bbe3-c7deeb84e63d",
+        "4c1da643-c0ea-4a1c-980c-4accb24ee56e",
+        "8e95913a-27c0-41c8-9b70-063a685f3e35",
+        "a470623f-9613-44bb-b21d-9f9893e30c3f",
+        "e5b000ee-2456-419a-8ba2-775c1b17fde4",
+        "fa1688bc-38c5-4306-ba0c-984dba4511c5"
+      ]
+    },
+    "trajectory-consistency": {
+      "kind": "document",
+      "perspective": "consistency",
+      "target": "e5b000ee-2456-419a-8ba2-775c1b17fde4"
+    },
+    "trajectory-reconciliation": {
+      "kind": "nexus",
+      "target": "37b9cc39-5b9d-4441-bbe3-c7deeb84e63d"
+    },
+    "trajectory-structure": {
+      "kind": "document",
+      "perspective": "structure",
+      "target": "e5b000ee-2456-419a-8ba2-775c1b17fde4"
+    },
+    "vitae-domain-vocabulary": {
+      "kind": "document",
+      "perspective": "domain-vocabulary",
+      "target": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+    },
+    "vitae-purpose": {
+      "kind": "document",
+      "perspective": "objective",
+      "target": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+    },
+    "curricular-scope": {
+      "kind": "document",
+      "perspective": "scope",
+      "target": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+    },
+    "functional-acceptance": {
+      "kind": "document",
+      "perspective": "criterion",
+      "target": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+    },
+    "initiative-evolution": {
+      "kind": "document",
+      "perspective": "strategy",
+      "target": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+    },
+    "curricular-capabilities": {
+      "kind": "document",
+      "perspective": "behavior",
+      "target": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+    }
+  },
+  "ids": {
+    "asistencia": "a470623f-9613-44bb-b21d-9f9893e30c3f",
+    "autoridad-personal": "fa1688bc-38c5-4306-ba0c-984dba4511c5",
+    "proyeccion": "4c1da643-c0ea-4a1c-980c-4accb24ee56e",
+    "reconciliacion": "37b9cc39-5b9d-4441-bbe3-c7deeb84e63d",
+    "representacion": "8e95913a-27c0-41c8-9b70-063a685f3e35",
+    "trayectoria": "e5b000ee-2456-419a-8ba2-775c1b17fde4",
+    "vitae": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+  },
+  "names": {
+    "asistencia": {
+      "aliases": [],
+      "name": "Asistencia"
+    },
+    "autoridad-personal": {
+      "aliases": [],
+      "name": "Autoridad sobre el conocimiento"
+    },
+    "proyeccion": {
+      "aliases": [],
+      "name": "Proyección"
+    },
+    "reconciliacion": {
+      "aliases": [],
+      "name": "Reconciliación"
+    },
+    "representacion": {
+      "aliases": [],
+      "name": "Representación"
+    },
+    "trayectoria": {
+      "aliases": [],
+      "name": "Trayectoria"
+    },
+    "vitae": {
+      "aliases": [],
+      "name": "Vitae"
+    }
+  },
+  "schemaVersion": 2,
+  "targets": [
+    "asistencia",
+    "autoridad-personal",
+    "proyeccion",
+    "reconciliacion",
+    "representacion",
+    "trayectoria",
+    "vitae"
+  ]
+}

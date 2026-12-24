@@ -1,0 +1,389 @@
+{
+  "artifact": {
+    "id": "trajectory-reconciliation",
+    "kind": "nexus",
+    "targetId": "37b9cc39-5b9d-4441-bbe3-c7deeb84e63d"
+  },
+  "continuity": "Componer las perspectivas que explican la reconciliación de trayectorias y proyecciones.",
+  "questions": [
+    {
+      "answer": {
+        "fragments": [
+          {
+            "id": "785edceb-3b50-400e-a747-3501e9a24d2e",
+            "sources": [
+              {
+                "anchors": [
+                  {
+                    "id": "knowledge",
+                    "pointer": "/topics/2"
+                  },
+                  {
+                    "id": "P43",
+                    "pointer": "/topics/2/questions/30"
+                  },
+                  {
+                    "id": "A43",
+                    "pointer": "/topics/2/questions/30/answers/0"
+                  }
+                ],
+                "contextId": "legacy-c06f1b700b8c1b58",
+                "kind": "semantic-pressure",
+                "locator": "docs/sources/initial-definition.json",
+                "pointer": "/topics/2/questions/30/answers/0",
+                "revision": 21,
+                "schemaVersion": "1.0.0",
+                "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+              },
+              {
+                "anchors": [
+                  {
+                    "id": "knowledge",
+                    "pointer": "/topics/2"
+                  },
+                  {
+                    "id": "P47",
+                    "pointer": "/topics/2/questions/34"
+                  },
+                  {
+                    "id": "A47",
+                    "pointer": "/topics/2/questions/34/answers/0"
+                  }
+                ],
+                "contextId": "legacy-c06f1b700b8c1b58",
+                "kind": "semantic-pressure",
+                "locator": "docs/sources/initial-definition.json",
+                "pointer": "/topics/2/questions/34/answers/0",
+                "revision": 21,
+                "schemaVersion": "1.0.0",
+                "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+              },
+              {
+                "anchors": [
+                  {
+                    "id": "knowledge",
+                    "pointer": "/topics/2"
+                  },
+                  {
+                    "id": "P48",
+                    "pointer": "/topics/2/questions/35"
+                  },
+                  {
+                    "id": "A48",
+                    "pointer": "/topics/2/questions/35/answers/0"
+                  }
+                ],
+                "contextId": "legacy-c06f1b700b8c1b58",
+                "kind": "semantic-pressure",
+                "locator": "docs/sources/initial-definition.json",
+                "pointer": "/topics/2/questions/35/answers/0",
+                "revision": 21,
+                "schemaVersion": "1.0.0",
+                "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+              },
+              {
+                "anchors": [
+                  {
+                    "id": "knowledge",
+                    "pointer": "/topics/2"
+                  },
+                  {
+                    "id": "P49",
+                    "pointer": "/topics/2/questions/36"
+                  },
+                  {
+                    "id": "A49",
+                    "pointer": "/topics/2/questions/36/answers/0"
+                  }
+                ],
+                "contextId": "legacy-c06f1b700b8c1b58",
+                "kind": "semantic-pressure",
+                "locator": "docs/sources/initial-definition.json",
+                "pointer": "/topics/2/questions/36/answers/0",
+                "revision": 21,
+                "schemaVersion": "1.0.0",
+                "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+              },
+              {
+                "anchors": [
+                  {
+                    "id": "knowledge",
+                    "pointer": "/topics/2"
+                  },
+                  {
+                    "id": "P50",
+                    "pointer": "/topics/2/questions/37"
+                  },
+                  {
+                    "id": "A50",
+                    "pointer": "/topics/2/questions/37/answers/0"
+                  }
+                ],
+                "contextId": "legacy-c06f1b700b8c1b58",
+                "kind": "semantic-pressure",
+                "locator": "docs/sources/initial-definition.json",
+                "pointer": "/topics/2/questions/37/answers/0",
+                "revision": 21,
+                "schemaVersion": "1.0.0",
+                "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+              },
+              {
+                "anchors": [
+                  {
+                    "id": "knowledge",
+                    "pointer": "/topics/2"
+                  },
+                  {
+                    "id": "P51",
+                    "pointer": "/topics/2/questions/38"
+                  },
+                  {
+                    "id": "A51",
+                    "pointer": "/topics/2/questions/38/answers/0"
+                  }
+                ],
+                "contextId": "legacy-c06f1b700b8c1b58",
+                "kind": "semantic-pressure",
+                "locator": "docs/sources/initial-definition.json",
+                "pointer": "/topics/2/questions/38/answers/0",
+                "revision": 21,
+                "schemaVersion": "1.0.0",
+                "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+              }
+            ],
+            "text": "La composición reorganiza respuestas parciales; no ratifica su suficiencia."
+          }
+        ],
+        "id": "73df5ed5-3ef0-44e2-8a5a-91fbb632621a"
+      },
+      "id": "e61526b2-8d59-4305-8248-ededdd32b659",
+      "parent": null,
+      "reason": "Preservar el estado de las fuentes.",
+      "text": "¿Qué límite de suficiencia tiene esta composición?"
+    }
+  ],
+  "references": [
+    {
+      "from": {
+        "artifactId": "trajectory-reconciliation",
+        "kind": "artifact",
+        "nodeId": "trajectory-reconciliation"
+      },
+      "id": "f1ca950d-ccd3-4207-9e57-cef856c66fe2",
+      "reason": "La ascendencia pertinente delimita la incorporación de conocimiento nuevo.",
+      "relation": "contextualiza",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P43",
+              "pointer": "/topics/2/questions/30"
+            },
+            {
+              "id": "A43",
+              "pointer": "/topics/2/questions/30/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/30/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "trajectory-structure",
+        "kind": "artifact",
+        "nodeId": "trajectory-structure"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "trajectory-reconciliation",
+        "kind": "artifact",
+        "nodeId": "trajectory-reconciliation"
+      },
+      "id": "431f2597-7941-4c0a-bc12-0b611815fa06",
+      "reason": "Transformar conocimiento existente no implica necesariamente conocimiento independiente.",
+      "relation": "contextualiza",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P43",
+              "pointer": "/topics/2/questions/30"
+            },
+            {
+              "id": "A43",
+              "pointer": "/topics/2/questions/30/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/30/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "projection-behavior",
+        "kind": "artifact",
+        "nodeId": "projection-behavior"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "trajectory-reconciliation",
+        "kind": "artifact",
+        "nodeId": "trajectory-reconciliation"
+      },
+      "id": "3bc58b83-24a1-4e68-892f-94cf8c39cce8",
+      "reason": "La evaluación recursiva, confirmación y consolidación articulan el proceso.",
+      "relation": "explica",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P47",
+              "pointer": "/topics/2/questions/34"
+            },
+            {
+              "id": "A47",
+              "pointer": "/topics/2/questions/34/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/34/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P48",
+              "pointer": "/topics/2/questions/35"
+            },
+            {
+              "id": "A48",
+              "pointer": "/topics/2/questions/35/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/35/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P49",
+              "pointer": "/topics/2/questions/36"
+            },
+            {
+              "id": "A49",
+              "pointer": "/topics/2/questions/36/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/36/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P50",
+              "pointer": "/topics/2/questions/37"
+            },
+            {
+              "id": "A50",
+              "pointer": "/topics/2/questions/37/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/37/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        },
+        {
+          "anchors": [
+            {
+              "id": "knowledge",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "P51",
+              "pointer": "/topics/2/questions/38"
+            },
+            {
+              "id": "A51",
+              "pointer": "/topics/2/questions/38/answers/0"
+            }
+          ],
+          "contextId": "legacy-c06f1b700b8c1b58",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/initial-definition.json",
+          "pointer": "/topics/2/questions/38/answers/0",
+          "revision": 21,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "d563a1e6fe23072b3074d3b3bc56bcb830868e45ac01e16f3ae70f8bee7d94ca"
+        }
+      ],
+      "to": {
+        "artifactId": "trajectory-consistency",
+        "kind": "artifact",
+        "nodeId": "trajectory-consistency"
+      }
+    }
+  ],
+  "responsibility": {
+    "definition": {
+      "blob": "667c2cd9af35298b6b2b68fa192a80c56eadb3c4",
+      "path": "nexus/process-nexus.yml"
+    },
+    "target": "reconciliacion",
+    "type": "process"
+  },
+  "revision": 1,
+  "schemaVersion": "1.0.0"
+}

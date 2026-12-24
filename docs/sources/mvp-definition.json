@@ -1,0 +1,5105 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ctx-12ae0066b8b64847aff0179f99c62e25",
+  "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+  "revision": 11,
+  "previousRevision": 10,
+  "activity": {
+    "id": "activity-b37a7613e73c40ef87c12703c61f2806",
+    "phase": "closed"
+  },
+  "orientation": {
+    "id": "orientation-3a24dd8d85a04ec6a94d6d398c2bb86c",
+    "text": "Determinar el alcance suficiente de la primera realizacion funcional de Vitae, orientada a satisfacer las necesidades de las personas que desean presentarse al mundo laboral mediante curriculums. Permitir incorporar, mantener, transformar y presentar conocimiento profesional, reduciendo el tiempo y esfuerzo sin desligar a las personas de sus prioridades. Especializar sobre las estructuras y responsabilidades del dominio, preservando la reutilizacion del conocimiento y las capacidades bajo futuras intenciones. Criterios: suficiencia funcional, economia del esfuerzo, continuidad semantica y de realizacion, autoridad personal y complejidad justificada. No redefinir el dominio salvo insuficiencia material, ni anticipar funcionalidades futuras o decisiones tecnicas. Cierre: delimitar capacidades, exclusiones y criterios de aceptacion para software-initiative.",
+    "confirmed": true,
+    "history": [
+      {
+        "field": "confirmed",
+        "before": false,
+        "reason": "Orientacion ratificada por el usuario",
+        "actor": "Hernan",
+        "approval": {
+          "by": "Hernan",
+          "reference": "conversation: Perfecto, mira, el artefacto JSON de semantic pressure, subelo como archivo fuente en github"
+        }
+      }
+    ]
+  },
+  "topics": [
+    {
+      "id": "T1",
+      "title": "Necesidades de presentación profesional",
+      "summary": {
+        "id": "T1-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T1-Q1",
+          "text": "¿Qué situaciones de presentación laboral debe resolver Vitae?",
+          "answers": [
+            {
+              "id": "T1-Q1-A1",
+              "text": "Crear una primera presentación, mantenerla y adaptarla a perfiles u oportunidades diferentes, incluyendo otros idiomas.",
+              "author": "Limen",
+              "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T1: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T1-Q1-A1"
+        },
+        {
+          "id": "T1-Q2",
+          "text": "¿Debe ser posible utilizar Vitae sin crear una cuenta?",
+          "answers": [
+            {
+              "id": "T1-Q2-A1",
+              "text": "No existirá registro de usuarios en las iteraciones del alcance curricular actual. Podrá reconsiderarse al ampliar el alcance.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 3",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T1-Q2: Apruebo el contenido — La idea es que el registro como tal, no exista, al menos en estas iteraciones respecto al alcance definido ahora"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T1: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T1-Q2-A1"
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T2",
+      "title": "Incorporación y mantenimiento del conocimiento",
+      "summary": {
+        "id": "T2-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T2-Q1",
+          "text": "¿Cómo incorporar y mantener conocimiento profesional?",
+          "answers": [
+            {
+              "id": "T2-Q1-A1",
+              "text": "Ofrecer captura guiada y edición libre de datos de contacto, experiencia, formación, habilidades, idiomas y secciones adicionales, conservando conocimiento reutilizable en la trayectoria.",
+              "author": "Limen",
+              "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T2: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T2-Q1-A1"
+        },
+        {
+          "id": "T2-Q2",
+          "text": "¿Qué formas de incorporación de conocimiento profesional existente debe admitir la realización inicial?",
+          "answers": [
+            {
+              "id": "T2-Q2-A1",
+              "text": "Incorporación manual, estructurada y asistida desde currículums existentes y textos libres mediante propuestas revisables.",
+              "author": "Hernán",
+              "provenance": "conversation: T2-Q2 C",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Aceptación explícita de C sin confirmar suficiencia",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T2-Q2: C — Estoy deacuerdo con esto"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T2: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T2-Q2-A1"
+        },
+        {
+          "id": "T2-Q3",
+          "text": "¿Cómo incorporar conocimiento nuevo descubierto al editar un currículum?",
+          "answers": [
+            {
+              "id": "T2-Q3-A1",
+              "text": "Incorporarlo a la ascendencia pertinente o derivar desde un ancestro suficiente; distinguir hechos nuevos de reformulaciones.",
+              "author": "Limen",
+              "provenance": "docs/sources/initial-definition.json: P43,P44; propuesta de alcance MVP",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T2: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T2-Q3-A1"
+        },
+        {
+          "id": "T2-Q4",
+          "text": "¿Cómo mantener coherencia entre presentaciones derivadas?",
+          "answers": [
+            {
+              "id": "T2-Q4-A1",
+              "text": "Detectar impactos en ambas direcciones y proponer reconciliación revisable, sin imponer toda novedad a todas las ramas.",
+              "author": "Limen",
+              "provenance": "docs/sources/initial-definition.json: P48,P50; propuesta de alcance MVP",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T2: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T2-Q4-A1"
+        },
+        {
+          "id": "T2-Q5",
+          "text": "¿Qué formatos de conocimiento existente debe poder incorporar Vitae?",
+          "answers": [
+            {
+              "id": "T2-Q5-A1",
+              "text": "Importar archivos propios de Vitae, recuperar texto desde PDF y DOCX, y permitir pegar texto libre. La interpretación del contenido recuperado debe ser revisable.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 2",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T2-Q5: Apruebo el contenido"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T2: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T2-Q5-A1"
+        },
+        {
+          "id": "T2-Q6",
+          "text": "¿Cómo conservar el trabajo entre sesiones?",
+          "answers": [
+            {
+              "id": "T2-Q6-A1",
+              "text": "Conservar localmente el conocimiento, las intenciones, las proyecciones y el trabajo en curso, permitiendo recuperar una sesión interrumpida sin reconstruirla.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 3",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T2-Q6: Apruebo el contenido"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T2: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T2-Q6-A1"
+        },
+        {
+          "id": "T2-Q7",
+          "text": "¿Cómo trasladar el conocimiento entre dispositivos?",
+          "answers": [
+            {
+              "id": "T2-Q7-A1",
+              "text": "Permitir exportar e importar el contexto propio de Vitae, preservando su estructura y relaciones. No exigir sincronización mediante servidores de Alive Lab.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 3",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T2-Q7: Apruebo el contenido"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T2: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T2-Q7-A1"
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T3",
+      "title": "Intenciones y proyecciones curriculares",
+      "summary": {
+        "id": "T3-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T3-Q1",
+          "text": "¿Cómo adaptar una presentación existente?",
+          "answers": [
+            {
+              "id": "T3-Q1-A1",
+              "text": "Derivar una trayectoria orientada por una intención laboral, seleccionar, omitir, reorganizar y reformular conocimiento sin reingresarlo ni alterar inadvertidamente la fuente.",
+              "author": "Limen",
+              "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T3: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T3-Q1-A1"
+        },
+        {
+          "id": "T3-Q2",
+          "text": "¿Cómo expresar la intención laboral?",
+          "answers": [
+            {
+              "id": "T3-Q2-A1",
+              "text": "Permitir texto libre y estructura opcional, incluyendo perfil, oportunidad u objetivo; reutilizar una intención previa o derivar otra.",
+              "author": "Limen",
+              "provenance": "docs/sources/initial-definition.json: P36,P37,P39; propuesta de alcance MVP",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T3: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T3-Q2-A1"
+        },
+        {
+          "id": "T3-Q3",
+          "text": "¿Debe poder utilizarse una oferta laboral para orientar una proyección?",
+          "answers": [
+            {
+              "id": "T3-Q3-A1",
+              "text": "Sí. Permitir aportar la descripción de una oferta laboral y utilizarla para orientar la selección y reformulación de conocimiento existente, sin inventar competencias o experiencias.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 2",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T3-Q3: Apruebo el contenido"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T3: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T3-Q3-A1"
+        },
+        {
+          "id": "T3-Q4",
+          "text": "¿Debe poder mantenerse más de una presentación simultáneamente?",
+          "answers": [
+            {
+              "id": "T3-Q4-A1",
+              "text": "Sí. Los perfiles y postulaciones específicas son subintenciones con trayectoria proyectada propia; especializar un currículum existente expresa esta operación. Una intención tiene una trayectoria y una trayectoria admite múltiples materializaciones.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 3",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T3-Q4: Apruebo el contenido — son subintenciones con trayectoria proyectada propia"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T3: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T3-Q4-A1"
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T4",
+      "title": "Representación y materialización",
+      "summary": {
+        "id": "T4-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T4-Q1",
+          "text": "¿Qué representación curricular debe ofrecerse?",
+          "answers": [
+            {
+              "id": "T4-Q1-A1",
+              "text": "Permitir elegir y cambiar plantillas, ordenar secciones y ajustar presentación visual sin perder contenido; ofrecer previsualización y exportación PDF y texto.",
+              "author": "Limen",
+              "provenance": "Propuesta: zety-templates; orientación confirmada de Vitae. No implica aprobación.",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T4: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T4-Q1-A1"
+        },
+        {
+          "id": "T4-Q2",
+          "text": "¿Qué relación existe entre contenido y apariencia?",
+          "answers": [
+            {
+              "id": "T4-Q2-A1",
+              "text": "Permitir cambiar representación visual sin alterar el conocimiento; materializar copias independientes de la trayectoria.",
+              "author": "Limen",
+              "provenance": "docs/sources/initial-definition.json: P41,P42; propuesta de alcance MVP",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T4: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T4-Q2-A1"
+        },
+        {
+          "id": "T4-Q3",
+          "text": "¿Qué formatos de materialización curricular debe ofrecer el MVP?",
+          "answers": [
+            {
+              "id": "T4-Q3-A1",
+              "text": "PDF para presentación final, DOCX para edición externa y texto plano para reutilización en formularios y plataformas laborales. Separadamente, permitir exportar el conocimiento en un formato portable propio de Vitae.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 2",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T4-Q3: Apruebo el contenido"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T4: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T4-Q3-A1"
+        },
+        {
+          "id": "T4-Q4",
+          "text": "¿Qué posibilidades de personalización visual son necesarias?",
+          "answers": [
+            {
+              "id": "T4-Q4-A1",
+              "text": "Ofrecer un conjunto reducido de plantillas, configuraciones de tipografía, colores, orden de secciones y distribución. Priorizar legibilidad y calidad sobre cantidad de diseños.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 2",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T4-Q4: Apruebo el contenido"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T4: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T4-Q4-A1"
+        },
+        {
+          "id": "T4-Q5",
+          "text": "¿Debe considerarse la compatibilidad con sistemas ATS?",
+          "answers": [
+            {
+              "id": "T4-Q5-A1",
+              "text": "Sí. Ofrecer al menos una representación curricular con estructura sencilla, texto extraíble y orden de lectura coherente, sin prometer compatibilidad universal ni puntuaciones arbitrarias.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 2",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T4-Q5: Apruebo el contenido"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T4: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T4-Q5-A1"
+        },
+        {
+          "id": "T4-Q6",
+          "text": "¿Deben incluirse cartas de presentación en la realización inicial?",
+          "answers": [
+            {
+              "id": "T4-Q6-A1",
+              "text": "Sí. Considerarlas una representación complementaria de la intención laboral, derivada del conocimiento existente y adaptable a una oportunidad concreta.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 2",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T4-Q6: Apruebo el contenido"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T4: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T4-Q6-A1"
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T5",
+      "title": "Asistencia y economía del esfuerzo",
+      "summary": {
+        "id": "T5-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T5-Q1",
+          "text": "¿Qué asistencia reduce el esfuerzo de redacción?",
+          "answers": [
+            {
+              "id": "T5-Q1-A1",
+              "text": "Ofrecer sugerencias editables, resumen, traducción y revisión de contenido, sin inventar hechos ni sustituir la aprobación personal.",
+              "author": "Limen",
+              "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T5: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T5-Q1-A1"
+        },
+        {
+          "id": "T5-Q2",
+          "text": "¿Qué control conserva la persona sobre la asistencia?",
+          "answers": [
+            {
+              "id": "T5-Q2-A1",
+              "text": "Permitir edición manual sin IA, revisar propuestas antes de incorporarlas y decidir qué información comparte externamente.",
+              "author": "Limen",
+              "provenance": "docs/sources/initial-definition.json: P4,P8,P51,P54; propuesta de alcance MVP",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T5: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T5-Q2-A1"
+        },
+        {
+          "id": "T5-Q3",
+          "text": "¿Qué operaciones de asistencia deberían estar disponibles inicialmente?",
+          "answers": [
+            {
+              "id": "T5-Q3-A1",
+              "text": "Recuperar conocimiento desde textos, sugerir reformulaciones, resumir, traducir, seleccionar contenido pertinente y detectar posibles omisiones o inconsistencias. Todas deben admitir revisión manual. Objetivo incremental sujeto a pruebas de realización técnica, no compromiso íntegro de v0.1.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 2",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T5-Q3: Apruebo el contenido — únicamente como objetivo incremental, cuya selección de características debemos poner a prueba sobre cómo realizarlas técnicamente"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T5: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T5-Q3-A1"
+        },
+        {
+          "id": "T5-Q4",
+          "text": "¿Cómo evaluar la calidad de una presentación curricular?",
+          "answers": [
+            {
+              "id": "T5-Q4-A1",
+              "text": "Ofrecer observaciones concretas sobre claridad, extensión, coherencia y pertinencia respecto de la intención. Evitar una puntuación global que aparente medir objetivamente el valor profesional de la persona.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 2",
+              "state": "Rejected",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T5-Q4: No apruebo — Consideraría esto como pospuesto para la versión v0.2"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": null
+        },
+        {
+          "id": "T5-Q5",
+          "text": "¿Qué ocurre cuando la asistencia automatizada no está disponible?",
+          "answers": [
+            {
+              "id": "T5-Q5-A1",
+              "text": "Las operaciones fundamentales admiten realización completamente manual o delegación directa a un proveedor. La ausencia de asistencia no impide utilizar Vitae.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 3",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T5-Q5: Apruebo el contenido — las dos operaciones fundamentales son la derivación de datos a un proveedor de forma directa, y uso completamente manual"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T5: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T5-Q5-A1"
+        }
+      ],
+      "subtopics": []
+    },
+    {
+      "id": "T6",
+      "title": "Suficiencia de la realización inicial",
+      "summary": {
+        "id": "T6-summary",
+        "text": "",
+        "citations": [],
+        "history": []
+      },
+      "questions": [
+        {
+          "id": "T6-Q1",
+          "text": "¿Qué distingue una realización suficiente?",
+          "answers": [
+            {
+              "id": "T6-Q1-A1",
+              "text": "Completar el recorrido desde conocimiento aportado hasta currículum utilizable, reutilizarlo para otra intención y mantener acceso gratuito; evaluar esfuerzo real y no cantidad de plantillas.",
+              "author": "Limen",
+              "provenance": "Propuesta: zety-prices; orientación confirmada de Vitae. No implica aprobación.",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T6-Q1-A1"
+        },
+        {
+          "id": "T6-Q2",
+          "text": "¿Qué debe conservarse para futuras intenciones?",
+          "answers": [
+            {
+              "id": "T6-Q2-A1",
+              "text": "Conservar conocimiento, intenciones y relaciones de derivación de forma recuperable, sin reducirlos al formato curricular ni exigir futuras funcionalidades.",
+              "author": "Limen",
+              "provenance": "docs/sources/initial-definition.json: P32,P41,P43; propuesta de alcance MVP",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T6-Q2-A1"
+        },
+        {
+          "id": "T6-Q3",
+          "text": "¿Cómo debe determinarse la inclusión de capacidades en cada versión v0.N?",
+          "answers": [
+            {
+              "id": "T6-Q3-A1",
+              "text": "Considerar necesidad, viabilidad técnica, calidad observable y continuidad. Una capacidad deseada no constituye compromiso de publicación. La antigua v1.0 pasa a v0.1 y la antigua v1.1 a v0.2; v0.N son incrementales y v1.0 corresponde a la realización madura de lo que Vitae quiere ser.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 3",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T6-Q3: Apruebo el contenido"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T6-Q3-A1"
+        },
+        {
+          "id": "T6-Q4",
+          "text": "¿Qué condiciones económicas debe preservar v0.1?",
+          "answers": [
+            {
+              "id": "T6-Q4-A1",
+              "text": "Ofrecer gratuitamente las capacidades realizadas, sin limitar exportaciones ni funcionalidades esenciales mediante pagos. Mantener las donaciones como contribuciones voluntarias e independientes del acceso.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 3",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T6-Q4: Apruebo el contenido"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T6-Q4-A1"
+        },
+        {
+          "id": "T6-Q5",
+          "text": "¿Cómo comprobar la incorporación inicial de conocimiento?",
+          "answers": [
+            {
+              "id": "T6-Q5-A1",
+              "text": "Una persona debe poder comenzar desde cero o desde un currículum existente, incorporar su conocimiento profesional y obtener una presentación laboral utilizable. Modelos de clasificación como JEV son candidatos técnicos, no requisitos.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 4",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T6-Q5: Apruebo el contenido — Sabiendo cuales son nuestras selecciones esta tarea puede ser hecha mediante IAs de clasificación, como JEV"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T6-Q5-A1"
+        },
+        {
+          "id": "T6-Q6",
+          "text": "¿Cómo comprobar la reutilización del conocimiento?",
+          "answers": [
+            {
+              "id": "T6-Q6-A1",
+              "text": "Una persona debe poder especializar una presentación existente para otra intención laboral sin volver a introducir el conocimiento que ya aportó.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 4",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T6-Q6: Apruebo el contenido"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T6-Q6-A1"
+        },
+        {
+          "id": "T6-Q7",
+          "text": "¿Cómo comprobar la independencia de las materializaciones y reconciliar intenciones con trayectorias significativamente similares?",
+          "answers": [
+            {
+              "id": "T6-Q7-A1",
+              "text": "Una persona debe poder generar distintas representaciones y formatos de una trayectoria sin alterar su conocimiento ni crear subintenciones innecesarias.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 4",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": []
+            },
+            {
+              "id": "T6-Q7-A2",
+              "text": "Corresponde cuando la persona desea expresar una intención diferenciada, independientemente de que su trayectoria proyectada coincida inicialmente con otra existente. Vitae no debe crear subintenciones como consecuencia automática de una operación de materialización, ni impedir su creación por considerar que son redundantes. La persona conserva la autoridad sobre la diferenciación de sus intenciones.",
+              "author": "Limen",
+              "provenance": "conversation: revisión de T6-Q7",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": []
+            },
+            {
+              "id": "T6-Q7-A3",
+              "text": "Una diferencia material en aquello que la persona pretende expresar. Dos denominaciones semánticamente equivalentes pueden identificar una misma intención. Una diferenciación intencional normalmente produce una trayectoria proyectada diferenciada, aunque excepcionalmente sus contenidos puedan coincidir debido al conocimiento disponible. La coincidencia de contenido no constituye, por sí sola, evidencia suficiente de equivalencia intencional.",
+              "author": "Limen",
+              "provenance": "conversation: revisión de T6-Q7",
+              "state": "Pending",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": []
+            },
+            {
+              "id": "T6-Q7-A4",
+              "text": "Independencia de materialización: generar PDF, DOCX u otras representaciones de una misma trayectoria sin modificar su conocimiento ni crear nuevas intenciones. Reconciliación de intenciones: Cuando dos trayectorias proyectadas presentan una similitud significativa, Vitae debe facilitar el esclarecimiento de las intenciones correspondientes. Si la persona confirma su equivalencia, deben poder unificarse preservando su continuidad. Si confirma su diferenciación, Vitae debe facilitar la recuperación, incorporación o transformación del conocimiento pertinente para expresar adecuadamente ambas intenciones. La coincidencia residual de sus contenidos es admisible cuando la diferenciación intencional ha sido confirmada.",
+              "author": "Limen",
+              "provenance": "conversation: revisión de T6-Q7",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T6-Q7: Apruebo el contenido. No confirmo todavía la suficiencia. (posterior a Mantener pendiente)"
+                  }
+                },
+                {
+                  "field": "text",
+                  "before": "Cuando dos trayectorias proyectadas presentan una similitud significativa, Vitae debe facilitar el esclarecimiento de las intenciones correspondientes. Si la persona confirma su equivalencia, deben poder unificarse preservando su continuidad. Si confirma su diferenciación, Vitae debe facilitar la recuperación, incorporación o transformación del conocimiento pertinente para expresar adecuadamente ambas intenciones. La coincidencia residual de sus contenidos es admisible cuando la diferenciación intencional ha sido confirmada.",
+                  "reason": "Distinción aprobada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; Consolidación T6-Q7: Apruebo"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [
+            {
+              "field": "text",
+              "before": "¿Cómo comprobar la independencia de las materializaciones?",
+              "reason": "Distinción aprobada",
+              "actor": "Hernán",
+              "approval": {
+                "by": "Hernán",
+                "reference": "conversation: Revisión final de Semantic Pressure de Vitae; Consolidación T6-Q7: Apruebo"
+              }
+            }
+          ],
+          "currentAnswerId": "T6-Q7-A4"
+        },
+        {
+          "id": "T6-Q8",
+          "text": "¿Cómo comprobar la economía del esfuerzo?",
+          "answers": [
+            {
+              "id": "T6-Q8-A1",
+              "text": "Utilizar casos laborales reales y comparar el esfuerzo requerido con el proceso habitual de elaboración y mantenimiento curricular. Vitae debe reducirlo de manera observable.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 4",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T6-Q8: Apruebo el contenido"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T6-Q8-A1"
+        },
+        {
+          "id": "T6-Q9",
+          "text": "¿Cómo comprobar la continuidad del trabajo?",
+          "answers": [
+            {
+              "id": "T6-Q9-A1",
+              "text": "Una persona debe poder interrumpir su trabajo, recuperarlo posteriormente y trasladarlo a otro dispositivo sin perder conocimiento ni relaciones.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 4",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T6-Q9: Apruebo el contenido"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T6-Q9-A1"
+        },
+        {
+          "id": "T6-Q10",
+          "text": "¿Cómo determinar la suficiencia de la asistencia?",
+          "answers": [
+            {
+              "id": "T6-Q10-A1",
+              "text": "Validar primero que las operaciones fundamentales sean realizables manualmente. Evaluar después las capacidades delegadas mediante experimentos técnicos y funcionales, sin condicionar toda la realización a su disponibilidad.",
+              "author": "Limen",
+              "provenance": "conversation: grupo 4",
+              "state": "Answered",
+              "effect": "answersQuestion",
+              "citations": [],
+              "history": [
+                {
+                  "field": "state",
+                  "before": "Pending",
+                  "reason": "Contenido aprobado; suficiencia no confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: T6-Q10: Apruebo el contenido"
+                  }
+                },
+                {
+                  "field": "state",
+                  "before": "Partial",
+                  "reason": "Suficiencia del tema confirmada",
+                  "actor": "Hernán",
+                  "approval": {
+                    "by": "Hernán",
+                    "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+                  }
+                }
+              ]
+            }
+          ],
+          "history": [],
+          "currentAnswerId": "T6-Q10-A1"
+        }
+      ],
+      "subtopics": []
+    }
+  ],
+  "pendingConsequences": [
+    {
+      "id": "C1",
+      "proposal": "Ausencia de registro de usuarios en el alcance curricular actual; reconsiderable ante ampliación material.",
+      "originAnswerIds": [
+        "T1-Q2-A1",
+        "T6-Q4-A1"
+      ],
+      "affectedTopicIds": [
+        "T1",
+        "T6"
+      ],
+      "state": "Approved",
+      "dependsOn": [],
+      "decision": {
+        "actor": "Hernán",
+        "reason": "Consolidación aprobada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: C1: Apruebo la consolidación"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "proposal": "Perfiles y postulaciones específicas son subintenciones con trayectorias proyectadas propias; especializar un currículum expresa esta operación.",
+      "originAnswerIds": [
+        "T3-Q1-A1",
+        "T3-Q2-A1",
+        "T3-Q3-A1",
+        "T3-Q4-A1"
+      ],
+      "affectedTopicIds": [
+        "T3"
+      ],
+      "state": "Approved",
+      "dependsOn": [],
+      "decision": {
+        "actor": "Hernán",
+        "reason": "Consolidación aprobada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: C2: Apruebo la consolidación"
+        }
+      }
+    },
+    {
+      "id": "C3",
+      "proposal": "Una trayectoria admite múltiples materializaciones. CV breve y extenso son subintenciones diferenciadas; PDF y DOCX son materializaciones de la misma trayectoria.",
+      "originAnswerIds": [
+        "T4-Q1-A1",
+        "T4-Q2-A1",
+        "T4-Q3-A1",
+        "T4-Q4-A1",
+        "T3-Q4-A1"
+      ],
+      "affectedTopicIds": [
+        "T3",
+        "T4"
+      ],
+      "state": "Approved",
+      "dependsOn": [],
+      "decision": {
+        "actor": "Hernán",
+        "reason": "Consolidación aprobada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: C3: Apruebo la consolidación — Ojo, porque el CV extenso y el CV breve en sí serían subintenciones"
+        }
+      }
+    },
+    {
+      "id": "C4",
+      "proposal": "Operación completamente manual o delegación directa a proveedor; automatización incremental según viabilidad.",
+      "originAnswerIds": [
+        "T5-Q1-A1",
+        "T5-Q2-A1",
+        "T5-Q3-A1",
+        "T5-Q5-A1"
+      ],
+      "affectedTopicIds": [
+        "T5"
+      ],
+      "state": "Approved",
+      "dependsOn": [],
+      "decision": {
+        "actor": "Hernán",
+        "reason": "Consolidación aprobada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: C4: Apruebo la consolidación"
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event-783b7355ed6041c1abd0db56742fe53d",
+      "revision": 1,
+      "type": "transition-orientation",
+      "targetIds": [
+        "orientation-3a24dd8d85a04ec6a94d6d398c2bb86c"
+      ],
+      "metadata": {
+        "actor": "Hernan",
+        "reason": "Orientacion ratificada por el usuario",
+        "approval": {
+          "by": "Hernan",
+          "reference": "conversation: Perfecto, mira, el artefacto JSON de semantic pressure, subelo como archivo fuente en github"
+        }
+      },
+      "before": {
+        "id": "orientation-3a24dd8d85a04ec6a94d6d398c2bb86c",
+        "text": "Determinar el alcance suficiente de la primera realizacion funcional de Vitae, orientada a satisfacer las necesidades de las personas que desean presentarse al mundo laboral mediante curriculums. Permitir incorporar, mantener, transformar y presentar conocimiento profesional, reduciendo el tiempo y esfuerzo sin desligar a las personas de sus prioridades. Especializar sobre las estructuras y responsabilidades del dominio, preservando la reutilizacion del conocimiento y las capacidades bajo futuras intenciones. Criterios: suficiencia funcional, economia del esfuerzo, continuidad semantica y de realizacion, autoridad personal y complejidad justificada. No redefinir el dominio salvo insuficiencia material, ni anticipar funcionalidades futuras o decisiones tecnicas. Cierre: delimitar capacidades, exclusiones y criterios de aceptacion para software-initiative.",
+        "confirmed": false,
+        "history": []
+      }
+    },
+    {
+      "id": "event-d8147a1d6697458ab27ccc09e6c012af",
+      "revision": 1,
+      "type": "add-topic",
+      "targetIds": [
+        "T1",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Temas iniciales de la orientacion ratificada"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-53c9251a9586476fb7aca17d137bdc79",
+      "revision": 1,
+      "type": "add-topic",
+      "targetIds": [
+        "T2",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Temas iniciales de la orientacion ratificada"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-2a022129dd564996a494f0d753b9c507",
+      "revision": 1,
+      "type": "add-topic",
+      "targetIds": [
+        "T3",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Temas iniciales de la orientacion ratificada"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-9352a362fd2c4f7f94a7af3e0e4a55c4",
+      "revision": 1,
+      "type": "add-topic",
+      "targetIds": [
+        "T4",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Temas iniciales de la orientacion ratificada"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-ea3f2449623f418aa91e1f5576058919",
+      "revision": 1,
+      "type": "add-topic",
+      "targetIds": [
+        "T5",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Temas iniciales de la orientacion ratificada"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-12918836e52f4b26a1027459a6f7917d",
+      "revision": 1,
+      "type": "add-topic",
+      "targetIds": [
+        "T6",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Temas iniciales de la orientacion ratificada"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-2d4e720508664ae5ba896bfa46633de9",
+      "revision": 2,
+      "type": "add-source",
+      "targetIds": [
+        "zety-editor",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-985def4eac0d4f9d86d1d15edc45b141",
+      "revision": 2,
+      "type": "add-source",
+      "targetIds": [
+        "zety-templates",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-413539f549b641caa2c0f1e0586c1149",
+      "revision": 2,
+      "type": "add-source",
+      "targetIds": [
+        "zety-prices",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-50f202ec46974883bc144e762f7ba5f9",
+      "revision": 2,
+      "type": "add-question",
+      "targetIds": [
+        "T1-Q1",
+        "T1"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-0716ebdf18874744ad726932750f2427",
+      "revision": 2,
+      "type": "add-answer",
+      "targetIds": [
+        "T1-Q1-A1",
+        "T1-Q1"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-7fc2c6cfc3ec4f17b174c0379c9e9ec6",
+      "revision": 2,
+      "type": "add-question",
+      "targetIds": [
+        "T2-Q1",
+        "T2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-c45ff4be521b4e2faa5d60e4a06851e7",
+      "revision": 2,
+      "type": "add-answer",
+      "targetIds": [
+        "T2-Q1-A1",
+        "T2-Q1"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-0dac65005e4e4499bb69313e646abfb0",
+      "revision": 2,
+      "type": "add-question",
+      "targetIds": [
+        "T3-Q1",
+        "T3"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-b6e0e01173e64c3ebb4059ae83df5b2e",
+      "revision": 2,
+      "type": "add-answer",
+      "targetIds": [
+        "T3-Q1-A1",
+        "T3-Q1"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-b685adeceb6f4a349795579615fd62c3",
+      "revision": 2,
+      "type": "add-question",
+      "targetIds": [
+        "T4-Q1",
+        "T4"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-f32b3dee6180423999c5906e4ffd984e",
+      "revision": 2,
+      "type": "add-answer",
+      "targetIds": [
+        "T4-Q1-A1",
+        "T4-Q1"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-960110e23bfe41edaacc8d51c5981124",
+      "revision": 2,
+      "type": "add-question",
+      "targetIds": [
+        "T5-Q1",
+        "T5"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-ee2a24506134465994328eaba081cc84",
+      "revision": 2,
+      "type": "add-answer",
+      "targetIds": [
+        "T5-Q1-A1",
+        "T5-Q1"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-798fa5dd748c4ee0b83b057b73e91560",
+      "revision": 2,
+      "type": "add-question",
+      "targetIds": [
+        "T6-Q1",
+        "T6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-a59fdc213f3a44a88f0baf7b85e05004",
+      "revision": 2,
+      "type": "add-answer",
+      "targetIds": [
+        "T6-Q1-A1",
+        "T6-Q1"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta derivada del análisis de Zety y la orientación confirmada; pendiente de aprobación"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-dffb1fdce0e6439a895cb1fcf2614c8e",
+      "revision": 3,
+      "type": "transition-answer",
+      "targetIds": [
+        "T1-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+        }
+      },
+      "before": {
+        "id": "T1-Q1-A1",
+        "text": "Crear una primera presentación, mantenerla y adaptarla a perfiles u oportunidades diferentes, incluyendo otros idiomas.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-ce23918900dd441893f9c52bc924ac69",
+      "revision": 3,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+        }
+      },
+      "before": {
+        "id": "T2-Q1-A1",
+        "text": "Ofrecer captura guiada y edición libre de datos de contacto, experiencia, formación, habilidades, idiomas y secciones adicionales, conservando conocimiento reutilizable en la trayectoria.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-2c514bb1b7354beaa13d7c162bee1efd",
+      "revision": 3,
+      "type": "transition-answer",
+      "targetIds": [
+        "T3-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+        }
+      },
+      "before": {
+        "id": "T3-Q1-A1",
+        "text": "Derivar una trayectoria orientada por una intención laboral, seleccionar, omitir, reorganizar y reformular conocimiento sin reingresarlo ni alterar inadvertidamente la fuente.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-5da23f2d747948d793e61a582fd0d6c2",
+      "revision": 3,
+      "type": "transition-answer",
+      "targetIds": [
+        "T4-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+        }
+      },
+      "before": {
+        "id": "T4-Q1-A1",
+        "text": "Permitir elegir y cambiar plantillas, ordenar secciones y ajustar presentación visual sin perder contenido; ofrecer previsualización y exportación PDF y texto.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-templates; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-fb3fb6d281a44ad096e7b722bcf71aec",
+      "revision": 3,
+      "type": "transition-answer",
+      "targetIds": [
+        "T5-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+        }
+      },
+      "before": {
+        "id": "T5-Q1-A1",
+        "text": "Ofrecer sugerencias editables, resumen, traducción y revisión de contenido, sin inventar hechos ni sustituir la aprobación personal.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-f42b24ebb7244386b354bf5647570965",
+      "revision": 3,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+        }
+      },
+      "before": {
+        "id": "T6-Q1-A1",
+        "text": "Completar el recorrido desde conocimiento aportado hasta currículum utilizable, reutilizarlo para otra intención y mantener acceso gratuito; evaluar esfuerzo real y no cantidad de plantillas.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-prices; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-a1fea20151cb47c793d73805f5f6c0b2",
+      "revision": 3,
+      "type": "add-question",
+      "targetIds": [
+        "T2-Q2",
+        "T2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reducir esfuerzo de incorporación inicial."
+      },
+      "before": {}
+    },
+    {
+      "id": "event-38815d318e5241b5b489f5d26f781327",
+      "revision": 4,
+      "type": "add-answer",
+      "targetIds": [
+        "T2-Q2-A1",
+        "T2-Q2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-d8670d8909ec4252b097b84674e12a82",
+      "revision": 4,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Aceptación explícita de C sin confirmar suficiencia",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T2-Q2: C — Estoy deacuerdo con esto"
+        }
+      },
+      "before": {
+        "id": "T2-Q2-A1",
+        "text": "Incorporación manual, estructurada y asistida desde currículums existentes y textos libres mediante propuestas revisables.",
+        "author": "Hernán",
+        "provenance": "conversation: T2-Q2 C",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-da5040d0cc0e4c75b1fc122eefed29e3",
+      "revision": 4,
+      "type": "add-question",
+      "targetIds": [
+        "T2-Q3",
+        "T2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-5e9bfca7c2584d138234e7f4f961ec36",
+      "revision": 4,
+      "type": "add-answer",
+      "targetIds": [
+        "T2-Q3-A1",
+        "T2-Q3"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-cafe6c59ad0848c3aa0cd82d24ef31b9",
+      "revision": 4,
+      "type": "add-question",
+      "targetIds": [
+        "T2-Q4",
+        "T2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-e4a5d9b62f434c0a9eb801d16319c22c",
+      "revision": 4,
+      "type": "add-answer",
+      "targetIds": [
+        "T2-Q4-A1",
+        "T2-Q4"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-b814953c8f9d46c6b157e5d4e10bd87c",
+      "revision": 4,
+      "type": "add-question",
+      "targetIds": [
+        "T3-Q2",
+        "T3"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-5ed5536305e5489ba6b5d8ef5c0a53ce",
+      "revision": 4,
+      "type": "add-answer",
+      "targetIds": [
+        "T3-Q2-A1",
+        "T3-Q2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-91787160044c4dddbf2219265707c23d",
+      "revision": 4,
+      "type": "add-question",
+      "targetIds": [
+        "T4-Q2",
+        "T4"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-34ca75b75da648e69c75dd7f5354b813",
+      "revision": 4,
+      "type": "add-answer",
+      "targetIds": [
+        "T4-Q2-A1",
+        "T4-Q2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-ccac73b59af24e8299195da1a2573003",
+      "revision": 4,
+      "type": "add-question",
+      "targetIds": [
+        "T5-Q2",
+        "T5"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-8a8af5bc57354737b2bfb03bb100c5cc",
+      "revision": 4,
+      "type": "add-answer",
+      "targetIds": [
+        "T5-Q2-A1",
+        "T5-Q2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-6675a115ffdc4ec8b9031fd032300551",
+      "revision": 4,
+      "type": "add-question",
+      "targetIds": [
+        "T6-Q2",
+        "T6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-3f2f3828a9b242cca714b0542887a919",
+      "revision": 4,
+      "type": "add-answer",
+      "targetIds": [
+        "T6-Q2-A1",
+        "T6-Q2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Propuesta de alcance derivada del dominio; pendiente de aprobacion"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-23ee4d6ec7de4393865b830051e40324",
+      "revision": 5,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q3-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+        }
+      },
+      "before": {
+        "id": "T2-Q3-A1",
+        "text": "Incorporarlo a la ascendencia pertinente o derivar desde un ancestro suficiente; distinguir hechos nuevos de reformulaciones.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P43,P44; propuesta de alcance MVP",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-4f340cfdde9546fc9331783b555bece5",
+      "revision": 5,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q4-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+        }
+      },
+      "before": {
+        "id": "T2-Q4-A1",
+        "text": "Detectar impactos en ambas direcciones y proponer reconciliación revisable, sin imponer toda novedad a todas las ramas.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P48,P50; propuesta de alcance MVP",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-e94c9c7c94584040b10b017a250c5c2d",
+      "revision": 5,
+      "type": "transition-answer",
+      "targetIds": [
+        "T3-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+        }
+      },
+      "before": {
+        "id": "T3-Q2-A1",
+        "text": "Permitir texto libre y estructura opcional, incluyendo perfil, oportunidad u objetivo; reutilizar una intención previa o derivar otra.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P36,P37,P39; propuesta de alcance MVP",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-d5ddc07246d04627b93f252eb8190577",
+      "revision": 5,
+      "type": "transition-answer",
+      "targetIds": [
+        "T4-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+        }
+      },
+      "before": {
+        "id": "T4-Q2-A1",
+        "text": "Permitir cambiar representación visual sin alterar el conocimiento; materializar copias independientes de la trayectoria.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P41,P42; propuesta de alcance MVP",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-a146cccf83dd450dadf76073a867d749",
+      "revision": 5,
+      "type": "transition-answer",
+      "targetIds": [
+        "T5-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+        }
+      },
+      "before": {
+        "id": "T5-Q2-A1",
+        "text": "Permitir edición manual sin IA, revisar propuestas antes de incorporarlas y decidir qué información comparte externamente.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P4,P8,P51,P54; propuesta de alcance MVP",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-7c3614d1beb547c79e29bed648855761",
+      "revision": 5,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+        }
+      },
+      "before": {
+        "id": "T6-Q2-A1",
+        "text": "Conservar conocimiento, intenciones y relaciones de derivación de forma recuperable, sin reducirlos al formato curricular ni exigir futuras funcionalidades.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P32,P41,P43; propuesta de alcance MVP",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-82d9cc1865de401d8f24c14f02ad31ba",
+      "revision": 6,
+      "type": "add-question",
+      "targetIds": [
+        "T2-Q5",
+        "T2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-34e12f6da0cb4a4ab9601b75d7635919",
+      "revision": 6,
+      "type": "add-answer",
+      "targetIds": [
+        "T2-Q5-A1",
+        "T2-Q5"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-0d648f994bab468db81b8854a5dbfe2d",
+      "revision": 6,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q5-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T2-Q5: Apruebo el contenido"
+        }
+      },
+      "before": {
+        "id": "T2-Q5-A1",
+        "text": "Importar archivos propios de Vitae, recuperar texto desde PDF y DOCX, y permitir pegar texto libre. La interpretación del contenido recuperado debe ser revisable.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 2",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-f55d32fb4dc34f248f63023dc6bfb971",
+      "revision": 6,
+      "type": "add-question",
+      "targetIds": [
+        "T3-Q3",
+        "T3"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-a7307586e4b148d58d508a5b3b9b1994",
+      "revision": 6,
+      "type": "add-answer",
+      "targetIds": [
+        "T3-Q3-A1",
+        "T3-Q3"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-aa2e002ecffa44fdbcf3e9638ea5089e",
+      "revision": 6,
+      "type": "transition-answer",
+      "targetIds": [
+        "T3-Q3-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T3-Q3: Apruebo el contenido"
+        }
+      },
+      "before": {
+        "id": "T3-Q3-A1",
+        "text": "Sí. Permitir aportar la descripción de una oferta laboral y utilizarla para orientar la selección y reformulación de conocimiento existente, sin inventar competencias o experiencias.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 2",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-d6b1de27ad354572bab275bae6be8ad8",
+      "revision": 6,
+      "type": "add-question",
+      "targetIds": [
+        "T4-Q3",
+        "T4"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-8e76770055fd42dfacb181efdb9629ea",
+      "revision": 6,
+      "type": "add-answer",
+      "targetIds": [
+        "T4-Q3-A1",
+        "T4-Q3"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-8f9eea86696b4f6187042f0a4f93752a",
+      "revision": 6,
+      "type": "transition-answer",
+      "targetIds": [
+        "T4-Q3-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T4-Q3: Apruebo el contenido"
+        }
+      },
+      "before": {
+        "id": "T4-Q3-A1",
+        "text": "PDF para presentación final, DOCX para edición externa y texto plano para reutilización en formularios y plataformas laborales. Separadamente, permitir exportar el conocimiento en un formato portable propio de Vitae.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 2",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-1e5fe68f13ab43a1a4acace9dd0a436c",
+      "revision": 6,
+      "type": "add-question",
+      "targetIds": [
+        "T4-Q4",
+        "T4"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-59fbb0a4ffeb4709b14905ea7db08a6e",
+      "revision": 6,
+      "type": "add-answer",
+      "targetIds": [
+        "T4-Q4-A1",
+        "T4-Q4"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-f7b90fd0dc4e48649d9fc0315c41036f",
+      "revision": 6,
+      "type": "transition-answer",
+      "targetIds": [
+        "T4-Q4-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T4-Q4: Apruebo el contenido"
+        }
+      },
+      "before": {
+        "id": "T4-Q4-A1",
+        "text": "Ofrecer un conjunto reducido de plantillas, configuraciones de tipografía, colores, orden de secciones y distribución. Priorizar legibilidad y calidad sobre cantidad de diseños.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 2",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-d0a6a2dce2ff4086955d076d8d9a4a70",
+      "revision": 6,
+      "type": "add-question",
+      "targetIds": [
+        "T4-Q5",
+        "T4"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-7c70c034e4e745a4a364e9f6d2fa0d4a",
+      "revision": 6,
+      "type": "add-answer",
+      "targetIds": [
+        "T4-Q5-A1",
+        "T4-Q5"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-09574572e1ac4597b6ed7c612a8c9e4b",
+      "revision": 6,
+      "type": "transition-answer",
+      "targetIds": [
+        "T4-Q5-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T4-Q5: Apruebo el contenido"
+        }
+      },
+      "before": {
+        "id": "T4-Q5-A1",
+        "text": "Sí. Ofrecer al menos una representación curricular con estructura sencilla, texto extraíble y orden de lectura coherente, sin prometer compatibilidad universal ni puntuaciones arbitrarias.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 2",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-207bc637051b4ea78f6c5d50090945cc",
+      "revision": 6,
+      "type": "add-question",
+      "targetIds": [
+        "T4-Q6",
+        "T4"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-371044bf2f55401588adde3d1ef24953",
+      "revision": 6,
+      "type": "add-answer",
+      "targetIds": [
+        "T4-Q6-A1",
+        "T4-Q6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-3c1f9ead208047d5bea6197c2b05e533",
+      "revision": 6,
+      "type": "transition-answer",
+      "targetIds": [
+        "T4-Q6-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T4-Q6: Apruebo el contenido"
+        }
+      },
+      "before": {
+        "id": "T4-Q6-A1",
+        "text": "Sí. Considerarlas una representación complementaria de la intención laboral, derivada del conocimiento existente y adaptable a una oportunidad concreta.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 2",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-99b9509a40684266aaa5143b4df7cf43",
+      "revision": 6,
+      "type": "add-question",
+      "targetIds": [
+        "T5-Q3",
+        "T5"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-d936eda8122e44839d8cfbcc9dbd02d9",
+      "revision": 6,
+      "type": "add-answer",
+      "targetIds": [
+        "T5-Q3-A1",
+        "T5-Q3"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-2b7a534990e04b36afeff269e9e84342",
+      "revision": 6,
+      "type": "transition-answer",
+      "targetIds": [
+        "T5-Q3-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T5-Q3: Apruebo el contenido — únicamente como objetivo incremental, cuya selección de características debemos poner a prueba sobre cómo realizarlas técnicamente"
+        }
+      },
+      "before": {
+        "id": "T5-Q3-A1",
+        "text": "Recuperar conocimiento desde textos, sugerir reformulaciones, resumir, traducir, seleccionar contenido pertinente y detectar posibles omisiones o inconsistencias. Todas deben admitir revisión manual. Objetivo incremental sujeto a pruebas de realización técnica, no compromiso íntegro de v0.1.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 2",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-22a55911dc214d94ac71035d8ca97c7a",
+      "revision": 6,
+      "type": "add-question",
+      "targetIds": [
+        "T5-Q4",
+        "T5"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-762749f193984c879c18717531a303c9",
+      "revision": 6,
+      "type": "add-answer",
+      "targetIds": [
+        "T5-Q4-A1",
+        "T5-Q4"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-beb4d6e3f1ca4ad2a09defe93b532a3b",
+      "revision": 6,
+      "type": "transition-answer",
+      "targetIds": [
+        "T5-Q4-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T5-Q4: No apruebo — Consideraría esto como pospuesto para la versión v0.2"
+        }
+      },
+      "before": {
+        "id": "T5-Q4-A1",
+        "text": "Ofrecer observaciones concretas sobre claridad, extensión, coherencia y pertinencia respecto de la intención. Evitar una puntuación global que aparente medir objetivamente el valor profesional de la persona.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 2",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-aff7af201df1452a8e5aa77ed3ddeded",
+      "revision": 7,
+      "type": "add-question",
+      "targetIds": [
+        "T1-Q2",
+        "T1"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-561a0cadde64401ba4d4b5f6da2c9a0f",
+      "revision": 7,
+      "type": "add-answer",
+      "targetIds": [
+        "T1-Q2-A1",
+        "T1-Q2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-5c24fc3c3b5445798e0f66bd2c5d8536",
+      "revision": 7,
+      "type": "transition-answer",
+      "targetIds": [
+        "T1-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T1-Q2: Apruebo el contenido — La idea es que el registro como tal, no exista, al menos en estas iteraciones respecto al alcance definido ahora"
+        }
+      },
+      "before": {
+        "id": "T1-Q2-A1",
+        "text": "No existirá registro de usuarios en las iteraciones del alcance curricular actual. Podrá reconsiderarse al ampliar el alcance.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 3",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-7f86c7931aee48c69bada59e35268aaa",
+      "revision": 7,
+      "type": "add-question",
+      "targetIds": [
+        "T2-Q6",
+        "T2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-70dadef3b4da4402b4444a48a65a0696",
+      "revision": 7,
+      "type": "add-answer",
+      "targetIds": [
+        "T2-Q6-A1",
+        "T2-Q6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-3a712b95047d4c988bbfca2032097158",
+      "revision": 7,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q6-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T2-Q6: Apruebo el contenido"
+        }
+      },
+      "before": {
+        "id": "T2-Q6-A1",
+        "text": "Conservar localmente el conocimiento, las intenciones, las proyecciones y el trabajo en curso, permitiendo recuperar una sesión interrumpida sin reconstruirla.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 3",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-0c3ba43fa50c4dc2a83edcd06b5f1bbf",
+      "revision": 7,
+      "type": "add-question",
+      "targetIds": [
+        "T2-Q7",
+        "T2"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-50fca1afb8ba410e8bbed264620a7eec",
+      "revision": 7,
+      "type": "add-answer",
+      "targetIds": [
+        "T2-Q7-A1",
+        "T2-Q7"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-f04fda3219044d3980b3861d7ed2b8e9",
+      "revision": 7,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q7-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T2-Q7: Apruebo el contenido"
+        }
+      },
+      "before": {
+        "id": "T2-Q7-A1",
+        "text": "Permitir exportar e importar el contexto propio de Vitae, preservando su estructura y relaciones. No exigir sincronización mediante servidores de Alive Lab.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 3",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-485626128bf141208567358a2db600ba",
+      "revision": 7,
+      "type": "add-question",
+      "targetIds": [
+        "T3-Q4",
+        "T3"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-49e6a5833ebe46419e2f3d0846e18b38",
+      "revision": 7,
+      "type": "add-answer",
+      "targetIds": [
+        "T3-Q4-A1",
+        "T3-Q4"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-16ed708a6aa24080a686c0dc1f9ab4cf",
+      "revision": 7,
+      "type": "transition-answer",
+      "targetIds": [
+        "T3-Q4-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T3-Q4: Apruebo el contenido — son subintenciones con trayectoria proyectada propia"
+        }
+      },
+      "before": {
+        "id": "T3-Q4-A1",
+        "text": "Sí. Los perfiles y postulaciones específicas son subintenciones con trayectoria proyectada propia; especializar un currículum existente expresa esta operación. Una intención tiene una trayectoria y una trayectoria admite múltiples materializaciones.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 3",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-23cb348defd648b7aed0bf4d11dcf581",
+      "revision": 7,
+      "type": "add-question",
+      "targetIds": [
+        "T5-Q5",
+        "T5"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-2d6ff87bf42640beba7db52c5a08a198",
+      "revision": 7,
+      "type": "add-answer",
+      "targetIds": [
+        "T5-Q5-A1",
+        "T5-Q5"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-67070169e105493da5d024b742e6eef3",
+      "revision": 7,
+      "type": "transition-answer",
+      "targetIds": [
+        "T5-Q5-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T5-Q5: Apruebo el contenido — las dos operaciones fundamentales son la derivación de datos a un proveedor de forma directa, y uso completamente manual"
+        }
+      },
+      "before": {
+        "id": "T5-Q5-A1",
+        "text": "Las operaciones fundamentales admiten realización completamente manual o delegación directa a un proveedor. La ausencia de asistencia no impide utilizar Vitae.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 3",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-53203665ebb9436492311759e56acdce",
+      "revision": 7,
+      "type": "add-question",
+      "targetIds": [
+        "T6-Q3",
+        "T6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-53d0e39acabd45a4ab6d07a87352ca8d",
+      "revision": 7,
+      "type": "add-answer",
+      "targetIds": [
+        "T6-Q3-A1",
+        "T6-Q3"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-37337f372a46415a9a5b47d029929e8a",
+      "revision": 7,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q3-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T6-Q3: Apruebo el contenido"
+        }
+      },
+      "before": {
+        "id": "T6-Q3-A1",
+        "text": "Considerar necesidad, viabilidad técnica, calidad observable y continuidad. Una capacidad deseada no constituye compromiso de publicación. La antigua v1.0 pasa a v0.1 y la antigua v1.1 a v0.2; v0.N son incrementales y v1.0 corresponde a la realización madura de lo que Vitae quiere ser.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 3",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-30ac375a98854e4193f5e4a82711b1e1",
+      "revision": 7,
+      "type": "add-question",
+      "targetIds": [
+        "T6-Q4",
+        "T6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-099162d7654048f98950e09bc0e0d328",
+      "revision": 7,
+      "type": "add-answer",
+      "targetIds": [
+        "T6-Q4-A1",
+        "T6-Q4"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-1952b7bc5bc745d39e5058fa88256b97",
+      "revision": 7,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q4-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T6-Q4: Apruebo el contenido"
+        }
+      },
+      "before": {
+        "id": "T6-Q4-A1",
+        "text": "Ofrecer gratuitamente las capacidades realizadas, sin limitar exportaciones ni funcionalidades esenciales mediante pagos. Mantener las donaciones como contribuciones voluntarias e independientes del acceso.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 3",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-00d4db4697384041bb787a3d0c81cb8f",
+      "revision": 8,
+      "type": "add-consequence",
+      "targetIds": [
+        "C1",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-cdce1fe28ccf4c909ffc4f6837f96ea3",
+      "revision": 8,
+      "type": "transition-consequence",
+      "targetIds": [
+        "C1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Consolidación aprobada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: C1: Apruebo la consolidación"
+        }
+      },
+      "before": {
+        "id": "C1",
+        "proposal": "Ausencia de registro de usuarios en el alcance curricular actual; reconsiderable ante ampliación material.",
+        "originAnswerIds": [
+          "T1-Q2-A1",
+          "T6-Q4-A1"
+        ],
+        "affectedTopicIds": [
+          "T1",
+          "T6"
+        ],
+        "state": "Pending",
+        "dependsOn": []
+      }
+    },
+    {
+      "id": "event-8cf87fc46ed642608c7beaa89e0d2657",
+      "revision": 8,
+      "type": "add-consequence",
+      "targetIds": [
+        "C2",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-a29841c175294b59b7d325e66bb87923",
+      "revision": 8,
+      "type": "transition-consequence",
+      "targetIds": [
+        "C2"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Consolidación aprobada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: C2: Apruebo la consolidación"
+        }
+      },
+      "before": {
+        "id": "C2",
+        "proposal": "Perfiles y postulaciones específicas son subintenciones con trayectorias proyectadas propias; especializar un currículum expresa esta operación.",
+        "originAnswerIds": [
+          "T3-Q1-A1",
+          "T3-Q2-A1",
+          "T3-Q3-A1",
+          "T3-Q4-A1"
+        ],
+        "affectedTopicIds": [
+          "T3"
+        ],
+        "state": "Pending",
+        "dependsOn": []
+      }
+    },
+    {
+      "id": "event-c6cd89555f564a2694e39054c852bc06",
+      "revision": 8,
+      "type": "add-consequence",
+      "targetIds": [
+        "C3",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-08a0335f75ff474f82da1d4cc3e40e1f",
+      "revision": 8,
+      "type": "transition-consequence",
+      "targetIds": [
+        "C3"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Consolidación aprobada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: C3: Apruebo la consolidación — Ojo, porque el CV extenso y el CV breve en sí serían subintenciones"
+        }
+      },
+      "before": {
+        "id": "C3",
+        "proposal": "Una trayectoria admite múltiples materializaciones. CV breve y extenso son subintenciones diferenciadas; PDF y DOCX son materializaciones de la misma trayectoria.",
+        "originAnswerIds": [
+          "T4-Q1-A1",
+          "T4-Q2-A1",
+          "T4-Q3-A1",
+          "T4-Q4-A1",
+          "T3-Q4-A1"
+        ],
+        "affectedTopicIds": [
+          "T3",
+          "T4"
+        ],
+        "state": "Pending",
+        "dependsOn": []
+      }
+    },
+    {
+      "id": "event-504b00d0acd84daca80e8640422ed81c",
+      "revision": 8,
+      "type": "add-consequence",
+      "targetIds": [
+        "C4",
+        "ctx-12ae0066b8b64847aff0179f99c62e25"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-2e28a3c156dc4452bc50996207f2dc32",
+      "revision": 8,
+      "type": "transition-consequence",
+      "targetIds": [
+        "C4"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Consolidación aprobada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: C4: Apruebo la consolidación"
+        }
+      },
+      "before": {
+        "id": "C4",
+        "proposal": "Operación completamente manual o delegación directa a proveedor; automatización incremental según viabilidad.",
+        "originAnswerIds": [
+          "T5-Q1-A1",
+          "T5-Q2-A1",
+          "T5-Q3-A1",
+          "T5-Q5-A1"
+        ],
+        "affectedTopicIds": [
+          "T5"
+        ],
+        "state": "Pending",
+        "dependsOn": []
+      }
+    },
+    {
+      "id": "event-5a62d95c9897410aa2b7a578c83417bc",
+      "revision": 9,
+      "type": "add-question",
+      "targetIds": [
+        "T6-Q5",
+        "T6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-2f34aceb42394855923cfcac37638fd4",
+      "revision": 9,
+      "type": "add-answer",
+      "targetIds": [
+        "T6-Q5-A1",
+        "T6-Q5"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-ecf9326a86894dd2aa2e6ba4ca692031",
+      "revision": 9,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q5-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T6-Q5: Apruebo el contenido — Sabiendo cuales son nuestras selecciones esta tarea puede ser hecha mediante IAs de clasificación, como JEV"
+        }
+      },
+      "before": {
+        "id": "T6-Q5-A1",
+        "text": "Una persona debe poder comenzar desde cero o desde un currículum existente, incorporar su conocimiento profesional y obtener una presentación laboral utilizable. Modelos de clasificación como JEV son candidatos técnicos, no requisitos.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 4",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-eb5399a250c345799c90e210b592bfd9",
+      "revision": 9,
+      "type": "add-question",
+      "targetIds": [
+        "T6-Q6",
+        "T6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-e259212ee8fc42f89e439b1175d3e9f3",
+      "revision": 9,
+      "type": "add-answer",
+      "targetIds": [
+        "T6-Q6-A1",
+        "T6-Q6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-6f93d65b6fb84aac87884ee765bc60e2",
+      "revision": 9,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q6-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T6-Q6: Apruebo el contenido"
+        }
+      },
+      "before": {
+        "id": "T6-Q6-A1",
+        "text": "Una persona debe poder especializar una presentación existente para otra intención laboral sin volver a introducir el conocimiento que ya aportó.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 4",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-fe338f8f749c4de58581af8afdb9a94f",
+      "revision": 9,
+      "type": "add-question",
+      "targetIds": [
+        "T6-Q7",
+        "T6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-86fe22d00e91408ca6f998e1162ff0a6",
+      "revision": 9,
+      "type": "add-answer",
+      "targetIds": [
+        "T6-Q7-A1",
+        "T6-Q7"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-714d3bdc5a7346cbb44f68eca3576594",
+      "revision": 9,
+      "type": "add-answer",
+      "targetIds": [
+        "T6-Q7-A2",
+        "T6-Q7"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-4c30c7042b814c9eb35f675b6110c12b",
+      "revision": 9,
+      "type": "add-answer",
+      "targetIds": [
+        "T6-Q7-A3",
+        "T6-Q7"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-830152ec23bd4cbab579419fb920ce4a",
+      "revision": 9,
+      "type": "add-answer",
+      "targetIds": [
+        "T6-Q7-A4",
+        "T6-Q7"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-986380bb0bc74a4aa3b3711cf4aaf1be",
+      "revision": 9,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q7-A4"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T6-Q7: Apruebo el contenido. No confirmo todavía la suficiencia. (posterior a Mantener pendiente)"
+        }
+      },
+      "before": {
+        "id": "T6-Q7-A4",
+        "text": "Cuando dos trayectorias proyectadas presentan una similitud significativa, Vitae debe facilitar el esclarecimiento de las intenciones correspondientes. Si la persona confirma su equivalencia, deben poder unificarse preservando su continuidad. Si confirma su diferenciación, Vitae debe facilitar la recuperación, incorporación o transformación del conocimiento pertinente para expresar adecuadamente ambas intenciones. La coincidencia residual de sus contenidos es admisible cuando la diferenciación intencional ha sido confirmada.",
+        "author": "Limen",
+        "provenance": "conversation: revisión de T6-Q7",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-2e53c7ba74434efeb3c4ac3f6c954b7d",
+      "revision": 9,
+      "type": "add-question",
+      "targetIds": [
+        "T6-Q8",
+        "T6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-7fbca4e70f624fb8b09b910e4258d1bd",
+      "revision": 9,
+      "type": "add-answer",
+      "targetIds": [
+        "T6-Q8-A1",
+        "T6-Q8"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-d3ffd8100ee8453daccfce3fd9e3b856",
+      "revision": 9,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q8-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T6-Q8: Apruebo el contenido"
+        }
+      },
+      "before": {
+        "id": "T6-Q8-A1",
+        "text": "Utilizar casos laborales reales y comparar el esfuerzo requerido con el proceso habitual de elaboración y mantenimiento curricular. Vitae debe reducirlo de manera observable.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 4",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-6dee4b8f79144fe69e2c10c5b846318e",
+      "revision": 9,
+      "type": "add-question",
+      "targetIds": [
+        "T6-Q9",
+        "T6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-594bbc842b0b43efb878550e08b73c38",
+      "revision": 9,
+      "type": "add-answer",
+      "targetIds": [
+        "T6-Q9-A1",
+        "T6-Q9"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-5801b0406c10413bad2f5f4a46d70a92",
+      "revision": 9,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q9-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T6-Q9: Apruebo el contenido"
+        }
+      },
+      "before": {
+        "id": "T6-Q9-A1",
+        "text": "Una persona debe poder interrumpir su trabajo, recuperarlo posteriormente y trasladarlo a otro dispositivo sin perder conocimiento ni relaciones.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 4",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-35486a8ca6c248d39713215c38c0f530",
+      "revision": 9,
+      "type": "add-question",
+      "targetIds": [
+        "T6-Q10",
+        "T6"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-bdde08df31bb4d86bee39db9ed0eb832",
+      "revision": 9,
+      "type": "add-answer",
+      "targetIds": [
+        "T6-Q10-A1",
+        "T6-Q10"
+      ],
+      "metadata": {
+        "actor": "Limen",
+        "reason": "Reconstrucción retrospectiva de propuestas conversacionales"
+      },
+      "before": {}
+    },
+    {
+      "id": "event-d1d85ef7df3e4ceaae8584648560799a",
+      "revision": 9,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q10-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Contenido aprobado; suficiencia no confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: T6-Q10: Apruebo el contenido"
+        }
+      },
+      "before": {
+        "id": "T6-Q10-A1",
+        "text": "Validar primero que las operaciones fundamentales sean realizables manualmente. Evaluar después las capacidades delegadas mediante experimentos técnicos y funcionales, sin condicionar toda la realización a su disponibilidad.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 4",
+        "state": "Pending",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": []
+      }
+    },
+    {
+      "id": "event-01f286a15e6a44b79ec777d4cf2265ad",
+      "revision": 10,
+      "type": "edit-question",
+      "targetIds": [
+        "T6-Q7"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Distinción aprobada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; Consolidación T6-Q7: Apruebo"
+        }
+      },
+      "before": {
+        "text": "¿Cómo comprobar la independencia de las materializaciones?"
+      }
+    },
+    {
+      "id": "event-0ac9504456044686a19d4c21f710e68c",
+      "revision": 10,
+      "type": "edit-answer",
+      "targetIds": [
+        "T6-Q7-A4"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Distinción aprobada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; Consolidación T6-Q7: Apruebo"
+        }
+      },
+      "before": {
+        "text": "Cuando dos trayectorias proyectadas presentan una similitud significativa, Vitae debe facilitar el esclarecimiento de las intenciones correspondientes. Si la persona confirma su equivalencia, deben poder unificarse preservando su continuidad. Si confirma su diferenciación, Vitae debe facilitar la recuperación, incorporación o transformación del conocimiento pertinente para expresar adecuadamente ambas intenciones. La coincidencia residual de sus contenidos es admisible cuando la diferenciación intencional ha sido confirmada."
+      }
+    },
+    {
+      "id": "event-f5658c92ce7d4f928fbb473c3e66459d",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T1-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T1: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T1-Q1-A1",
+        "text": "Crear una primera presentación, mantenerla y adaptarla a perfiles u oportunidades diferentes, incluyendo otros idiomas.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-785d489723c4488dafd95de5d12adfa4",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T1-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T1: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T1-Q2-A1",
+        "text": "No existirá registro de usuarios en las iteraciones del alcance curricular actual. Podrá reconsiderarse al ampliar el alcance.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 3",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T1-Q2: Apruebo el contenido — La idea es que el registro como tal, no exista, al menos en estas iteraciones respecto al alcance definido ahora"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-11a36582b8654a53a84b89ba687e5093",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T2: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T2-Q1-A1",
+        "text": "Ofrecer captura guiada y edición libre de datos de contacto, experiencia, formación, habilidades, idiomas y secciones adicionales, conservando conocimiento reutilizable en la trayectoria.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-48e90520c4ff4ede96a6f1f8e85ae7df",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T2: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T2-Q2-A1",
+        "text": "Incorporación manual, estructurada y asistida desde currículums existentes y textos libres mediante propuestas revisables.",
+        "author": "Hernán",
+        "provenance": "conversation: T2-Q2 C",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Aceptación explícita de C sin confirmar suficiencia",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T2-Q2: C — Estoy deacuerdo con esto"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-abd3fbfdbed44d54bc17035d2c181ee0",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q3-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T2: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T2-Q3-A1",
+        "text": "Incorporarlo a la ascendencia pertinente o derivar desde un ancestro suficiente; distinguir hechos nuevos de reformulaciones.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P43,P44; propuesta de alcance MVP",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-6efa4b0282e44b7e93b9750c8c043138",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q4-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T2: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T2-Q4-A1",
+        "text": "Detectar impactos en ambas direcciones y proponer reconciliación revisable, sin imponer toda novedad a todas las ramas.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P48,P50; propuesta de alcance MVP",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-f17a7a80c93e41a79550bb7fdefa0820",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q5-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T2: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T2-Q5-A1",
+        "text": "Importar archivos propios de Vitae, recuperar texto desde PDF y DOCX, y permitir pegar texto libre. La interpretación del contenido recuperado debe ser revisable.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 2",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T2-Q5: Apruebo el contenido"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-38277946df834ed9ab2fa8cd9d558552",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q6-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T2: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T2-Q6-A1",
+        "text": "Conservar localmente el conocimiento, las intenciones, las proyecciones y el trabajo en curso, permitiendo recuperar una sesión interrumpida sin reconstruirla.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 3",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T2-Q6: Apruebo el contenido"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-b35f08fba8014843871f97f149299fdb",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T2-Q7-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T2: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T2-Q7-A1",
+        "text": "Permitir exportar e importar el contexto propio de Vitae, preservando su estructura y relaciones. No exigir sincronización mediante servidores de Alive Lab.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 3",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T2-Q7: Apruebo el contenido"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-48e80af28d6443c3a365390fa52d9929",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T3-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T3: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T3-Q1-A1",
+        "text": "Derivar una trayectoria orientada por una intención laboral, seleccionar, omitir, reorganizar y reformular conocimiento sin reingresarlo ni alterar inadvertidamente la fuente.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-38dcb1a4fe614031b279df2221f4e5ed",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T3-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T3: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T3-Q2-A1",
+        "text": "Permitir texto libre y estructura opcional, incluyendo perfil, oportunidad u objetivo; reutilizar una intención previa o derivar otra.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P36,P37,P39; propuesta de alcance MVP",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-726f575926d84447bf1ee1873dea9aea",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T3-Q3-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T3: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T3-Q3-A1",
+        "text": "Sí. Permitir aportar la descripción de una oferta laboral y utilizarla para orientar la selección y reformulación de conocimiento existente, sin inventar competencias o experiencias.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 2",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T3-Q3: Apruebo el contenido"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-4bfd1e1b205942cda20248accdbbe4ea",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T3-Q4-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T3: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T3-Q4-A1",
+        "text": "Sí. Los perfiles y postulaciones específicas son subintenciones con trayectoria proyectada propia; especializar un currículum existente expresa esta operación. Una intención tiene una trayectoria y una trayectoria admite múltiples materializaciones.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 3",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T3-Q4: Apruebo el contenido — son subintenciones con trayectoria proyectada propia"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-10d423f76072484ca78001f75ea2e234",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T4-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T4: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T4-Q1-A1",
+        "text": "Permitir elegir y cambiar plantillas, ordenar secciones y ajustar presentación visual sin perder contenido; ofrecer previsualización y exportación PDF y texto.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-templates; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-894ab9f162484e40b3ef7841999eda2f",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T4-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T4: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T4-Q2-A1",
+        "text": "Permitir cambiar representación visual sin alterar el conocimiento; materializar copias independientes de la trayectoria.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P41,P42; propuesta de alcance MVP",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-8f7fb7d856e94bd89ae199292c3440a3",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T4-Q3-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T4: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T4-Q3-A1",
+        "text": "PDF para presentación final, DOCX para edición externa y texto plano para reutilización en formularios y plataformas laborales. Separadamente, permitir exportar el conocimiento en un formato portable propio de Vitae.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 2",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T4-Q3: Apruebo el contenido"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-0f95b2fc93ac433faf286e1c043220fb",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T4-Q4-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T4: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T4-Q4-A1",
+        "text": "Ofrecer un conjunto reducido de plantillas, configuraciones de tipografía, colores, orden de secciones y distribución. Priorizar legibilidad y calidad sobre cantidad de diseños.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 2",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T4-Q4: Apruebo el contenido"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-16f3b7e12e604033a42becdb0098c4a7",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T4-Q5-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T4: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T4-Q5-A1",
+        "text": "Sí. Ofrecer al menos una representación curricular con estructura sencilla, texto extraíble y orden de lectura coherente, sin prometer compatibilidad universal ni puntuaciones arbitrarias.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 2",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T4-Q5: Apruebo el contenido"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-b8d94a8ed7344154a1fff6d753f8d2e9",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T4-Q6-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T4: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T4-Q6-A1",
+        "text": "Sí. Considerarlas una representación complementaria de la intención laboral, derivada del conocimiento existente y adaptable a una oportunidad concreta.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 2",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T4-Q6: Apruebo el contenido"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-111276781ebf4c8193e7e3e1faf8d954",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T5-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T5: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T5-Q1-A1",
+        "text": "Ofrecer sugerencias editables, resumen, traducción y revisión de contenido, sin inventar hechos ni sustituir la aprobación personal.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-editor; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-e96921c3376a4258af68e6515e4200d7",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T5-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T5: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T5-Q2-A1",
+        "text": "Permitir edición manual sin IA, revisar propuestas antes de incorporarlas y decidir qué información comparte externamente.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P4,P8,P51,P54; propuesta de alcance MVP",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-789319db380b445d82f8c8623ad6399f",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T5-Q3-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T5: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T5-Q3-A1",
+        "text": "Recuperar conocimiento desde textos, sugerir reformulaciones, resumir, traducir, seleccionar contenido pertinente y detectar posibles omisiones o inconsistencias. Todas deben admitir revisión manual. Objetivo incremental sujeto a pruebas de realización técnica, no compromiso íntegro de v0.1.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 2",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T5-Q3: Apruebo el contenido — únicamente como objetivo incremental, cuya selección de características debemos poner a prueba sobre cómo realizarlas técnicamente"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-adc980d2577e428e98ea5a855663f320",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T5-Q5-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T5: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T5-Q5-A1",
+        "text": "Las operaciones fundamentales admiten realización completamente manual o delegación directa a un proveedor. La ausencia de asistencia no impide utilizar Vitae.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 3",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T5-Q5: Apruebo el contenido — las dos operaciones fundamentales son la derivación de datos a un proveedor de forma directa, y uso completamente manual"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-782fc7091ce845b696d7ffe0fd87da8e",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q1-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T6-Q1-A1",
+        "text": "Completar el recorrido desde conocimiento aportado hasta currículum utilizable, reutilizarlo para otra intención y mantener acceso gratuito; evaluar esfuerzo real y no cantidad de plantillas.",
+        "author": "Limen",
+        "provenance": "Propuesta: zety-prices; orientación confirmada de Vitae. No implica aprobación.",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aceptado explícitamente; suficiencia no confirmada.",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: aceptación de T1-Q1 a T6-Q1, sin confirmar suficiencia"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-1b81dacc5a14448ba54437084cda68e5",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q2-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T6-Q2-A1",
+        "text": "Conservar conocimiento, intenciones y relaciones de derivación de forma recuperable, sin reducirlos al formato curricular ni exigir futuras funcionalidades.",
+        "author": "Limen",
+        "provenance": "docs/sources/initial-definition.json: P32,P41,P43; propuesta de alcance MVP",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: Revisión del grupo 1; seis aprobaciones explícitas, no confirmo todavía la suficiencia."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-e0323b9be6b54fac886b9b9b2e661d86",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q3-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T6-Q3-A1",
+        "text": "Considerar necesidad, viabilidad técnica, calidad observable y continuidad. Una capacidad deseada no constituye compromiso de publicación. La antigua v1.0 pasa a v0.1 y la antigua v1.1 a v0.2; v0.N son incrementales y v1.0 corresponde a la realización madura de lo que Vitae quiere ser.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 3",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T6-Q3: Apruebo el contenido"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-0c0041791b0244199466a5e3bbcb7dcd",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q4-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T6-Q4-A1",
+        "text": "Ofrecer gratuitamente las capacidades realizadas, sin limitar exportaciones ni funcionalidades esenciales mediante pagos. Mantener las donaciones como contribuciones voluntarias e independientes del acceso.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 3",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T6-Q4: Apruebo el contenido"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-11964d442f044682836f046ef9322d9a",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q5-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T6-Q5-A1",
+        "text": "Una persona debe poder comenzar desde cero o desde un currículum existente, incorporar su conocimiento profesional y obtener una presentación laboral utilizable. Modelos de clasificación como JEV son candidatos técnicos, no requisitos.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 4",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T6-Q5: Apruebo el contenido — Sabiendo cuales son nuestras selecciones esta tarea puede ser hecha mediante IAs de clasificación, como JEV"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-bcac7ba9f8dc4ea8a6ae6a345dd27e82",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q6-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T6-Q6-A1",
+        "text": "Una persona debe poder especializar una presentación existente para otra intención laboral sin volver a introducir el conocimiento que ya aportó.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 4",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T6-Q6: Apruebo el contenido"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-398f47ccc43f48c4aaf8bf2d43f6af50",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q7-A4"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T6-Q7-A4",
+        "text": "Independencia de materialización: generar PDF, DOCX u otras representaciones de una misma trayectoria sin modificar su conocimiento ni crear nuevas intenciones. Reconciliación de intenciones: Cuando dos trayectorias proyectadas presentan una similitud significativa, Vitae debe facilitar el esclarecimiento de las intenciones correspondientes. Si la persona confirma su equivalencia, deben poder unificarse preservando su continuidad. Si confirma su diferenciación, Vitae debe facilitar la recuperación, incorporación o transformación del conocimiento pertinente para expresar adecuadamente ambas intenciones. La coincidencia residual de sus contenidos es admisible cuando la diferenciación intencional ha sido confirmada.",
+        "author": "Limen",
+        "provenance": "conversation: revisión de T6-Q7",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T6-Q7: Apruebo el contenido. No confirmo todavía la suficiencia. (posterior a Mantener pendiente)"
+            }
+          },
+          {
+            "field": "text",
+            "before": "Cuando dos trayectorias proyectadas presentan una similitud significativa, Vitae debe facilitar el esclarecimiento de las intenciones correspondientes. Si la persona confirma su equivalencia, deben poder unificarse preservando su continuidad. Si confirma su diferenciación, Vitae debe facilitar la recuperación, incorporación o transformación del conocimiento pertinente para expresar adecuadamente ambas intenciones. La coincidencia residual de sus contenidos es admisible cuando la diferenciación intencional ha sido confirmada.",
+            "reason": "Distinción aprobada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: Revisión final de Semantic Pressure de Vitae; Consolidación T6-Q7: Apruebo"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-40c1bd45efb145c890ac0895e18fcec0",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q8-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T6-Q8-A1",
+        "text": "Utilizar casos laborales reales y comparar el esfuerzo requerido con el proceso habitual de elaboración y mantenimiento curricular. Vitae debe reducirlo de manera observable.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 4",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T6-Q8: Apruebo el contenido"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-478aa62cb3bf4feda75a8a5abbe4d622",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q9-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T6-Q9-A1",
+        "text": "Una persona debe poder interrumpir su trabajo, recuperarlo posteriormente y trasladarlo a otro dispositivo sin perder conocimiento ni relaciones.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 4",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T6-Q9: Apruebo el contenido"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-4eb1193d6e0b4ff9a5641233317486c2",
+      "revision": 10,
+      "type": "transition-answer",
+      "targetIds": [
+        "T6-Q10-A1"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Suficiencia del tema confirmada",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; T6: Confirmo suficiencia"
+        }
+      },
+      "before": {
+        "id": "T6-Q10-A1",
+        "text": "Validar primero que las operaciones fundamentales sean realizables manualmente. Evaluar después las capacidades delegadas mediante experimentos técnicos y funcionales, sin condicionar toda la realización a su disponibilidad.",
+        "author": "Limen",
+        "provenance": "conversation: grupo 4",
+        "state": "Partial",
+        "effect": "answersQuestion",
+        "citations": [],
+        "history": [
+          {
+            "field": "state",
+            "before": "Pending",
+            "reason": "Contenido aprobado; suficiencia no confirmada",
+            "actor": "Hernán",
+            "approval": {
+              "by": "Hernán",
+              "reference": "conversation: T6-Q10: Apruebo el contenido"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "event-d73cbe8304fe4d4a827acc73cba3f26b",
+      "revision": 10,
+      "type": "transition-activity",
+      "targetIds": [
+        "activity-b37a7613e73c40ef87c12703c61f2806"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Cierre autorizado tras consolidación",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; Cierre: Autorizo cierre si se resuelven las observaciones"
+        }
+      },
+      "before": {
+        "id": "activity-b37a7613e73c40ef87c12703c61f2806",
+        "phase": "exploring"
+      }
+    },
+    {
+      "id": "event-4dcd8a81bc664b6b9d826bffc441bd2a",
+      "revision": 11,
+      "type": "transition-activity",
+      "targetIds": [
+        "activity-b37a7613e73c40ef87c12703c61f2806"
+      ],
+      "metadata": {
+        "actor": "Hernán",
+        "reason": "Cierre autorizado tras consolidación",
+        "approval": {
+          "by": "Hernán",
+          "reference": "conversation: Revisión final de Semantic Pressure de Vitae; Cierre: Autorizo cierre si se resuelven las observaciones"
+        }
+      },
+      "before": {
+        "id": "activity-b37a7613e73c40ef87c12703c61f2806",
+        "phase": "closureProposed"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "zety-editor",
+      "uri": "https://zety.es/curriculum-online",
+      "role": "Referencia externa de funcionalidades anunciadas, consultada el 2026-12-23"
+    },
+    {
+      "id": "zety-templates",
+      "uri": "https://zety.es/plantilla-curriculum",
+      "role": "Referencia externa de funcionalidades anunciadas, consultada el 2026-12-23"
+    },
+    {
+      "id": "zety-prices",
+      "uri": "https://zety.es/precios",
+      "role": "Referencia externa de funcionalidades anunciadas, consultada el 2026-12-23"
+    }
+  ]
+}

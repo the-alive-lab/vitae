@@ -1,0 +1,238 @@
+{
+  "artifact": {
+    "id": "functional-acceptance",
+    "kind": "document",
+    "targetId": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+  },
+  "continuity": "Iniciativa curricular de Vitae: functional-acceptance",
+  "questions": [],
+  "references": [],
+  "responsibility": {
+    "definition": {
+      "blob": "462d0062388dc8a5c28db2d2746cee2731ded448",
+      "path": "documents/criterion-document.yml"
+    },
+    "question": {
+      "id": "criterion",
+      "text": "¿Bajo qué criterios evaluamos esto?"
+    },
+    "target": "vitae",
+    "type": "criterion"
+  },
+  "revision": 2,
+  "rootAnswer": {
+    "fragments": [
+      {
+        "id": "53c58762-65da-4eea-9195-32cd68a6eca6",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T6",
+                "pointer": "/topics/5"
+              },
+              {
+                "id": "T6-Q1",
+                "pointer": "/topics/5/questions/0"
+              },
+              {
+                "id": "T6-Q1-A1",
+                "pointer": "/topics/5/questions/0/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/5/questions/0/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Una realización funcional suficiente completa el recorrido desde el conocimiento aportado hasta un currículum utilizable, permite reutilizarlo para otra intención y mantiene el acceso gratuito. La evaluación considera el esfuerzo real, no la cantidad de plantillas."
+      },
+      {
+        "id": "e9fc27bc-7b83-4bca-bd0f-32aabb1ea149",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T6",
+                "pointer": "/topics/5"
+              },
+              {
+                "id": "T6-Q2",
+                "pointer": "/topics/5/questions/1"
+              },
+              {
+                "id": "T6-Q2-A1",
+                "pointer": "/topics/5/questions/1/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/5/questions/1/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Conservar conocimiento, intenciones y relaciones de derivación de forma recuperable, sin reducirlos al formato curricular ni exigir futuras funcionalidades."
+      },
+      {
+        "id": "2d255e3c-76f7-452a-a03f-62aec0419126",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T6",
+                "pointer": "/topics/5"
+              },
+              {
+                "id": "T6-Q5",
+                "pointer": "/topics/5/questions/4"
+              },
+              {
+                "id": "T6-Q5-A1",
+                "pointer": "/topics/5/questions/4/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/5/questions/4/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Una persona debe poder comenzar desde cero o desde un currículum existente, incorporar su conocimiento profesional y obtener una presentación laboral utilizable. Modelos de clasificación como JEV son candidatos técnicos, no requisitos."
+      },
+      {
+        "id": "bef43e4c-7f07-4b97-bf07-835912a887d8",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T6",
+                "pointer": "/topics/5"
+              },
+              {
+                "id": "T6-Q6",
+                "pointer": "/topics/5/questions/5"
+              },
+              {
+                "id": "T6-Q6-A1",
+                "pointer": "/topics/5/questions/5/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/5/questions/5/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Una persona debe poder especializar una presentación existente para otra intención laboral sin volver a introducir el conocimiento que ya aportó."
+      },
+      {
+        "id": "a5549c15-2442-4b9a-8ed1-63d528a03e65",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T6",
+                "pointer": "/topics/5"
+              },
+              {
+                "id": "T6-Q7",
+                "pointer": "/topics/5/questions/6"
+              },
+              {
+                "id": "T6-Q7-A4",
+                "pointer": "/topics/5/questions/6/answers/3"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/5/questions/6/answers/3/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Independencia de materialización: generar PDF, DOCX u otras representaciones de una misma trayectoria sin modificar su conocimiento ni crear nuevas intenciones. Reconciliación de intenciones: Cuando dos trayectorias proyectadas presentan una similitud significativa, Vitae debe facilitar el esclarecimiento de las intenciones correspondientes. Si la persona confirma su equivalencia, deben poder unificarse preservando su continuidad. Si confirma su diferenciación, Vitae debe facilitar la recuperación, incorporación o transformación del conocimiento pertinente para expresar adecuadamente ambas intenciones. La coincidencia residual de sus contenidos es admisible cuando la diferenciación intencional ha sido confirmada."
+      },
+      {
+        "id": "20268b35-7629-4d4c-afe7-83de6f154087",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T6",
+                "pointer": "/topics/5"
+              },
+              {
+                "id": "T6-Q8",
+                "pointer": "/topics/5/questions/7"
+              },
+              {
+                "id": "T6-Q8-A1",
+                "pointer": "/topics/5/questions/7/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/5/questions/7/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Utilizar casos laborales reales y comparar el esfuerzo requerido con el proceso habitual de elaboración y mantenimiento curricular. Vitae debe reducirlo de manera observable."
+      },
+      {
+        "id": "5678fe68-2446-43fb-ad84-82af324d55d2",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T6",
+                "pointer": "/topics/5"
+              },
+              {
+                "id": "T6-Q9",
+                "pointer": "/topics/5/questions/8"
+              },
+              {
+                "id": "T6-Q9-A1",
+                "pointer": "/topics/5/questions/8/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/5/questions/8/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Una persona debe poder interrumpir su trabajo, recuperarlo posteriormente y trasladarlo a otro dispositivo sin perder conocimiento ni relaciones."
+      },
+      {
+        "id": "739332b3-0390-4a51-863d-6505cbb0dc7d",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T6",
+                "pointer": "/topics/5"
+              },
+              {
+                "id": "T6-Q10",
+                "pointer": "/topics/5/questions/9"
+              },
+              {
+                "id": "T6-Q10-A1",
+                "pointer": "/topics/5/questions/9/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/5/questions/9/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Validar primero que las operaciones fundamentales sean realizables manualmente. Evaluar después las capacidades delegadas mediante experimentos técnicos y funcionales, sin condicionar toda la realización a su disponibilidad."
+      }
+    ],
+    "id": "96895a99-215f-4fc7-adb7-3e5c02342e7f"
+  },
+  "rootId": "416e78a1-2479-4268-b222-2f613407e463",
+  "schemaVersion": "1.0.0"
+}

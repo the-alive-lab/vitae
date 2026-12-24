@@ -1,0 +1,27 @@
+name: Documentation sources
+on:
+  push:
+    paths:
+      - 'docs/sources/**'
+      - '.github/workflows/documentation-sources.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package exact sources
+        run: |
+          mkdir -p bundle
+          git archive --format=zip --output=bundle/sources.zip HEAD docs/sources
+          cd bundle
+          sha256sum sources.zip > SHA256SUMS
+          printf '%s\n' "$GITHUB_SHA" > REVISION
+      - uses: actions/upload-artifact@v4
+        with:
+          name: documentation-sources-${{ github.sha }}
+          path: bundle/
+          if-no-files-found: error
+          retention-days: 14
