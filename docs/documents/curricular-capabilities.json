@@ -1,0 +1,620 @@
+{
+  "artifact": {
+    "id": "curricular-capabilities",
+    "kind": "document",
+    "targetId": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+  },
+  "continuity": "Iniciativa curricular de Vitae: curricular-capabilities",
+  "questions": [],
+  "references": [],
+  "responsibility": {
+    "definition": {
+      "blob": "ebc009ede40e9b775eeaf1dff6cad3fc5e4e0654",
+      "path": "documents/behavior-document.yml"
+    },
+    "question": {
+      "id": "behavior",
+      "text": "¿Qué debe ocurrir?"
+    },
+    "target": "vitae",
+    "type": "behavior"
+  },
+  "revision": 3,
+  "rootAnswer": {
+    "fragments": [
+      {
+        "id": "c3d30c8b-b073-4a40-ada3-4600c64b65fd",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T2",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "T2-Q1",
+                "pointer": "/topics/1/questions/0"
+              },
+              {
+                "id": "T2-Q1-A1",
+                "pointer": "/topics/1/questions/0/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/1/questions/0/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Ofrecer captura guiada y edición libre de datos de contacto, experiencia, formación, habilidades, idiomas y secciones adicionales, conservando conocimiento reutilizable en la trayectoria."
+      },
+      {
+        "id": "6497b7d1-7b2d-430b-9b50-fbb2005e2daa",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T2",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "T2-Q2",
+                "pointer": "/topics/1/questions/1"
+              },
+              {
+                "id": "T2-Q2-A1",
+                "pointer": "/topics/1/questions/1/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/1/questions/1/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Incorporación manual, estructurada y asistida desde currículums existentes y textos libres mediante propuestas revisables."
+      },
+      {
+        "id": "01c27c7f-6140-4e7f-8633-1b3c5476e618",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T2",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "T2-Q3",
+                "pointer": "/topics/1/questions/2"
+              },
+              {
+                "id": "T2-Q3-A1",
+                "pointer": "/topics/1/questions/2/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/1/questions/2/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Al editar un currículum, el conocimiento nuevo debe incorporarse a la ascendencia pertinente o derivarse desde un ancestro suficiente; Vitae debe distinguir los hechos nuevos de las reformulaciones."
+      },
+      {
+        "id": "7a7e08e7-7360-4caf-a7a6-8d5de4a9f0e7",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T2",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "T2-Q4",
+                "pointer": "/topics/1/questions/3"
+              },
+              {
+                "id": "T2-Q4-A1",
+                "pointer": "/topics/1/questions/3/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/1/questions/3/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Detectar impactos en ambas direcciones y proponer reconciliación revisable, sin imponer toda novedad a todas las ramas."
+      },
+      {
+        "id": "08668002-26fe-4a67-a5e6-f29229bb7731",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T2",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "T2-Q5",
+                "pointer": "/topics/1/questions/4"
+              },
+              {
+                "id": "T2-Q5-A1",
+                "pointer": "/topics/1/questions/4/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/1/questions/4/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Importar archivos propios de Vitae, recuperar texto desde PDF y DOCX, y permitir pegar texto libre. La interpretación del contenido recuperado debe ser revisable."
+      },
+      {
+        "id": "b5b72144-be40-487e-8542-89469753c7a4",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T2",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "T2-Q6",
+                "pointer": "/topics/1/questions/5"
+              },
+              {
+                "id": "T2-Q6-A1",
+                "pointer": "/topics/1/questions/5/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/1/questions/5/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Conservar localmente el conocimiento, las intenciones, las proyecciones y el trabajo en curso, permitiendo recuperar una sesión interrumpida sin reconstruirla."
+      },
+      {
+        "id": "81be7da6-44a3-4195-9ff5-444458fa8d81",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T2",
+                "pointer": "/topics/1"
+              },
+              {
+                "id": "T2-Q7",
+                "pointer": "/topics/1/questions/6"
+              },
+              {
+                "id": "T2-Q7-A1",
+                "pointer": "/topics/1/questions/6/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/1/questions/6/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Permitir exportar e importar el contexto propio de Vitae, preservando su estructura y relaciones. No exigir sincronización mediante servidores de Alive Lab."
+      },
+      {
+        "id": "16016934-c03f-4f23-87fd-51717fe5adc1",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T3",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "T3-Q1",
+                "pointer": "/topics/2/questions/0"
+              },
+              {
+                "id": "T3-Q1-A1",
+                "pointer": "/topics/2/questions/0/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/2/questions/0/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Derivar una trayectoria orientada por una intención laboral, seleccionar, omitir, reorganizar y reformular conocimiento sin reingresarlo ni alterar inadvertidamente la fuente."
+      },
+      {
+        "id": "47100a0f-a99c-4844-9cb5-00c2c6b963c4",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T3",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "T3-Q2",
+                "pointer": "/topics/2/questions/1"
+              },
+              {
+                "id": "T3-Q2-A1",
+                "pointer": "/topics/2/questions/1/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/2/questions/1/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Permitir texto libre y estructura opcional, incluyendo perfil, oportunidad u objetivo; reutilizar una intención previa o derivar otra."
+      },
+      {
+        "id": "4a3e365b-0508-4630-9a5e-f0c44473c8e8",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T3",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "T3-Q3",
+                "pointer": "/topics/2/questions/2"
+              },
+              {
+                "id": "T3-Q3-A1",
+                "pointer": "/topics/2/questions/2/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/2/questions/2/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Vitae debe permitir que la persona aporte la descripción de una oferta laboral y usarla para orientar la selección y reformulación del conocimiento existente, sin inventar competencias ni experiencias."
+      },
+      {
+        "id": "6bdc4c4e-2095-4028-b338-47a6818215b2",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T3",
+                "pointer": "/topics/2"
+              },
+              {
+                "id": "T3-Q4",
+                "pointer": "/topics/2/questions/3"
+              },
+              {
+                "id": "T3-Q4-A1",
+                "pointer": "/topics/2/questions/3/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/2/questions/3/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          },
+          {
+            "anchors": [
+              {
+                "id": "C3",
+                "pointer": "/pendingConsequences/2"
+              }
+            ],
+            "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+            "kind": "semantic-pressure",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/pendingConsequences/2",
+            "revision": 11,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Los perfiles y postulaciones específicas son subintenciones con trayectoria proyectada propia; especializar un currículum existente expresa esta operación. Una intención tiene una trayectoria. Los CV breves y extensos son subintenciones diferenciadas; PDF y DOCX son materializaciones de una misma trayectoria."
+      },
+      {
+        "id": "32aee04b-40eb-4ef4-b07d-11e45158d6f6",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T4",
+                "pointer": "/topics/3"
+              },
+              {
+                "id": "T4-Q1",
+                "pointer": "/topics/3/questions/0"
+              },
+              {
+                "id": "T4-Q1-A1",
+                "pointer": "/topics/3/questions/0/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/3/questions/0/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Permitir elegir y cambiar plantillas, ordenar secciones y ajustar presentación visual sin perder contenido; ofrecer previsualización y exportación PDF y texto."
+      },
+      {
+        "id": "a8e77254-f4ba-41b9-a44d-3e1697a72ae1",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T4",
+                "pointer": "/topics/3"
+              },
+              {
+                "id": "T4-Q2",
+                "pointer": "/topics/3/questions/1"
+              },
+              {
+                "id": "T4-Q2-A1",
+                "pointer": "/topics/3/questions/1/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/3/questions/1/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Permitir cambiar representación visual sin alterar el conocimiento; materializar copias independientes de la trayectoria."
+      },
+      {
+        "id": "5c8cf9d6-d095-449a-ad28-d3a7097d51c1",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T4",
+                "pointer": "/topics/3"
+              },
+              {
+                "id": "T4-Q3",
+                "pointer": "/topics/3/questions/2"
+              },
+              {
+                "id": "T4-Q3-A1",
+                "pointer": "/topics/3/questions/2/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/3/questions/2/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "PDF para presentación final, DOCX para edición externa y texto plano para reutilización en formularios y plataformas laborales. Separadamente, permitir exportar el conocimiento en un formato portable propio de Vitae."
+      },
+      {
+        "id": "6023a47f-f8c2-4bb8-bce2-37c3b9026499",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T4",
+                "pointer": "/topics/3"
+              },
+              {
+                "id": "T4-Q4",
+                "pointer": "/topics/3/questions/3"
+              },
+              {
+                "id": "T4-Q4-A1",
+                "pointer": "/topics/3/questions/3/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/3/questions/3/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Ofrecer un conjunto reducido de plantillas, configuraciones de tipografía, colores, orden de secciones y distribución. Priorizar legibilidad y calidad sobre cantidad de diseños."
+      },
+      {
+        "id": "a4ad9741-5e1e-451c-a3c4-082789321056",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T4",
+                "pointer": "/topics/3"
+              },
+              {
+                "id": "T4-Q5",
+                "pointer": "/topics/3/questions/4"
+              },
+              {
+                "id": "T4-Q5-A1",
+                "pointer": "/topics/3/questions/4/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/3/questions/4/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Vitae debe ofrecer al menos una representación curricular con estructura sencilla, texto extraíble y orden de lectura coherente, sin prometer compatibilidad universal ni puntuaciones arbitrarias."
+      },
+      {
+        "id": "af555331-c658-4f2a-9c8f-ba85c29aedac",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T4",
+                "pointer": "/topics/3"
+              },
+              {
+                "id": "T4-Q6",
+                "pointer": "/topics/3/questions/5"
+              },
+              {
+                "id": "T4-Q6-A1",
+                "pointer": "/topics/3/questions/5/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/3/questions/5/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Vitae debe considerar las cartas de presentación como una representación complementaria de la intención laboral, derivada del conocimiento existente y adaptable a una oportunidad concreta."
+      },
+      {
+        "id": "4854e4d8-9092-4e91-b854-8e05a38ceaf8",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T5",
+                "pointer": "/topics/4"
+              },
+              {
+                "id": "T5-Q1",
+                "pointer": "/topics/4/questions/0"
+              },
+              {
+                "id": "T5-Q1-A1",
+                "pointer": "/topics/4/questions/0/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/4/questions/0/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Ofrecer sugerencias editables, resumen, traducción y revisión de contenido, sin inventar hechos ni sustituir la aprobación personal."
+      },
+      {
+        "id": "dc1cdad8-2392-4760-a117-a699832c0c59",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T5",
+                "pointer": "/topics/4"
+              },
+              {
+                "id": "T5-Q2",
+                "pointer": "/topics/4/questions/1"
+              },
+              {
+                "id": "T5-Q2-A1",
+                "pointer": "/topics/4/questions/1/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/4/questions/1/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Permitir edición manual sin IA, revisar propuestas antes de incorporarlas y decidir qué información comparte externamente."
+      },
+      {
+        "id": "9d937a95-472f-4366-9b95-e8ca2f48ffa9",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T5",
+                "pointer": "/topics/4"
+              },
+              {
+                "id": "T5-Q3",
+                "pointer": "/topics/4/questions/2"
+              },
+              {
+                "id": "T5-Q3-A1",
+                "pointer": "/topics/4/questions/2/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/4/questions/2/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Recuperar conocimiento desde textos, sugerir reformulaciones, resumir, traducir, seleccionar contenido pertinente y detectar posibles omisiones o inconsistencias. Todas deben admitir revisión manual. Objetivo incremental sujeto a pruebas de realización técnica, no compromiso íntegro de v0.1."
+      },
+      {
+        "id": "e263ad86-51ef-4c87-bbc4-7c6e46c673d9",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T5",
+                "pointer": "/topics/4"
+              },
+              {
+                "id": "T5-Q5",
+                "pointer": "/topics/4/questions/4"
+              },
+              {
+                "id": "T5-Q5-A1",
+                "pointer": "/topics/4/questions/4/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/4/questions/4/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Las operaciones fundamentales admiten realización completamente manual o delegación directa a un proveedor. La ausencia de asistencia no impide utilizar Vitae."
+      },
+      {
+        "id": "49c462d8-b033-41d5-8b9f-9a4a2668f66d",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T6",
+                "pointer": "/topics/5"
+              },
+              {
+                "id": "T6-Q7",
+                "pointer": "/topics/5/questions/6"
+              },
+              {
+                "id": "T6-Q7-A4",
+                "pointer": "/topics/5/questions/6/answers/3"
+              }
+            ],
+            "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+            "kind": "semantic-pressure",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/5/questions/6/answers/3",
+            "revision": 11,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Vitae debe generar distintas representaciones y formatos de una misma trayectoria sin alterar su conocimiento ni crear intenciones innecesarias. Cuando dos trayectorias proyectadas presentan similitud significativa, Vitae debe ayudar a esclarecer sus intenciones. Si la persona confirma que son equivalentes, deben poder unificarse preservando su continuidad; si confirma que son distintas, Vitae debe facilitar la recuperación, incorporación o transformación del conocimiento pertinente. Puede persistir contenido compartido cuando la persona confirma la diferenciación de las intenciones."
+      }
+    ],
+    "id": "a498d985-26bb-493a-8e5c-809b54e0b374"
+  },
+  "rootId": "158067ae-e79f-48a4-9c3b-6d3c0ef67231",
+  "schemaVersion": "1.0.0"
+}

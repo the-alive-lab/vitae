@@ -71,6 +71,26 @@
       "kind": "document",
       "perspective": "objective",
       "target": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+    },
+    "curricular-scope": {
+      "kind": "document",
+      "perspective": "scope",
+      "target": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+    },
+    "functional-acceptance": {
+      "kind": "document",
+      "perspective": "criterion",
+      "target": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+    },
+    "initiative-evolution": {
+      "kind": "document",
+      "perspective": "strategy",
+      "target": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+    },
+    "curricular-capabilities": {
+      "kind": "document",
+      "perspective": "behavior",
+      "target": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
     }
   },
   "ids": {

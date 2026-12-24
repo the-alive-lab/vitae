@@ -1,0 +1,221 @@
+{
+  "artifact": {
+    "id": "curricular-scope",
+    "kind": "document",
+    "targetId": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+  },
+  "continuity": "Delimitar la iniciativa curricular de Vitae",
+  "questions": [],
+  "references": [],
+  "responsibility": {
+    "definition": {
+      "blob": "27c8354118c02c8073948154a4bd38769e037a5c",
+      "path": "documents/scope-document.yml"
+    },
+    "question": {
+      "id": "scope",
+      "text": "¿Hasta dónde llega?"
+    },
+    "target": "vitae",
+    "type": "scope"
+  },
+  "revision": 3,
+  "rootAnswer": {
+    "fragments": [
+      {
+        "id": "b3dcbbf2-7282-4dc7-841e-b0de80da915b",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T1",
+                "pointer": "/topics/0"
+              },
+              {
+                "id": "T1-Q1",
+                "pointer": "/topics/0/questions/0"
+              },
+              {
+                "id": "T1-Q1-A1",
+                "pointer": "/topics/0/questions/0/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/0/questions/0/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Crear una primera presentación, mantenerla y adaptarla a perfiles u oportunidades diferentes, incluyendo otros idiomas."
+      },
+      {
+        "id": "d197e5d9-0131-49e5-a94d-ae77a9086cb7",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T1",
+                "pointer": "/topics/0"
+              },
+              {
+                "id": "T1-Q2",
+                "pointer": "/topics/0/questions/1"
+              },
+              {
+                "id": "T1-Q2-A1",
+                "pointer": "/topics/0/questions/1/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/0/questions/1/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "No existirá registro de usuarios en las iteraciones del alcance curricular actual. Podrá reconsiderarse al ampliar el alcance."
+      },
+      {
+        "id": "11db7aa5-1b78-431f-8341-976d7c63cfb4",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T6",
+                "pointer": "/topics/5"
+              },
+              {
+                "id": "T6-Q3",
+                "pointer": "/topics/5/questions/2"
+              },
+              {
+                "id": "T6-Q3-A1",
+                "pointer": "/topics/5/questions/2/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/5/questions/2/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "La inclusión de capacidades en cada versión v0.N debe considerar la necesidad, la viabilidad técnica, la calidad observable y la continuidad. Una capacidad deseada no constituye compromiso de publicación. La versión definida originalmente como v1.0 pasa a v0.1 y la definida como v1.1 pasa a v0.2; las versiones v0.N son incrementales y v1.0 corresponde a la realización madura de lo que Vitae quiere ser."
+      },
+      {
+        "id": "3a38ffe0-50df-4076-a004-5e20d67c49db",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T6",
+                "pointer": "/topics/5"
+              },
+              {
+                "id": "T6-Q4",
+                "pointer": "/topics/5/questions/3"
+              },
+              {
+                "id": "T6-Q4-A1",
+                "pointer": "/topics/5/questions/3/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/5/questions/3/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Ofrecer gratuitamente las capacidades realizadas, sin limitar exportaciones ni funcionalidades esenciales mediante pagos. Mantener las donaciones como contribuciones voluntarias e independientes del acceso."
+      },
+      {
+        "id": "bb326abe-529e-4d7c-88dc-b0b0166121f1",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T4",
+                "pointer": "/topics/3"
+              },
+              {
+                "id": "T4-Q6",
+                "pointer": "/topics/3/questions/5"
+              },
+              {
+                "id": "T4-Q6-A1",
+                "pointer": "/topics/3/questions/5/answers/0"
+              }
+            ],
+            "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+            "kind": "semantic-pressure",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/3/questions/5/answers/0",
+            "revision": 11,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "La realización inicial debe considerar las cartas de presentación como una representación complementaria de la intención laboral, derivada del conocimiento existente y adaptable a una oportunidad concreta."
+      },
+      {
+        "id": "c973fff9-c65c-42b3-8704-5dc2d5f218f3",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T5",
+                "pointer": "/topics/4"
+              },
+              {
+                "id": "T5-Q4",
+                "pointer": "/topics/4/questions/3"
+              },
+              {
+                "id": "T5-Q4-A1",
+                "pointer": "/topics/4/questions/3/answers/0"
+              }
+            ],
+            "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+            "kind": "semantic-pressure",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/4/questions/3/answers/0",
+            "revision": 11,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Hernán consideró posponer para v0.2 la propuesta de ofrecer observaciones concretas sobre claridad, extensión, coherencia y pertinencia respecto de la intención. No forma parte de v0.1 y su incorporación a v0.2 no queda comprometida. La propuesta excluía una puntuación global que aparentara medir objetivamente el valor profesional."
+      },
+      {
+        "id": "c61d34a9-0df4-4a0e-8350-60dc4ef4f046",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T6",
+                "pointer": "/topics/5"
+              },
+              {
+                "id": "T6-Q2",
+                "pointer": "/topics/5/questions/1"
+              },
+              {
+                "id": "T6-Q2-A1",
+                "pointer": "/topics/5/questions/1/answers/0"
+              }
+            ],
+            "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+            "kind": "semantic-pressure",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/5/questions/1/answers/0",
+            "revision": 11,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Vitae debe conservar conocimiento, intenciones y relaciones de derivación de forma recuperable, sin reducirlos al formato curricular ni exigir futuras funcionalidades."
+      }
+    ],
+    "id": "36defd4a-c560-4809-94ba-cd56b2ae55d1"
+  },
+  "rootId": "ee03c200-425a-4ab0-84b9-9762ea49402c",
+  "schemaVersion": "1.0.0"
+}

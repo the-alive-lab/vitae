@@ -1,0 +1,163 @@
+{
+  "artifact": {
+    "id": "initiative-evolution",
+    "kind": "document",
+    "targetId": "0b85cf2c-3504-4295-9f5c-08180bb3934d"
+  },
+  "continuity": "Iniciativa curricular de Vitae: initiative-evolution",
+  "questions": [],
+  "references": [],
+  "responsibility": {
+    "definition": {
+      "blob": "ae6eaa06268dee28055cc254684abd75e0851e42",
+      "path": "documents/strategy-document.yml"
+    },
+    "question": {
+      "id": "strategy",
+      "text": "¿Cómo pretendemos alcanzar esto?"
+    },
+    "target": "vitae",
+    "type": "strategy"
+  },
+  "revision": 3,
+  "rootAnswer": {
+    "fragments": [
+      {
+        "id": "51355000-77b3-462d-b276-9da4aa2c3faf",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T6",
+                "pointer": "/topics/5"
+              },
+              {
+                "id": "T6-Q3",
+                "pointer": "/topics/5/questions/2"
+              },
+              {
+                "id": "T6-Q3-A1",
+                "pointer": "/topics/5/questions/2/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/5/questions/2/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "La inclusión de capacidades en cada versión v0.N debe considerar la necesidad, la viabilidad técnica, la calidad observable y la continuidad. Una capacidad deseada no constituye compromiso de publicación. La versión definida originalmente como v1.0 pasa a v0.1 y la definida como v1.1 pasa a v0.2; las versiones v0.N son incrementales y v1.0 corresponde a la realización madura de lo que Vitae quiere ser."
+      },
+      {
+        "id": "302001f1-ea67-48f5-8ec1-a6d01c373aee",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T6",
+                "pointer": "/topics/5"
+              },
+              {
+                "id": "T6-Q4",
+                "pointer": "/topics/5/questions/3"
+              },
+              {
+                "id": "T6-Q4-A1",
+                "pointer": "/topics/5/questions/3/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/5/questions/3/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Ofrecer gratuitamente las capacidades realizadas, sin limitar exportaciones ni funcionalidades esenciales mediante pagos. Mantener las donaciones como contribuciones voluntarias e independientes del acceso."
+      },
+      {
+        "id": "fe53fe3d-ce8a-4d6d-89f9-17ee5c9345d0",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T5",
+                "pointer": "/topics/4"
+              },
+              {
+                "id": "T5-Q3",
+                "pointer": "/topics/4/questions/2"
+              },
+              {
+                "id": "T5-Q3-A1",
+                "pointer": "/topics/4/questions/2/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/4/questions/2/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Recuperar conocimiento desde textos, sugerir reformulaciones, resumir, traducir, seleccionar contenido pertinente y detectar posibles omisiones o inconsistencias. Todas deben admitir revisión manual. Objetivo incremental sujeto a pruebas de realización técnica, no compromiso íntegro de v0.1."
+      },
+      {
+        "id": "ab953a9b-dc40-478e-9575-ce7abbeefc27",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T6",
+                "pointer": "/topics/5"
+              },
+              {
+                "id": "T6-Q10",
+                "pointer": "/topics/5/questions/9"
+              },
+              {
+                "id": "T6-Q10-A1",
+                "pointer": "/topics/5/questions/9/answers/0"
+              }
+            ],
+            "kind": "json",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/5/questions/9/answers/0/text",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Validar primero que las operaciones fundamentales sean realizables manualmente. Evaluar después las capacidades delegadas mediante experimentos técnicos y funcionales, sin condicionar toda la realización a su disponibilidad."
+      },
+      {
+        "id": "51bb48c8-6fa4-4cd5-aa5f-d8b7574e9486",
+        "sources": [
+          {
+            "anchors": [
+              {
+                "id": "T5",
+                "pointer": "/topics/4"
+              },
+              {
+                "id": "T5-Q4",
+                "pointer": "/topics/4/questions/3"
+              },
+              {
+                "id": "T5-Q4-A1",
+                "pointer": "/topics/4/questions/3/answers/0"
+              }
+            ],
+            "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+            "kind": "semantic-pressure",
+            "locator": "sources/mvp-definition.json",
+            "pointer": "/topics/4/questions/3/answers/0",
+            "revision": 11,
+            "schemaVersion": "1.0.0",
+            "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+          }
+        ],
+        "text": "Hernán consideró posponer para v0.2 la propuesta de ofrecer observaciones concretas sobre claridad, extensión, coherencia y pertinencia respecto de la intención. No forma parte de v0.1 y su incorporación a v0.2 no queda comprometida. La propuesta excluía una puntuación global que aparentara medir objetivamente el valor profesional."
+      }
+    ],
+    "id": "3f638875-82a5-4b39-b31b-8e50998ade1c"
+  },
+  "rootId": "962bbd6e-592f-4b8a-b522-0c4cebe85594",
+  "schemaVersion": "1.0.0"
+}

@@ -2156,7 +2156,7 @@
     },
     {
       "id": "af71cb74-2221-453b-8540-f240374d56da",
-      "label": "Propuesta rechazada: Ofrecer observaciones concretas sobre claridad, extensión, coherencia y pertinencia respecto de la intención. Evitar una puntuación global que aparente medir objetivamente el valor profesional de la persona.",
+      "label": "Evaluación asistida de claridad, extensión, coherencia y pertinencia: propuesta pospuesta para v0.2, no incluida en v0.1. La propuesta evita una puntuación global del valor profesional.",
       "questionId": "3bf9b8b0-7c81-48d8-a976-b6f237dd0922",
       "sources": [
         {
@@ -2546,7 +2546,7 @@
     },
     {
       "id": "d155ada0-c3bb-46ca-a01b-6ecd728dc5e6",
-      "label": "Sí. Los perfiles y postulaciones específicas son subintenciones con trayectoria proyectada propia; especializar un currículum existente expresa esta operación. Una intención tiene una trayectoria y una trayectoria admite múltiples materializaciones.",
+      "label": "Los perfiles y postulaciones específicas son subintenciones con trayectoria proyectada propia; especializar un currículum existente expresa esta operación. CV breve y extenso son subintenciones diferenciadas; PDF y DOCX son materializaciones de la misma trayectoria.",
       "questionId": "ceb857aa-59ea-499c-b885-fe656a89307e",
       "sources": [
         {
@@ -2568,6 +2568,21 @@
           "kind": "semantic-pressure",
           "locator": "docs/sources/mvp-definition.json",
           "pointer": "/topics/2/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "C3",
+              "pointer": "/pendingConsequences/2"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/pendingConsequences/2",
           "revision": 11,
           "schemaVersion": "1.0.0",
           "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
@@ -3546,6 +3561,1533 @@
         "kind": "artifact",
         "nodeId": "vitae-domain-vocabulary"
       }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "0e46506a-6c0a-4ef2-853d-4eb7019f89fc"
+      },
+      "id": "1e2afba5-0e9c-4791-99bc-138a7152c072",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "orientation-3a24dd8d85a04ec6a94d6d398c2bb86c",
+              "pointer": "/orientation"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/orientation/text",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-scope",
+        "kind": "artifact",
+        "nodeId": "curricular-scope"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "87c80378-4563-4b43-abb1-3f75d64f5c6f"
+      },
+      "id": "cb5b0bcb-f611-4e41-9cf5-b2e154e50f08",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T1",
+              "pointer": "/topics/0"
+            },
+            {
+              "id": "T1-Q1",
+              "pointer": "/topics/0/questions/0"
+            },
+            {
+              "id": "T1-Q1-A1",
+              "pointer": "/topics/0/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/0/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-scope",
+        "kind": "artifact",
+        "nodeId": "curricular-scope"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "cfe8229e-32f0-4001-802b-589dd52fac56"
+      },
+      "id": "9e6d06f9-8d11-463c-998d-5fdb27ef6d5f",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T1",
+              "pointer": "/topics/0"
+            },
+            {
+              "id": "T1-Q2",
+              "pointer": "/topics/0/questions/1"
+            },
+            {
+              "id": "T1-Q2-A1",
+              "pointer": "/topics/0/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/0/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-scope",
+        "kind": "artifact",
+        "nodeId": "curricular-scope"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "a38639f0-3f19-47cd-baad-61e5c5442204"
+      },
+      "id": "f0ed10e8-9b1f-4e2d-9817-67cb1d80c8e4",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q6",
+              "pointer": "/topics/3/questions/5"
+            },
+            {
+              "id": "T4-Q6-A1",
+              "pointer": "/topics/3/questions/5/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/5/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-scope",
+        "kind": "artifact",
+        "nodeId": "curricular-scope"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "af71cb74-2221-453b-8540-f240374d56da"
+      },
+      "id": "1f1d91fe-8940-4520-8d36-90cdd6f46c16",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q4",
+              "pointer": "/topics/4/questions/3"
+            },
+            {
+              "id": "T5-Q4-A1",
+              "pointer": "/topics/4/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-scope",
+        "kind": "artifact",
+        "nodeId": "curricular-scope"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "5b83fed5-bfed-49da-862a-3431a0a09e87"
+      },
+      "id": "0fa0f815-6a99-40a1-8e80-a1f7fb0323dc",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q2",
+              "pointer": "/topics/5/questions/1"
+            },
+            {
+              "id": "T6-Q2-A1",
+              "pointer": "/topics/5/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-scope",
+        "kind": "artifact",
+        "nodeId": "curricular-scope"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "2c4f7109-bb49-4032-811f-a1770921b8ab"
+      },
+      "id": "1b307b17-067b-4327-a418-2e3ed5e6753c",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q4",
+              "pointer": "/topics/5/questions/3"
+            },
+            {
+              "id": "T6-Q4-A1",
+              "pointer": "/topics/5/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-scope",
+        "kind": "artifact",
+        "nodeId": "curricular-scope"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "fddb03f4-7024-4777-8d10-d41c9f3dda3f"
+      },
+      "id": "e87db369-def1-4d90-b3a6-5acd73e14471",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q1",
+              "pointer": "/topics/1/questions/0"
+            },
+            {
+              "id": "T2-Q1-A1",
+              "pointer": "/topics/1/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "b6ae8555-6e3e-4e5b-84bb-d3d19a062ad6"
+      },
+      "id": "0a171c56-79ce-4883-b493-f33226d2eb85",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q2",
+              "pointer": "/topics/1/questions/1"
+            },
+            {
+              "id": "T2-Q2-A1",
+              "pointer": "/topics/1/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "c62f84ac-c525-4903-a81b-d25afe16dbd0"
+      },
+      "id": "8963f5c3-97cc-4df0-ba56-b9a23077824a",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q3",
+              "pointer": "/topics/1/questions/2"
+            },
+            {
+              "id": "T2-Q3-A1",
+              "pointer": "/topics/1/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "1689e76c-07f9-4037-bd00-1c1a74046860"
+      },
+      "id": "702e4cd8-44b1-48ea-84f3-3e0fd6c9ad31",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q4",
+              "pointer": "/topics/1/questions/3"
+            },
+            {
+              "id": "T2-Q4-A1",
+              "pointer": "/topics/1/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "41eaf330-4bcd-4937-a736-2c44cca41d30"
+      },
+      "id": "a1260700-022d-4c2d-a3b4-841f973f5bc0",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q5",
+              "pointer": "/topics/1/questions/4"
+            },
+            {
+              "id": "T2-Q5-A1",
+              "pointer": "/topics/1/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "78a66af5-b523-4e15-b5d5-bcd2d4965f18"
+      },
+      "id": "74dda4ea-32bb-4561-8bae-5d3ab4443868",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q6",
+              "pointer": "/topics/1/questions/5"
+            },
+            {
+              "id": "T2-Q6-A1",
+              "pointer": "/topics/1/questions/5/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/5/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "a5051273-39a6-4950-bbdb-f91d81e939e3"
+      },
+      "id": "434404b4-7d9f-4e54-b657-035804c56b03",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T2",
+              "pointer": "/topics/1"
+            },
+            {
+              "id": "T2-Q7",
+              "pointer": "/topics/1/questions/6"
+            },
+            {
+              "id": "T2-Q7-A1",
+              "pointer": "/topics/1/questions/6/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/1/questions/6/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "d8e022d3-4979-430a-b114-e1793726d3f5"
+      },
+      "id": "d6e5474b-846a-47fd-8559-890730466767",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q1",
+              "pointer": "/topics/2/questions/0"
+            },
+            {
+              "id": "T3-Q1-A1",
+              "pointer": "/topics/2/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "f6fef54e-b38c-4446-881c-d6f0d51715a1"
+      },
+      "id": "96e1d5b9-e423-41bc-bb3b-8172f0a8cd8a",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q2",
+              "pointer": "/topics/2/questions/1"
+            },
+            {
+              "id": "T3-Q2-A1",
+              "pointer": "/topics/2/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "22096358-38bc-41db-a135-eeaf3f98e290"
+      },
+      "id": "80801aac-b584-4969-a28f-01017c84118d",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q3",
+              "pointer": "/topics/2/questions/2"
+            },
+            {
+              "id": "T3-Q3-A1",
+              "pointer": "/topics/2/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "d155ada0-c3bb-46ca-a01b-6ecd728dc5e6"
+      },
+      "id": "bf90f41f-08eb-4f5f-9bbc-81f271954913",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T3",
+              "pointer": "/topics/2"
+            },
+            {
+              "id": "T3-Q4",
+              "pointer": "/topics/2/questions/3"
+            },
+            {
+              "id": "T3-Q4-A1",
+              "pointer": "/topics/2/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/2/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        },
+        {
+          "anchors": [
+            {
+              "id": "C3",
+              "pointer": "/pendingConsequences/2"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/pendingConsequences/2",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "38626b8b-cc9d-4810-95dd-53bfdc19a0a5"
+      },
+      "id": "0e0e419a-8fbd-49cf-a08c-70b9d80a3225",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q1",
+              "pointer": "/topics/3/questions/0"
+            },
+            {
+              "id": "T4-Q1-A1",
+              "pointer": "/topics/3/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "84a72ebe-eb92-4c43-b535-38d5e002796f"
+      },
+      "id": "9086b6e5-f99d-4136-91fc-04c21ba2c5cf",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q2",
+              "pointer": "/topics/3/questions/1"
+            },
+            {
+              "id": "T4-Q2-A1",
+              "pointer": "/topics/3/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "a9b30cd3-b8a8-4c2f-a065-e1b7f75ff4a5"
+      },
+      "id": "23e561c8-9fd9-4a1a-b94f-f1fa5583398e",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q3",
+              "pointer": "/topics/3/questions/2"
+            },
+            {
+              "id": "T4-Q3-A1",
+              "pointer": "/topics/3/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "8d36e2e1-4a3c-49f5-bdd9-4546df814109"
+      },
+      "id": "3e9d6196-309c-4257-954e-db31f7c72201",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q4",
+              "pointer": "/topics/3/questions/3"
+            },
+            {
+              "id": "T4-Q4-A1",
+              "pointer": "/topics/3/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "c4642475-7192-4a01-a8b3-1918abd1f52a"
+      },
+      "id": "7fd2b73c-2c30-4ba4-b3c1-4a50ef3ed862",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T4",
+              "pointer": "/topics/3"
+            },
+            {
+              "id": "T4-Q5",
+              "pointer": "/topics/3/questions/4"
+            },
+            {
+              "id": "T4-Q5-A1",
+              "pointer": "/topics/3/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/3/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "1dd24828-7aac-4c0d-bb8b-cc9f242fda01"
+      },
+      "id": "78d0fa62-8ab4-4951-ab3e-6e51c7911ebb",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q1",
+              "pointer": "/topics/4/questions/0"
+            },
+            {
+              "id": "T5-Q1-A1",
+              "pointer": "/topics/4/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "983a6eab-ace6-4eac-ad07-d38f42278b90"
+      },
+      "id": "86f6a867-a349-459f-9206-3bf4d4d95008",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q2",
+              "pointer": "/topics/4/questions/1"
+            },
+            {
+              "id": "T5-Q2-A1",
+              "pointer": "/topics/4/questions/1/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/1/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "8bf1954a-d48a-40ea-8285-38ccf37b99a3"
+      },
+      "id": "6d77c85a-6e99-4bff-be99-ce96f07a987f",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q3",
+              "pointer": "/topics/4/questions/2"
+            },
+            {
+              "id": "T5-Q3-A1",
+              "pointer": "/topics/4/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "f746adcb-8b72-4d26-872f-b207ae845ea5"
+      },
+      "id": "a8586a12-8c6c-4746-b8a4-1161ba6cd73e",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q5",
+              "pointer": "/topics/4/questions/4"
+            },
+            {
+              "id": "T5-Q5-A1",
+              "pointer": "/topics/4/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "89bd3010-9c6c-4da5-9c7a-9829f98fd39f"
+      },
+      "id": "082ea73d-ae1d-47b0-a1bd-6b7bf3855a9a",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q7",
+              "pointer": "/topics/5/questions/6"
+            },
+            {
+              "id": "T6-Q7-A4",
+              "pointer": "/topics/5/questions/6/answers/3"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/6/answers/3",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "curricular-capabilities",
+        "kind": "artifact",
+        "nodeId": "curricular-capabilities"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "fa569a8f-ec92-4d1b-a0dc-d73fec8cc4d8"
+      },
+      "id": "2168fd5a-0194-4b80-b208-b73adfea1cee",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q1",
+              "pointer": "/topics/5/questions/0"
+            },
+            {
+              "id": "T6-Q1-A1",
+              "pointer": "/topics/5/questions/0/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/0/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "functional-acceptance",
+        "kind": "artifact",
+        "nodeId": "functional-acceptance"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "5888b964-99f4-4d18-9a33-9e459afdeee1"
+      },
+      "id": "81aa9749-7168-4cd5-ae3e-36a1981520fb",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q5",
+              "pointer": "/topics/5/questions/4"
+            },
+            {
+              "id": "T6-Q5-A1",
+              "pointer": "/topics/5/questions/4/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/4/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "functional-acceptance",
+        "kind": "artifact",
+        "nodeId": "functional-acceptance"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "0478ebfb-8098-4e69-b1e5-a4f16fc24e3d"
+      },
+      "id": "036d0d7a-f75a-4ee1-a1c1-f80d65524a86",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q6",
+              "pointer": "/topics/5/questions/5"
+            },
+            {
+              "id": "T6-Q6-A1",
+              "pointer": "/topics/5/questions/5/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/5/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "functional-acceptance",
+        "kind": "artifact",
+        "nodeId": "functional-acceptance"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "b2f82aec-ebb7-4e53-8891-2873480de3a8"
+      },
+      "id": "4635c6e3-fcca-4578-9f55-c86354891b83",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q8",
+              "pointer": "/topics/5/questions/7"
+            },
+            {
+              "id": "T6-Q8-A1",
+              "pointer": "/topics/5/questions/7/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/7/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "functional-acceptance",
+        "kind": "artifact",
+        "nodeId": "functional-acceptance"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "94b68996-788f-4abd-a050-6fe1237912c9"
+      },
+      "id": "c49ee27d-82ed-491e-a9f0-e4632919b454",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q9",
+              "pointer": "/topics/5/questions/8"
+            },
+            {
+              "id": "T6-Q9-A1",
+              "pointer": "/topics/5/questions/8/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/8/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "functional-acceptance",
+        "kind": "artifact",
+        "nodeId": "functional-acceptance"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "2384037b-a50b-467b-b774-5d3bfcc2e7c1"
+      },
+      "id": "e1e1c4ad-c95b-45c2-a949-fdbe2f3b0f22",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q10",
+              "pointer": "/topics/5/questions/9"
+            },
+            {
+              "id": "T6-Q10-A1",
+              "pointer": "/topics/5/questions/9/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/9/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "functional-acceptance",
+        "kind": "artifact",
+        "nodeId": "functional-acceptance"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "89bd3010-9c6c-4da5-9c7a-9829f98fd39f"
+      },
+      "id": "87e66101-fd7e-4260-9f55-38c09a555f48",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q7",
+              "pointer": "/topics/5/questions/6"
+            },
+            {
+              "id": "T6-Q7-A4",
+              "pointer": "/topics/5/questions/6/answers/3"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/6/answers/3",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "functional-acceptance",
+        "kind": "artifact",
+        "nodeId": "functional-acceptance"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "bc647d46-392f-4515-b416-aad913d0c2db"
+      },
+      "id": "d3d789e6-8cff-4581-ae4a-e254b1795fbe",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T6",
+              "pointer": "/topics/5"
+            },
+            {
+              "id": "T6-Q3",
+              "pointer": "/topics/5/questions/2"
+            },
+            {
+              "id": "T6-Q3-A1",
+              "pointer": "/topics/5/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/5/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "initiative-evolution",
+        "kind": "artifact",
+        "nodeId": "initiative-evolution"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "af71cb74-2221-453b-8540-f240374d56da"
+      },
+      "id": "d96a97e4-bad4-4d6a-8874-afadc555d95e",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q4",
+              "pointer": "/topics/4/questions/3"
+            },
+            {
+              "id": "T5-Q4-A1",
+              "pointer": "/topics/4/questions/3/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/3/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "initiative-evolution",
+        "kind": "artifact",
+        "nodeId": "initiative-evolution"
+      }
+    },
+    {
+      "from": {
+        "artifactId": "software-initiative",
+        "kind": "point",
+        "nodeId": "8bf1954a-d48a-40ea-8285-38ccf37b99a3"
+      },
+      "id": "3db50c85-641f-4c95-adda-1c2c73755211",
+      "reason": "Desarrolla esta perspectiva de la iniciativa curricular.",
+      "relation": "explains",
+      "sources": [
+        {
+          "anchors": [
+            {
+              "id": "T5",
+              "pointer": "/topics/4"
+            },
+            {
+              "id": "T5-Q3",
+              "pointer": "/topics/4/questions/2"
+            },
+            {
+              "id": "T5-Q3-A1",
+              "pointer": "/topics/4/questions/2/answers/0"
+            }
+          ],
+          "contextId": "ctx-12ae0066b8b64847aff0179f99c62e25",
+          "kind": "semantic-pressure",
+          "locator": "docs/sources/mvp-definition.json",
+          "pointer": "/topics/4/questions/2/answers/0",
+          "revision": 11,
+          "schemaVersion": "1.0.0",
+          "snapshotSha256": "180a928499da078116e861973e9d9f88e9715ac261b47d4244d0137135313e0f"
+        }
+      ],
+      "to": {
+        "artifactId": "initiative-evolution",
+        "kind": "artifact",
+        "nodeId": "initiative-evolution"
+      }
     }
   ],
   "responsibility": {
@@ -3559,7 +5101,7 @@
     },
     "type": "software-initiative"
   },
-  "revision": 3,
+  "revision": 6,
   "rootId": "d5465243-f064-4dd5-ba7c-daa955b1e1c8",
   "schemaVersion": "1.0.0"
 }
